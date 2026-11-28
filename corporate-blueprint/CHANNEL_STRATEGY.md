@@ -57,3 +57,11 @@ Premium cinematic mini-documentaries that show **how the world's most powerful b
 
 ## 8. KPIs (diagnostic benchmarks, not promises)
 Shorts at 72 h vs. channel median: engaged views, stayed-to-watch %, average % viewed (aim >70% for 40–50 s), subs per 1,000 engaged views. Long-form: CTR (aim 4–8% early), 30-s retention (>65%), AVD. First strategic pivot review after **30–50 quality uploads**, never after a handful.
+
+## 9. Search targeting (owner asked 28 Nov 2026 to target people searching for this information)
+vidIQ keyword research, 28 Nov 2026: "business documentary" ~975K searches/month (competition 42), "how companies make money" ~347K (44), "how netflix makes money" ~68K (17, low), "netflix company" ~34K, "netflix economics" ~22K. Rules:
+- Titles lead with the phrase people type: "How [Company] (Really) Makes Money", "Why [Company] [does X]", then the hook. Keep the company name in the first 30 characters.
+- The first description line repeats the search phrase naturally. Tags: "how [company] makes money", "[company] business model", "how companies make money", "business documentary".
+- Channel keywords and description use "business documentary" and "how companies make money".
+- YouTube offers no paid or manual audience targeting for organic videos; reach comes from search and suggested traffic. English metadata, category Education, not made for kids, posted when US/UK viewers are active.
+- CB001 retitled: "How Costco Really Makes Money (Hint: Not the $1.50 Hot Dog)".
