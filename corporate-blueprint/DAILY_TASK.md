@@ -24,7 +24,7 @@ You produce the daily YouTube Short for "Corporate Blueprint" (channel UC6gCo7Du
    - the QC score
    - yesterday's numbers
 
-   If approval is still required, end with: Reply "post it" to schedule, or tell me what to change. Publish with vidiq_social_post_publish only after approval, or under the auto-schedule rule above. If the slot has passed, move it to now + 10 min.
+   Approval rule: CB001–CB003 each need the owner's explicit approval ("post it" / "انشر"); CB001 is already approved. From CB004 on, if the owner has replied "auto-schedule on" (recorded in CHANNEL_SETUP_CHECKLIST.md STATUS), schedule the video yourself when QC ≥85 with no blocking issue. Otherwise end the message with (in Arabic): Reply "انشر" to schedule it, or tell me what to change. Publish with vidiq_social_post_publish only under this rule. If the slot has passed, move it to now + 10 min first.
 11. **Log.** Add or update the VIDEO_HISTORY.csv row, mark the idea as produced in CONTENT_IDEAS.csv, add any new lesson to LESSONS_LEARNED.md, then commit and push. If anything failed, say so plainly in the message. Never pretend a step succeeded.
 
 **Weekly (Sundays, same task):** before producing, do the review in CHANNEL_STRATEGY.md §8:
