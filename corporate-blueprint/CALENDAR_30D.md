@@ -5,12 +5,12 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | Day | Format | Pillar | Topic (working title) | Premise | Hook idea |
 |---|---|---|---|---|---|
 | 1 | Short | Secrets | CB001 Costco's $1.50 hot dog | VERIFIED | price tag frozen while the years spin |
-| 2 | Short | Secrets | McDonald's is really a landlord | NUANCE | a burger turns into a property deed |
+| 2 | Short | Secrets | CB002 McDonald's is really a landlord (PRODUCED 29 Nov) | VERIFIED | balance scale: rent key vs. burger |
 | 3 | Short | Rise & fall | How LEGO nearly went broke (2003) | VERIFIED | brick tower collapses, rebuilds |
 | 4 | Short | Secrets | Where your 2% swipe fee goes (Visa vs. banks) | NUANCE | coin splits four ways |
 | 5 | Short | Strategies | NVIDIA's bet on AI before AI (CUDA, 2006) | VERIFIED | 2006 chip, 2026 valuation |
 | 6 | Short | Monopolies | ASML: the machine every chipmaker needs | VERIFIED | one machine, one supplier |
-| 7 | Short | Secrets | Why printer ink costs so much | VERIFIED | cheap printer, expensive drop |
+| 7 | Short | Secrets | How Netflix really makes money (fact-check by day 6) | CANDIDATE | search demand ~68K/mo, low competition |
 | 8 | Short | Rise & fall | Blockbuster nearly won (Total Access) | NUANCE | the myth vs. the record |
 | 9 | Short | Secrets | Airlines overbook, yet almost no one is bumped | VERIFIED | seat map with 0.30 per 10,000 |
 | 10 | Short | Secrets | Red Bull is a media company | VERIFIED | can turns into a camera |
@@ -27,7 +27,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 20 | Short | Rise & fall | Nintendo survived every crisis | VERIFIED | playing card to Switch |
 | 21 | Short | Monopolies | BlackRock: whose money is it? | NUANCE | $15.5T owned by clients |
 | 22 | **Long-form #2** | Secrets | chosen from the best-performing Short of days 1–14 | | |
-| 22 | Short | Secrets | How Disney parks out-earn films | CANDIDATE | |
+| 22 | Short | Secrets | Why printer ink costs so much | VERIFIED | cheap printer, expensive drop |
 | 23 | Short | Monopolies | EssilorLuxottica and your glasses | CANDIDATE | |
 | 24 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
 | 25 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
@@ -39,3 +39,5 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 30 | Short | Secrets | Luxury's destroyed goods and the 2026 EU ban | NUANCE | |
 
 The weekly review re-orders the second half based on what wins.
+
+**Weekly review 29 Nov 2026:** no Corporate Blueprint video is public yet (CB001 is held until the audience default is set), so there is no performance data. One change, for search demand (CHANNEL_STRATEGY §9): Netflix moves into day 7, printer ink moves to day 22, and Disney parks goes back to the backlog. Day 1 still waits for the rebrand to go live. CB001 and CB002 form a ready buffer.

@@ -1,0 +1,13 @@
+{"slug":"mcd-landlord","voice":"mix","speed":1.1,"gap":0.3,
+ "lines":[
+ {"id":"L1","text":"McDonald's takes in more from rent than its own restaurants make selling food.","pauseAfter":0.5},
+ {"id":"L2","text":"About 95% of its 45,000 restaurants are run by independent local owners.","spoken":"About ninety-five percent of its forty-five thousand restaurants are run by independent local owners."},
+ {"id":"L3","text":"But the land and the building? McDonald's usually owns them, or holds a long-term lease.","pauseAfter":0.4},
+ {"id":"L4","text":"Then it rents the site to the franchisee, on a deal that usually runs 20 years.","spoken":"Then it rents the site to the franchisee, on a deal that usually runs twenty years."},
+ {"id":"L5","text":"The rent rises with sales, and there's a minimum it can't drop below.","pauseAfter":0.5},
+ {"id":"L6","text":"In 2025, that rent added up to $10.4 billion.","spoken":"In twenty twenty-five, that rent added up to ten point four billion dollars.","pauseAfter":0.35},
+ {"id":"L7","text":"Royalties for the brand: $6 billion.","spoken":"Royalties for the brand: six billion.","pauseAfter":0.3},
+ {"id":"L8","text":"Food sold in its own restaurants: $9.7 billion.","spoken":"Food sold in its own restaurants: nine point seven billion.","pauseAfter":0.5},
+ {"id":"L9","text":"Rent alone was almost 39 cents of every dollar McDonald's took in.","spoken":"Rent alone was almost thirty-nine cents of every dollar McDonald's took in.","pauseAfter":0.6},
+ {"id":"L10","text":"You see a burger. The balance sheet sees a landlord."}
+ ]}

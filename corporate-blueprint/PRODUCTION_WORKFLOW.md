@@ -10,6 +10,7 @@ pip install --break-system-packages -q kokoro-onnx soundfile faster-whisper scip
 # Kokoro model files (once, ~350 MB) into kids-stories/models/:
 #   github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/{kokoro-v1.0.onnx,voices-v1.0.bin}
 mkdir -p /home/claude/cb && cp ../animated-videos-media/corporate-blueprint/engine/tools/* /home/claude/cb/
+cp ../animated-videos-media/corporate-blueprint/engine/src/cb/* src/cb/   # newer compositions than engine2.tgz (register in src/Root.tsx only if you need to re-render one)
 ```
 `engine2.tgz` already contains `src/cb/` (kit + compositions) and the fonts. The canonical copies are in `corporate-blueprint/engine/`.
 

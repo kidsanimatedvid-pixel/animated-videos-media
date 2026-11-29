@@ -1,0 +1,676 @@
+{
+ "slug": "mcd-landlord",
+ "total": 45.12,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "McDonald's takes in more from rent than its own restaurants make selling food.",
+   "start": 0.25,
+   "end": 4.308,
+   "words": [
+    {
+     "w": "McDonald's",
+     "s": 0.25,
+     "e": 0.89
+    },
+    {
+     "w": "takes",
+     "s": 0.89,
+     "e": 1.05
+    },
+    {
+     "w": "in",
+     "s": 1.05,
+     "e": 1.27
+    },
+    {
+     "w": "more",
+     "s": 1.27,
+     "e": 1.49
+    },
+    {
+     "w": "from",
+     "s": 1.49,
+     "e": 1.69
+    },
+    {
+     "w": "rent",
+     "s": 1.69,
+     "e": 1.97
+    },
+    {
+     "w": "than",
+     "s": 1.97,
+     "e": 2.27
+    },
+    {
+     "w": "its",
+     "s": 2.27,
+     "e": 2.41
+    },
+    {
+     "w": "own",
+     "s": 2.41,
+     "e": 2.57
+    },
+    {
+     "w": "restaurants",
+     "s": 2.57,
+     "e": 3.07
+    },
+    {
+     "w": "make",
+     "s": 3.07,
+     "e": 3.35
+    },
+    {
+     "w": "selling",
+     "s": 3.35,
+     "e": 3.69
+    },
+    {
+     "w": "food.",
+     "s": 3.69,
+     "e": 4.07
+    }
+   ],
+   "heard": "McDonald's takes in more from rent than its own restaurants make selling food.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "About 95% of its 45,000 restaurants are run by independent local owners.",
+   "start": 4.808,
+   "end": 10.65,
+   "words": [
+    {
+     "w": "About",
+     "s": 4.808,
+     "e": 5.284
+    },
+    {
+     "w": "95%",
+     "s": 5.284,
+     "e": 5.556
+    },
+    {
+     "w": "of",
+     "s": 5.556,
+     "e": 5.828
+    },
+    {
+     "w": "its",
+     "s": 5.828,
+     "e": 6.169
+    },
+    {
+     "w": "45,000",
+     "s": 6.169,
+     "e": 6.645
+    },
+    {
+     "w": "restaurants",
+     "s": 6.645,
+     "e": 7.53
+    },
+    {
+     "w": "are",
+     "s": 7.53,
+     "e": 7.87
+    },
+    {
+     "w": "run",
+     "s": 7.87,
+     "e": 8.21
+    },
+    {
+     "w": "by",
+     "s": 8.21,
+     "e": 8.482
+    },
+    {
+     "w": "independent",
+     "s": 8.482,
+     "e": 9.367
+    },
+    {
+     "w": "local",
+     "s": 9.367,
+     "e": 9.843
+    },
+    {
+     "w": "owners.",
+     "s": 9.843,
+     "e": 10.388
+    }
+   ],
+   "heard": "About 95 % of its 45 ,000 restaurants are run by independent local owners.",
+   "matched": false
+  },
+  {
+   "id": "L3",
+   "text": "But the land and the building? McDonald's usually owns them, or holds a long-term lease.",
+   "start": 10.95,
+   "end": 15.965,
+   "words": [
+    {
+     "w": "But",
+     "s": 10.95,
+     "e": 11.189
+    },
+    {
+     "w": "the",
+     "s": 11.189,
+     "e": 11.427
+    },
+    {
+     "w": "land",
+     "s": 11.427,
+     "e": 11.713
+    },
+    {
+     "w": "and",
+     "s": 11.713,
+     "e": 11.952
+    },
+    {
+     "w": "the",
+     "s": 11.952,
+     "e": 12.19
+    },
+    {
+     "w": "building?",
+     "s": 12.19,
+     "e": 12.667
+    },
+    {
+     "w": "McDonald's",
+     "s": 12.667,
+     "e": 13.191
+    },
+    {
+     "w": "usually",
+     "s": 13.191,
+     "e": 13.62
+    },
+    {
+     "w": "owns",
+     "s": 13.62,
+     "e": 13.906
+    },
+    {
+     "w": "them,",
+     "s": 13.906,
+     "e": 14.192
+    },
+    {
+     "w": "or",
+     "s": 14.192,
+     "e": 14.383
+    },
+    {
+     "w": "holds",
+     "s": 14.383,
+     "e": 14.717
+    },
+    {
+     "w": "a",
+     "s": 14.717,
+     "e": 14.86
+    },
+    {
+     "w": "long-term",
+     "s": 14.86,
+     "e": 15.337
+    },
+    {
+     "w": "lease.",
+     "s": 15.337,
+     "e": 15.67
+    }
+   ],
+   "heard": "But the land and the building, McDonald's usually owns them or holds a long term lease.",
+   "matched": false
+  },
+  {
+   "id": "L4",
+   "text": "Then it rents the site to the franchisee, on a deal that usually runs 20 years.",
+   "start": 16.365,
+   "end": 20.812,
+   "words": [
+    {
+     "w": "Then",
+     "s": 16.365,
+     "e": 16.485
+    },
+    {
+     "w": "it",
+     "s": 16.485,
+     "e": 16.565
+    },
+    {
+     "w": "rents",
+     "s": 16.565,
+     "e": 16.905
+    },
+    {
+     "w": "the",
+     "s": 16.905,
+     "e": 16.985
+    },
+    {
+     "w": "site",
+     "s": 16.985,
+     "e": 17.225
+    },
+    {
+     "w": "to",
+     "s": 17.225,
+     "e": 17.405
+    },
+    {
+     "w": "the",
+     "s": 17.405,
+     "e": 17.485
+    },
+    {
+     "w": "franchisee,",
+     "s": 17.485,
+     "e": 18.185
+    },
+    {
+     "w": "on",
+     "s": 18.185,
+     "e": 18.565
+    },
+    {
+     "w": "a",
+     "s": 18.565,
+     "e": 18.685
+    },
+    {
+     "w": "deal",
+     "s": 18.685,
+     "e": 18.865
+    },
+    {
+     "w": "that",
+     "s": 18.865,
+     "e": 19.045
+    },
+    {
+     "w": "usually",
+     "s": 19.045,
+     "e": 19.465
+    },
+    {
+     "w": "runs",
+     "s": 19.465,
+     "e": 19.865
+    },
+    {
+     "w": "20",
+     "s": 19.865,
+     "e": 20.205
+    },
+    {
+     "w": "years.",
+     "s": 20.205,
+     "e": 20.545
+    }
+   ],
+   "heard": "Then it rents the site to the franchisee on a deal that usually runs 20 years.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "The rent rises with sales, and there's a minimum it can't drop below.",
+   "start": 21.112,
+   "end": 24.887,
+   "words": [
+    {
+     "w": "The",
+     "s": 21.112,
+     "e": 21.192
+    },
+    {
+     "w": "rent",
+     "s": 21.192,
+     "e": 21.412
+    },
+    {
+     "w": "rises",
+     "s": 21.412,
+     "e": 21.892
+    },
+    {
+     "w": "with",
+     "s": 21.892,
+     "e": 22.092
+    },
+    {
+     "w": "sales,",
+     "s": 22.092,
+     "e": 22.492
+    },
+    {
+     "w": "and",
+     "s": 22.492,
+     "e": 22.992
+    },
+    {
+     "w": "there's",
+     "s": 22.992,
+     "e": 23.192
+    },
+    {
+     "w": "a",
+     "s": 23.192,
+     "e": 23.252
+    },
+    {
+     "w": "minimum",
+     "s": 23.252,
+     "e": 23.512
+    },
+    {
+     "w": "it",
+     "s": 23.512,
+     "e": 23.752
+    },
+    {
+     "w": "can't",
+     "s": 23.752,
+     "e": 24.032
+    },
+    {
+     "w": "drop",
+     "s": 24.032,
+     "e": 24.252
+    },
+    {
+     "w": "below.",
+     "s": 24.252,
+     "e": 24.592
+    }
+   ],
+   "heard": "The rent rises with sales and there's a minimum it can't drop below.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "In 2025, that rent added up to $10.4 billion.",
+   "start": 25.387,
+   "end": 29.628,
+   "words": [
+    {
+     "w": "In",
+     "s": 25.387,
+     "e": 25.665
+    },
+    {
+     "w": "2025,",
+     "s": 25.665,
+     "e": 26.081
+    },
+    {
+     "w": "that",
+     "s": 26.081,
+     "e": 26.498
+    },
+    {
+     "w": "rent",
+     "s": 26.498,
+     "e": 26.914
+    },
+    {
+     "w": "added",
+     "s": 26.914,
+     "e": 27.4
+    },
+    {
+     "w": "up",
+     "s": 27.4,
+     "e": 27.678
+    },
+    {
+     "w": "to",
+     "s": 27.678,
+     "e": 27.956
+    },
+    {
+     "w": "$10.4",
+     "s": 27.956,
+     "e": 28.303
+    },
+    {
+     "w": "billion.",
+     "s": 28.303,
+     "e": 28.927
+    }
+   ],
+   "heard": "In 2025, that rent added up to $10 .4 billion.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "Royalties for the brand: $6 billion.",
+   "start": 29.978,
+   "end": 32.108,
+   "words": [
+    {
+     "w": "Royalties",
+     "s": 29.978,
+     "e": 30.438
+    },
+    {
+     "w": "for",
+     "s": 30.438,
+     "e": 30.638
+    },
+    {
+     "w": "the",
+     "s": 30.638,
+     "e": 30.718
+    },
+    {
+     "w": "brand:",
+     "s": 30.718,
+     "e": 31.078
+    },
+    {
+     "w": "$6",
+     "s": 31.078,
+     "e": 31.498
+    },
+    {
+     "w": "billion.",
+     "s": 31.498,
+     "e": 31.838
+    }
+   ],
+   "heard": "royalties for the brand $6 billion.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Food sold in its own restaurants: $9.7 billion.",
+   "start": 32.408,
+   "end": 35.989,
+   "words": [
+    {
+     "w": "Food",
+     "s": 32.408,
+     "e": 32.791
+    },
+    {
+     "w": "sold",
+     "s": 32.791,
+     "e": 33.174
+    },
+    {
+     "w": "in",
+     "s": 33.174,
+     "e": 33.43
+    },
+    {
+     "w": "its",
+     "s": 33.43,
+     "e": 33.749
+    },
+    {
+     "w": "own",
+     "s": 33.749,
+     "e": 34.068
+    },
+    {
+     "w": "restaurants:",
+     "s": 34.068,
+     "e": 34.898
+    },
+    {
+     "w": "$9.7",
+     "s": 34.898,
+     "e": 35.154
+    },
+    {
+     "w": "billion.",
+     "s": 35.154,
+     "e": 35.728
+    }
+   ],
+   "heard": "Food sold in its own restaurants, 9 .7 billion.",
+   "matched": false
+  },
+  {
+   "id": "L9",
+   "text": "Rent alone was almost 39 cents of every dollar McDonald's took in.",
+   "start": 36.489,
+   "end": 40.622,
+   "words": [
+    {
+     "w": "Rent",
+     "s": 36.489,
+     "e": 36.629
+    },
+    {
+     "w": "alone",
+     "s": 36.629,
+     "e": 36.909
+    },
+    {
+     "w": "was",
+     "s": 36.909,
+     "e": 37.229
+    },
+    {
+     "w": "almost",
+     "s": 37.229,
+     "e": 37.509
+    },
+    {
+     "w": "39",
+     "s": 37.509,
+     "e": 37.869
+    },
+    {
+     "w": "cents",
+     "s": 37.869,
+     "e": 38.269
+    },
+    {
+     "w": "of",
+     "s": 38.269,
+     "e": 38.729
+    },
+    {
+     "w": "every",
+     "s": 38.729,
+     "e": 39.009
+    },
+    {
+     "w": "dollar",
+     "s": 39.009,
+     "e": 39.369
+    },
+    {
+     "w": "McDonald's",
+     "s": 39.369,
+     "e": 40.149
+    },
+    {
+     "w": "took",
+     "s": 40.149,
+     "e": 40.249
+    },
+    {
+     "w": "in.",
+     "s": 40.249,
+     "e": 40.509
+    }
+   ],
+   "heard": "Rent alone was almost $0 .39 of every dollar McDonald's took in.",
+   "matched": true
+  },
+  {
+   "id": "L10",
+   "text": "You see a burger. The balance sheet sees a landlord.",
+   "start": 41.222,
+   "end": 43.921,
+   "words": [
+    {
+     "w": "You",
+     "s": 41.222,
+     "e": 41.302
+    },
+    {
+     "w": "see",
+     "s": 41.302,
+     "e": 41.442
+    },
+    {
+     "w": "a",
+     "s": 41.442,
+     "e": 41.542
+    },
+    {
+     "w": "burger.",
+     "s": 41.542,
+     "e": 41.802
+    },
+    {
+     "w": "The",
+     "s": 42.122,
+     "e": 42.202
+    },
+    {
+     "w": "balance",
+     "s": 42.202,
+     "e": 42.522
+    },
+    {
+     "w": "sheet",
+     "s": 42.522,
+     "e": 42.842
+    },
+    {
+     "w": "sees",
+     "s": 42.842,
+     "e": 43.102
+    },
+    {
+     "w": "a",
+     "s": 43.102,
+     "e": 43.262
+    },
+    {
+     "w": "landlord.",
+     "s": 43.262,
+     "e": 43.582
+    }
+   ],
+   "heard": "You see a burger, the balance sheet sees a landlord.",
+   "matched": true
+  }
+ ]
+}
