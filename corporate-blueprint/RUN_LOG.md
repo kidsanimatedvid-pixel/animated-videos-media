@@ -11,3 +11,7 @@
   4. How Netflix really makes money: 20/19/16/11/6/9 = 81 (CANDIDATE, not fact-checked)
   5. Why printer ink costs so much: 22/17/17/9/8/8 = 81
 - Premise check: VERIFIED against the FY2025 10-K (primary) and the 11 Feb 2026 results release. The "real estate business" quote is from a film, so it was dropped.
+- Produced CB002 "How McDonald's Really Makes Money ($10.4B in Rent)", 45.7 s, QC 85. Title options: (1) How McDonald's Really Makes Money ($10.4B in Rent) ✔ (2) Why McDonald's Earns More From Rent Than Food (3) McDonald's: The $10.4 Billion Landlord (4) How McDonald's Makes Money From Real Estate (5) How McDonald's Really Makes Money: It's a Landlord.
+- Delivered: videos/2026-11-29/cb-002-mcd-landlord.mp4 (commit 169e564); vidIQ upload 057d819f-…; draft b7b0fe5a-446c-4dc6-8746-e0ae826c407b with a planned time of Tue 1 Dec 19:00 Jerusalem, one day after CB001. NOT published: the audience box is unticked and CB002 needs the owner's approval.
+- CB001 is still an unpublished draft (92dea5a4…, no time set). The audience box is not ticked.
+- ANALYTICS_LOG: no rows added. No Corporate Blueprint video is public, so there are no 24 h/72 h/7 d windows yet.
