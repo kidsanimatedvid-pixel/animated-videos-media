@@ -1,7 +1,7 @@
 # YouTube Studio setup: what the owner needs to do (about 15 minutes)
 
 ## STATUS (scheduled runs read this before publishing)
-- [ ] auto-schedule on (owner has not said this yet; CB002 and CB003 need "انشر")
+- [x] Auto-publish rule (owner, 29 Nov 2026): QC ≥85 with no blocking issue publishes automatically; below 85 waits for "انشر"
 - [x] Kids scheduled tasks paused (28 Nov 2026)
 - [x] Channel audience default set to "Not made for kids" (owner confirmed "Done", 29 Nov 2026)
 - [x] Name changed to Corporate Blueprint, handle @corporateblueprinttv (verified with vidiq_user_channels, 29 Nov 2026); logo, banner, description and keywords set per the owner
