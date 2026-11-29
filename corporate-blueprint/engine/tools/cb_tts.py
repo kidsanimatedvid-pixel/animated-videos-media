@@ -12,7 +12,7 @@ voice = resolve_voice(k, sc.get('voice', 'mix'))
 SR = 24000; LEAD = 0.25
 out = [np.zeros(int(LEAD * SR), dtype='float32')]; t = LEAD; lines = []
 for ln in sc['lines']:
-    s, sr = k.create(ln.get('spoken', ln['text']), voice=voice, speed=sc.get('speed', 1.0), lang='en-us')
+    s, sr = k.create(ln.get('spoken', ln['text']), voice=voice, speed=sc.get('speed', 1.0), lang=sc.get('lang','en-us'))
     s = s.astype('float32')
     # trim silence
     idx = np.where(np.abs(s) > 0.01)[0]
@@ -32,8 +32,8 @@ for ln in sc['lines']:
     lines.append({'id': ln['id'], 'text': ln['text'], 'start': round(t, 3), 'end': round(t + dur, 3), 'words': wt, 'heard': heard, 'matched': len(ww) == len(words)})
     gap = ln.get('pauseAfter', sc.get('gap', 0.28))
     out += [s, np.zeros(int(gap * SR), dtype='float32')]; t += dur + gap
-vo = np.concatenate(out); os.makedirs(f'{ENG}/public/cb/{slug}', exist_ok=True)
-sf.write(f'{ENG}/public/cb/{slug}/vo.wav', vo, SR)
-json.dump({'slug': slug, 'total': round(t + 0.9, 2), 'lines': lines}, open(f'{ENG}/src/cb/{slug}.vo.json', 'w'), indent=1)
+vo = np.concatenate(out); D = sc.get('dir', 'cb'); os.makedirs(f'{ENG}/public/{D}/{slug}', exist_ok=True); os.makedirs(f'{ENG}/src/{D}', exist_ok=True)
+sf.write(f'{ENG}/public/{D}/{slug}/vo.wav', vo, SR)
+json.dump({'slug': slug, 'total': round(t + 0.9, 2), 'lines': lines}, open(f'{ENG}/src/{D}/{slug}.vo.json', 'w'), indent=1)
 for l in lines: print(l['id'], l['start'], l['end'], 'OK' if l['matched'] else 'FALLBACK', '|', l['heard'])
 print('total', round(t, 2))

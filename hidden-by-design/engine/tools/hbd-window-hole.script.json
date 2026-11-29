@@ -1,0 +1,12 @@
+{"slug":"window-hole","dir":"hbd","voice":"brit","lang":"en-gb","speed":1.08,"gap":0.3,
+ "lines":[
+ {"id":"L1","text":"There's a tiny hole in almost every airplane window. And it's not damage.","pauseAfter":0.45},
+ {"id":"L2","text":"Each window is actually three acrylic panes."},
+ {"id":"L3","text":"The inner one is just a scratch shield. The real work happens in the other two.","pauseAfter":0.4},
+ {"id":"L4","text":"At cruising altitude, the cabin is pressurized, so the air inside pushes outward on every window.","pauseAfter":0.35},
+ {"id":"L5","text":"The tiny hole, called a breather hole, lets cabin air into the gap behind the middle pane."},
+ {"id":"L6","text":"Now the pressure on both sides of the middle pane is equal, and the outer pane carries the load.","pauseAfter":0.45},
+ {"id":"L7","text":"Why? Because the middle pane is the spare. If the outer pane ever cracked, an extremely rare event, the middle one takes over.","pauseAfter":0.4},
+ {"id":"L8","text":"The hole also lets moisture escape to fight fogging. It doesn't always win.","pauseAfter":0.4},
+ {"id":"L9","text":"So that tiny hole isn't a flaw. It keeps a spare window waiting, untouched."}
+ ]}
