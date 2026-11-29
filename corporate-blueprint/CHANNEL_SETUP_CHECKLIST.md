@@ -1,11 +1,12 @@
 # YouTube Studio setup: what the owner needs to do (about 15 minutes)
 
 ## STATUS (scheduled runs read this before publishing)
+- [ ] auto-schedule on (owner has not said this yet; CB002 and CB003 need "انشر")
 - [x] Kids scheduled tasks paused (28 Nov 2026)
-- [ ] Channel audience default set to "Not made for kids" (owner, in Studio). **No video may be published until this is ticked.**
-- [ ] Name changed to Corporate Blueprint, handle set, logo/banner/watermark uploaded, description and keywords set (owner, in Studio)
-- [ ] 7 kids Shorts set to Private (owner, in Studio; vidIQ can't see these videos: `user_videos` returned an empty list and `update_video` returned "Video not found", 28 Nov 2026)
-- CB001: approved by the owner on 28 Nov 2026 ("I approve you to complete all tasks"). The vidIQ draft is 92dea5a4-836a-4f8c-aab9-33837c388186, held until the audience box above is ticked.
+- [x] Channel audience default set to "Not made for kids" (owner confirmed "Done", 29 Nov 2026)
+- [x] Name changed to Corporate Blueprint, handle @corporateblueprinttv (verified with vidiq_user_channels, 29 Nov 2026); logo, banner, description and keywords set per the owner
+- [x] 7 kids Shorts set to Private (public video count is 0 as of 29 Nov 2026) (owner, in Studio; vidIQ can't see these videos: `user_videos` returned an empty list and `update_video` returned "Video not found", 28 Nov 2026)
+- CB001: approved by the owner on 28 Nov 2026 ("I approve you to complete all tasks"). The vidIQ draft is 92dea5a4-836a-4f8c-aab9-33837c388186, **scheduled 29 Nov 2026**: https://www.youtube.com/watch?v=efBeXjagthA, private until Mon 30 Nov 19:00 Jerusalem.
 
 
 This session has no browser access to YouTube Studio, and vidIQ cannot change channel-level settings, so these steps need you. All the files are in `corporate-blueprint/brand/` (logo.png, banner.jpg, watermark.png).
