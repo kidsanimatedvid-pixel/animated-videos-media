@@ -1,4 +1,7 @@
 # Lessons learned (newest first; keep each to one line)
+- 2026-11-30 · Sound: single-pass loudnorm let true peak reach +0.9 dBFS. Use loudnorm (TP −2) → volume +1.2 dB → alimiter 0.75, then measure with ebur128 peak=true. Ducking the music to 0.08 under the voice fixed the masked "Then".
+- 2026-11-30 · Hook: v1 put the contradiction in line 2 and scored 83. Put the "X wasn't the problem" twist in line 1. Kokoro can't say Danish names cleanly: drop the middle name in speech, keep the full name on screen.
+- 2026-11-30 · Research: the viral "LEGO cut 12,900 pieces to 7,000" and "losing $1M a day" figures have no primary source we could find. Show the mechanism without a count rather than repeat them.
 - 2026-11-29 · Research: the famous "McDonald's is in the real estate business" line traces to the film *The Founder* (2016), not a primary source. Check viral business quotes before using them; the 10-K numbers made a stronger hook anyway.
 - 2026-11-29 · Sound: a word that starts a line after a pause ("But…") can get masked under the music bed (Whisper heard "At"). Whisper-check the final mix, not only the dry VO, and keep the music at or below 0.12.
 - 2026-11-28 · Kids era: 0 Shorts-feed views in 6 days. Made-for-Kids plus a tiny niche on a new channel = almost no distribution. Check the audience setting and niche demand before judging quality.

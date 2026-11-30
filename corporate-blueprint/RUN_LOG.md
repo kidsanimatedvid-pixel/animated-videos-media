@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-11-30 (Mon) · CB003 · production
+- vidIQ: balance 45 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status. Paid (Monday allowance): 1 × outliers (5 cr) on "how LEGO almost went bankrupt" (Shorts). Balance now 40.
+- Slots: CB001 public since 29 Nov; CB002 uploaded with YouTube publishAt 30 Nov 19:00 Jerusalem (vidIQ shows it completed). First free day = Tue 1 Dec.
+- Channel (user_channels 30 Nov): Corporate Blueprint, 4 subs, viewCount 0, videoCount 1 (channel counters look stale; no per-video numbers pulled, paid call spent on topic research). ANALYTICS_LOG: no row yet; CB001's 24 h point falls at ~30 Nov 22:15 Jerusalem.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10):
+  1. How LEGO nearly went broke: 22/19/19/7/8/9 = **84**. Fresh demand: "This Almost BANKRUPTED Lego…" (Blitz Bricks, 124K subs) 1.2M views, 62x; "Why LEGO Almost Went Bankrupt" (Markets4you) 317x, 6 days old. Crowded → originality 7. **Chosen** (calendar day 3).
+  2. Where your 2% swipe fee goes (Visa): 22/17/18/10/6/10 = 83 (no fresh evidence today)
+  3. How Netflix really makes money: 20/19/16/11/6/9 = 81 (CANDIDATE, not fact-checked)
+  4. ASML: the machine every chipmaker needs: 22/17/17/8/7/9 = 80
+  5. NVIDIA's bet on AI before AI: 22/19/16/6/7/9 = 79
+- Premise VERIFIED: LEGO releases 8 Jan 2004 (sales −25%, record loss ~DKK 1.4bn pre-tax est.), 6 Apr 2005 (2003 pre-tax −1,498m), 15 Feb 2006 (2005 back in profit), 10 Mar 2026 (2025 record: revenue DKK 83.5bn, net profit 16.7bn); Wharton 2012; HBS WK 2013. Dropped: "$1M a day" and piece counts (no primary source).
+- QC v1 = 83 (hook contradiction only in line 2; final-mix Whisper heard "But" for "Then"; true peak +0.9 dBFS). Fixes: new line 1, music ducking, two-stage loudness → v2 = **86**.
+- Title options: (1) How LEGO Almost Went Bankrupt (The Brick Wasn't the Problem) ✔ (2) How LEGO Almost Went Bankrupt, and How It Came Back (3) Why LEGO Nearly Went Broke in 2003 (4) LEGO Lost DKK 1.5 Billion. Then It Learned to Say No (5) How LEGO Came Back From a Record Loss.
+- Delivered: videos/2026-11-30/cb-003-lego-near-broke.mp4 (commit 0036524); vidIQ upload 5df7122c-…; post fb3839f6-fe23-4a91-9821-6602bb82d5e8 published to YouTube with publishAt Tue 1 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=ceZ8f1V7iao (private until then).
+
 ## 2026-11-29 (Sun) · CB002 · weekly review + production
 - vidIQ: balance 80 credits at the start (resets 22 Dec). Free calls: user_channels, social_post_list, draft_get. Paid: 1 × outliers (5 cr) on "McDonald's real estate". A second outliers call was blocked by the session's permission check and was not retried. Spent 5 of the 20 allowed on Sundays.
 - Channel (vidIQ user_channels, 29 Nov): title still "سُهَيْل وأصحابه", handle @suhailandfriends, 4 subs. videoCount now 1 (was 7), so the owner may have made some kids videos private. Not confirmed; checklist not ticked.
