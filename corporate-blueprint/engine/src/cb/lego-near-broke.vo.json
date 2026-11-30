@@ -1,0 +1,706 @@
+{
+ "slug": "lego-near-broke",
+ "total": 46.59,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In 2003, LEGO was almost out of cash, and the brick wasn't the problem.",
+   "start": 0.25,
+   "end": 4.759,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.25,
+     "e": 0.35
+    },
+    {
+     "w": "2003,",
+     "s": 0.35,
+     "e": 1.17
+    },
+    {
+     "w": "LEGO",
+     "s": 1.53,
+     "e": 1.73
+    },
+    {
+     "w": "was",
+     "s": 1.73,
+     "e": 1.97
+    },
+    {
+     "w": "almost",
+     "s": 1.97,
+     "e": 2.27
+    },
+    {
+     "w": "out",
+     "s": 2.27,
+     "e": 2.51
+    },
+    {
+     "w": "of",
+     "s": 2.51,
+     "e": 2.59
+    },
+    {
+     "w": "cash,",
+     "s": 2.59,
+     "e": 2.89
+    },
+    {
+     "w": "and",
+     "s": 3.35,
+     "e": 3.43
+    },
+    {
+     "w": "the",
+     "s": 3.43,
+     "e": 3.53
+    },
+    {
+     "w": "brick",
+     "s": 3.53,
+     "e": 3.73
+    },
+    {
+     "w": "wasn't",
+     "s": 3.73,
+     "e": 4.13
+    },
+    {
+     "w": "the",
+     "s": 4.13,
+     "e": 4.21
+    },
+    {
+     "w": "problem.",
+     "s": 4.21,
+     "e": 4.57
+    }
+   ],
+   "heard": "In 2003, Lego was almost out of cash, and the brick wasn't the problem.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Sales had fallen by a quarter. LEGO had stopped focusing on the brick.",
+   "start": 5.259,
+   "end": 9.194,
+   "words": [
+    {
+     "w": "Sales",
+     "s": 5.259,
+     "e": 5.519
+    },
+    {
+     "w": "had",
+     "s": 5.519,
+     "e": 5.719
+    },
+    {
+     "w": "fallen",
+     "s": 5.719,
+     "e": 6.059
+    },
+    {
+     "w": "by",
+     "s": 6.059,
+     "e": 6.319
+    },
+    {
+     "w": "a",
+     "s": 6.319,
+     "e": 6.439
+    },
+    {
+     "w": "quarter.",
+     "s": 6.439,
+     "e": 6.699
+    },
+    {
+     "w": "LEGO",
+     "s": 7.099,
+     "e": 7.379
+    },
+    {
+     "w": "had",
+     "s": 7.379,
+     "e": 7.619
+    },
+    {
+     "w": "stopped",
+     "s": 7.619,
+     "e": 7.899
+    },
+    {
+     "w": "focusing",
+     "s": 7.899,
+     "e": 8.419
+    },
+    {
+     "w": "on",
+     "s": 8.419,
+     "e": 8.679
+    },
+    {
+     "w": "the",
+     "s": 8.679,
+     "e": 8.779
+    },
+    {
+     "w": "brick.",
+     "s": 8.779,
+     "e": 8.979
+    }
+   ],
+   "heard": "Sales had fallen by a quarter. Lego had stopped focusing on the brick.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "It had spread into theme parks, clothing, video games and TV.",
+   "start": 9.594,
+   "end": 12.927,
+   "words": [
+    {
+     "w": "It",
+     "s": 9.594,
+     "e": 9.674
+    },
+    {
+     "w": "had",
+     "s": 9.674,
+     "e": 9.754
+    },
+    {
+     "w": "spread",
+     "s": 9.754,
+     "e": 9.954
+    },
+    {
+     "w": "into",
+     "s": 9.954,
+     "e": 10.154
+    },
+    {
+     "w": "theme",
+     "s": 10.154,
+     "e": 10.434
+    },
+    {
+     "w": "parks,",
+     "s": 10.434,
+     "e": 10.834
+    },
+    {
+     "w": "clothing,",
+     "s": 11.054,
+     "e": 11.354
+    },
+    {
+     "w": "video",
+     "s": 11.554,
+     "e": 11.754
+    },
+    {
+     "w": "games",
+     "s": 11.754,
+     "e": 12.134
+    },
+    {
+     "w": "and",
+     "s": 12.314,
+     "e": 12.354
+    },
+    {
+     "w": "TV.",
+     "s": 12.354,
+     "e": 12.634
+    }
+   ],
+   "heard": "It had spread into theme parks, clothing, video games, and TV.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "And its sets kept adding new, one-off pieces, each one more to design, make and store.",
+   "start": 13.227,
+   "end": 18.012,
+   "words": [
+    {
+     "w": "And",
+     "s": 13.227,
+     "e": 13.46
+    },
+    {
+     "w": "its",
+     "s": 13.46,
+     "e": 13.692
+    },
+    {
+     "w": "sets",
+     "s": 13.692,
+     "e": 13.971
+    },
+    {
+     "w": "kept",
+     "s": 13.971,
+     "e": 14.251
+    },
+    {
+     "w": "adding",
+     "s": 14.251,
+     "e": 14.623
+    },
+    {
+     "w": "new,",
+     "s": 14.623,
+     "e": 14.855
+    },
+    {
+     "w": "one-off",
+     "s": 14.855,
+     "e": 15.228
+    },
+    {
+     "w": "pieces,",
+     "s": 15.228,
+     "e": 15.6
+    },
+    {
+     "w": "each",
+     "s": 15.6,
+     "e": 15.879
+    },
+    {
+     "w": "one",
+     "s": 15.879,
+     "e": 16.112
+    },
+    {
+     "w": "more",
+     "s": 16.112,
+     "e": 16.391
+    },
+    {
+     "w": "to",
+     "s": 16.391,
+     "e": 16.577
+    },
+    {
+     "w": "design,",
+     "s": 16.577,
+     "e": 16.949
+    },
+    {
+     "w": "make",
+     "s": 16.949,
+     "e": 17.229
+    },
+    {
+     "w": "and",
+     "s": 17.229,
+     "e": 17.461
+    },
+    {
+     "w": "store.",
+     "s": 17.461,
+     "e": 17.787
+    }
+   ],
+   "heard": "and its sets kept adding new one -off pieces, each one more to design, make, and store.",
+   "matched": false
+  },
+  {
+   "id": "L5",
+   "text": "The result: a record pre-tax loss of almost 1.5 billion Danish kroner.",
+   "start": 18.412,
+   "end": 23.236,
+   "words": [
+    {
+     "w": "The",
+     "s": 18.412,
+     "e": 18.716
+    },
+    {
+     "w": "result:",
+     "s": 18.716,
+     "e": 19.202
+    },
+    {
+     "w": "a",
+     "s": 19.202,
+     "e": 19.384
+    },
+    {
+     "w": "record",
+     "s": 19.384,
+     "e": 19.87
+    },
+    {
+     "w": "pre-tax",
+     "s": 19.87,
+     "e": 20.356
+    },
+    {
+     "w": "loss",
+     "s": 20.356,
+     "e": 20.721
+    },
+    {
+     "w": "of",
+     "s": 20.721,
+     "e": 20.964
+    },
+    {
+     "w": "almost",
+     "s": 20.964,
+     "e": 21.45
+    },
+    {
+     "w": "1.5",
+     "s": 21.45,
+     "e": 21.693
+    },
+    {
+     "w": "billion",
+     "s": 21.693,
+     "e": 22.24
+    },
+    {
+     "w": "Danish",
+     "s": 22.24,
+     "e": 22.726
+    },
+    {
+     "w": "kroner.",
+     "s": 22.726,
+     "e": 23.212
+    }
+   ],
+   "heard": "The result, a record pre -tax loss of almost 1 .5 billion Danish Kroner.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "Then a new CEO, J\u00f8rgen Knudstorp, started saying no.",
+   "start": 23.736,
+   "end": 27.104,
+   "words": [
+    {
+     "w": "Then",
+     "s": 23.736,
+     "e": 23.836
+    },
+    {
+     "w": "a",
+     "s": 23.836,
+     "e": 23.936
+    },
+    {
+     "w": "new",
+     "s": 23.936,
+     "e": 24.056
+    },
+    {
+     "w": "CEO,",
+     "s": 24.056,
+     "e": 24.616
+    },
+    {
+     "w": "J\u00f8rgen",
+     "s": 25.036,
+     "e": 25.416
+    },
+    {
+     "w": "Knudstorp,",
+     "s": 25.416,
+     "e": 25.936
+    },
+    {
+     "w": "started",
+     "s": 26.076,
+     "e": 26.276
+    },
+    {
+     "w": "saying",
+     "s": 26.276,
+     "e": 26.596
+    },
+    {
+     "w": "no.",
+     "s": 26.596,
+     "e": 26.916
+    }
+   ],
+   "heard": "then a new CEO, Jurgen Nutsdorp, started saying no.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "He cut many of the one-off pieces, sold control of the Legoland parks, and went back to the brick.",
+   "start": 27.404,
+   "end": 32.496,
+   "words": [
+    {
+     "w": "He",
+     "s": 27.404,
+     "e": 27.574
+    },
+    {
+     "w": "cut",
+     "s": 27.574,
+     "e": 27.787
+    },
+    {
+     "w": "many",
+     "s": 27.787,
+     "e": 28.043
+    },
+    {
+     "w": "of",
+     "s": 28.043,
+     "e": 28.214
+    },
+    {
+     "w": "the",
+     "s": 28.214,
+     "e": 28.427
+    },
+    {
+     "w": "one-off",
+     "s": 28.427,
+     "e": 28.768
+    },
+    {
+     "w": "pieces,",
+     "s": 28.768,
+     "e": 29.109
+    },
+    {
+     "w": "sold",
+     "s": 29.109,
+     "e": 29.365
+    },
+    {
+     "w": "control",
+     "s": 29.365,
+     "e": 29.749
+    },
+    {
+     "w": "of",
+     "s": 29.749,
+     "e": 29.919
+    },
+    {
+     "w": "the",
+     "s": 29.919,
+     "e": 30.132
+    },
+    {
+     "w": "Legoland",
+     "s": 30.132,
+     "e": 30.559
+    },
+    {
+     "w": "parks,",
+     "s": 30.559,
+     "e": 30.857
+    },
+    {
+     "w": "and",
+     "s": 30.857,
+     "e": 31.07
+    },
+    {
+     "w": "went",
+     "s": 31.07,
+     "e": 31.326
+    },
+    {
+     "w": "back",
+     "s": 31.326,
+     "e": 31.582
+    },
+    {
+     "w": "to",
+     "s": 31.582,
+     "e": 31.752
+    },
+    {
+     "w": "the",
+     "s": 31.752,
+     "e": 31.965
+    },
+    {
+     "w": "brick.",
+     "s": 31.965,
+     "e": 32.264
+    }
+   ],
+   "heard": "He cut many of the one -off pieces, sold control of the Legoland parks, and went back to the brick.",
+   "matched": false
+  },
+  {
+   "id": "L8",
+   "text": "By 2005, LEGO was profitable again.",
+   "start": 32.896,
+   "end": 35.687,
+   "words": [
+    {
+     "w": "By",
+     "s": 32.896,
+     "e": 32.996
+    },
+    {
+     "w": "2005,",
+     "s": 32.996,
+     "e": 33.776
+    },
+    {
+     "w": "LEGO",
+     "s": 34.176,
+     "e": 34.396
+    },
+    {
+     "w": "was",
+     "s": 34.396,
+     "e": 34.676
+    },
+    {
+     "w": "profitable",
+     "s": 34.676,
+     "e": 35.096
+    },
+    {
+     "w": "again.",
+     "s": 35.096,
+     "e": 35.476
+    }
+   ],
+   "heard": "By 2005, LEGO was profitable again.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "In 2025: 16.7 billion kroner in profit, a record.",
+   "start": 36.087,
+   "end": 40.863,
+   "words": [
+    {
+     "w": "In",
+     "s": 36.087,
+     "e": 36.416
+    },
+    {
+     "w": "2025:",
+     "s": 36.416,
+     "e": 36.909
+    },
+    {
+     "w": "16.7",
+     "s": 36.909,
+     "e": 37.32
+    },
+    {
+     "w": "billion",
+     "s": 37.32,
+     "e": 38.06
+    },
+    {
+     "w": "kroner",
+     "s": 38.06,
+     "e": 38.717
+    },
+    {
+     "w": "in",
+     "s": 38.717,
+     "e": 39.046
+    },
+    {
+     "w": "profit,",
+     "s": 39.046,
+     "e": 39.703
+    },
+    {
+     "w": "a",
+     "s": 39.703,
+     "e": 39.95
+    },
+    {
+     "w": "record.",
+     "s": 39.95,
+     "e": 40.607
+    }
+   ],
+   "heard": "In 2025, 16 .7 billion Kroner in profit, a record.",
+   "matched": false
+  },
+  {
+   "id": "L10",
+   "text": "LEGO didn't survive by doing more. It survived by doing less.",
+   "start": 41.463,
+   "end": 45.395,
+   "words": [
+    {
+     "w": "LEGO",
+     "s": 41.463,
+     "e": 41.683
+    },
+    {
+     "w": "didn't",
+     "s": 41.683,
+     "e": 42.063
+    },
+    {
+     "w": "survive",
+     "s": 42.063,
+     "e": 42.343
+    },
+    {
+     "w": "by",
+     "s": 42.343,
+     "e": 42.743
+    },
+    {
+     "w": "doing",
+     "s": 42.743,
+     "e": 42.963
+    },
+    {
+     "w": "more.",
+     "s": 42.963,
+     "e": 43.323
+    },
+    {
+     "w": "It",
+     "s": 43.723,
+     "e": 43.803
+    },
+    {
+     "w": "survived",
+     "s": 43.803,
+     "e": 44.223
+    },
+    {
+     "w": "by",
+     "s": 44.223,
+     "e": 44.583
+    },
+    {
+     "w": "doing",
+     "s": 44.583,
+     "e": 44.823
+    },
+    {
+     "w": "less.",
+     "s": 44.823,
+     "e": 45.103
+    }
+   ],
+   "heard": "Lego didn't survive by doing more, it survived by doing less.",
+   "matched": true
+  }
+ ]
+}

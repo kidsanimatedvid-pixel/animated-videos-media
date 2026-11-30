@@ -1,0 +1,64 @@
+{
+ "slug": "lego-near-broke",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In 2003, LEGO was almost out of cash, and the brick wasn't the problem.",
+   "spoken": "In two thousand three, Lego was almost out of cash, and the brick wasn't the problem.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L2",
+   "text": "Sales had fallen by a quarter. LEGO had stopped focusing on the brick.",
+   "spoken": "Sales had fallen by a quarter. Lego had stopped focusing on the brick.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "It had spread into theme parks, clothing, video games and TV.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L4",
+   "text": "And its sets kept adding new, one-off pieces, each one more to design, make and store.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L5",
+   "text": "The result: a record pre-tax loss of almost 1.5 billion Danish kroner.",
+   "spoken": "The result: a record pre-tax loss of almost one point five billion Danish kroner.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L6",
+   "text": "Then a new CEO, Jørgen Knudstorp, started saying no.",
+   "spoken": "Then a new C E O, Yergen Knudstorp, started saying no.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L7",
+   "text": "He cut many of the one-off pieces, sold control of the Legoland parks, and went back to the brick.",
+   "spoken": "He cut many of the one-off pieces, sold control of the Legoland parks, and went back to the brick.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "By 2005, LEGO was profitable again.",
+   "spoken": "By two thousand five, Lego was profitable again.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L9",
+   "text": "In 2025: 16.7 billion kroner in profit, a record.",
+   "spoken": "In twenty twenty-five: sixteen point seven billion kroner in profit, a record.",
+   "pauseAfter": 0.6
+  },
+  {
+   "id": "L10",
+   "text": "LEGO didn't survive by doing more. It survived by doing less."
+  }
+ ]
+}

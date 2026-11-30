@@ -31,6 +31,22 @@ Primary: McDonald's Form 10-K for the fiscal year ended 31 Dec 2025 (read in ful
 Not used: the "we're in the real estate business" line. Wikipedia attributes it only to B. J. Novak playing Harry Sonneborn in *The Founder* (2016); no primary source for Sonneborn saying it.
 Nuance kept: "rent" includes sites McDonald's itself leases and sub-lets, hence "owns them, or holds a long-term lease".
 
+## CB003 · lego-near-broke · "How LEGO nearly went broke" (checked 30 Nov 2026)
+Primary: LEGO company releases (archived copies at tech-insider.org/lego-mindstorms/research/): "Loss of DKK 1.4bn in the LEGO Company in 2003" (8 Jan 2004); "Annual Report 2004: A step in the right direction" (6 Apr 2005); 2005 results (15 Feb 2006). LEGO Group, "The LEGO Group delivers record results in 2025…" (Billund, 10 Mar 2026; lego.com/en-us/aboutus/news/2026/march/…). Second sources: Knowledge at Wharton, "Innovation Almost Bankrupted LEGO — Until It Rebuilt with a Better Blueprint" (18 Jul 2012); HBS Working Knowledge on the Thomke/Rivkin LEGO case (18 Mar 2013). Demand: vidIQ outliers 30 Nov 2026 ("This Almost BANKRUPTED Lego…", Blitz Bricks, 1.2M views, 62x; "Why LEGO Almost Went Bankrupt", Markets4you, 317x, 24 Nov 2026).
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| 2003 sales fell by a quarter | "a decline in global sales of 25 percent compared to 2002" | LEGO release 8 Jan 2004 |
+| almost out of cash | "By 2003, the company was virtually out of cash." | Knowledge at Wharton 2012 |
+| spread into theme parks, clothing, video games, TV | diversification under Plougmann (parks, apparel, games, media) | Wharton 2012; HBS WK 2013; Legoland parks reported as discontinuing activities in AR2004 |
+| more one-off pieces | "LEGO building sets became increasingly complex with more unique components" | HBS WK 2013 (no count used: no primary figure found for the often-quoted 12,900 → 7,000) |
+| record pre-tax loss of almost DKK 1.5bn (on screen −1.5bn, DKK −1,498m) | 2003 pre-tax result DKK −1,498m; Jan 2004 estimate "a record loss in the order of DKK 1.4bn, pre-tax" | AR2004 release 6 Apr 2005; release 8 Jan 2004 |
+| new CEO 2004 started saying no; cut many one-off pieces | Knudstorp CEO from 2004; "did away with many of the unique brick components" | HBS WK 2013; Wharton 2012 (interpretation "saying no" = focus strategy) |
+| sold control of Legoland | 70% stake sold to Blackstone for $460M (2005) | Wharton 2012; AR2004 lists the parks as being disposed of |
+| profitable again by 2005 | pre-tax 2004 DKK −1,688m → 2005 DKK +702m; after tax −1,931m → +505m | LEGO release 15 Feb 2006 |
+| 2025: DKK 16.7bn profit, a record; revenue DKK 83.5bn, +12% | "Net profit grew 21% to DKK 16.7 billion"; "Revenue increased 12% to DKK 83.5 billion"; headline "record results" | LEGO Group release 10 Mar 2026 |
+Not used: "losing $1 million a day" (only on LinkedIn/blog posts, no primary source); exact piece counts.
+Note: 2004 figures were restated between the 2004 and 2005 releases (AR2004: 2004 pre-tax −1,237m continuing; 2006 release: −1,688m incl. discontinuing). The video uses the 2006 figures for 2004→2005 and the AR2004 figure for 2003.
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.
