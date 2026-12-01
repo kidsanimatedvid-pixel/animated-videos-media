@@ -7,7 +7,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 1 | Short | Secrets | CB001 Costco's $1.50 hot dog | VERIFIED | price tag frozen while the years spin |
 | 2 | Short | Secrets | CB002 McDonald's is really a landlord (PRODUCED 29 Nov) | VERIFIED | balance scale: rent key vs. burger |
 | 3 | Short | Rise & fall | CB003 How LEGO nearly went broke (PRODUCED 30 Nov, scheduled 1 Dec 19:00) | VERIFIED | brick tower collapses, rebuilds |
-| 4 | Short | Secrets | Where your 2% swipe fee goes (Visa vs. banks) | NUANCE | coin splits four ways |
+| 4 | Short | Secrets | Where your 2% swipe fee goes (Visa vs. banks) (PRODUCED 1 Dec, scheduled 2 Dec 19:00) | NUANCE | coin splits four ways |
 | 5 | Short | Strategies | NVIDIA's bet on AI before AI (CUDA, 2006) | VERIFIED | 2006 chip, 2026 valuation |
 | 6 | Short | Monopolies | ASML: the machine every chipmaker needs | VERIFIED | one machine, one supplier |
 | 7 | Short | Secrets | How Netflix really makes money (fact-check by day 6) | CANDIDATE | search demand ~68K/mo, low competition |

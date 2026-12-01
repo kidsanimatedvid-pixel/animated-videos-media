@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-01 (Tue) · CB004 · production
+- vidIQ: balance 40 credits (resets 22 Dec). Free calls only (Tuesday): balance, user_channels, social_post_list, social_post_status. No paid call. Balance still 40.
+- Slots: CB001 public 29 Nov; CB002 public 30 Nov 19:00; CB003 scheduled today 19:00 Jerusalem. First free day = Wed 2 Dec.
+- Channel (user_channels 1 Dec): 4 subs, 216 lifetime views (was 22 on 28 Nov), 2 public videos. Per-video 24 h/72 h rows for CB001/CB002 not pulled (video_stats = 5 cr; deferred to Thursday's top_videos call).
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10):
+  1. Where your 2% swipe fee goes (Visa): 22/18/18/10/6/10 = **84**. Fresh evidence (web, 1 Dec): Visa FY2026 results 27 Oct 2026; $38B merchant settlement had its final-approval hearing 16 Nov 2026 with no ruling, so topical (+1 demand). **Chosen** (calendar day 4).
+  2. Why Hermès bags are hard to buy: 23/17/17/8/8/10 = 83 (no fresh evidence)
+  3. How Netflix really makes money: 20/19/16/11/6/9 = 81 (CANDIDATE, not fact-checked)
+  4. ASML: the machine every chipmaker needs: 22/17/17/8/7/9 = 80
+  5. NVIDIA's bet on AI before AI: 22/19/16/6/7/9 = 79
+- Premise NUANCE, holds: interchange is paid by acquirers to issuers and Visa's fees "are not derived from IRFs or MDRs" (Visa 10-K FY2025); Visa network fee ≈0.13–0.14% (processor schedules, secondary, labelled); FY2026 net revenue $45.9B, GAAP net income $23.5B, Q4 processed transactions 74.2B (8-K 27 Oct 2026). Dropped: exact dollar split (shown as illustrative), Nilson 2025 total (paywalled), St. Louis Fed $66B (different scope).
+- QC = **85** (hook 17, story 18, animation 20, sound 8, originality 8, accuracy 9, technical 5). Fixes before the final render: vault label off the right margin, ¢ coins overlapping the kicker, toll-road text crossing lines, static hook (second tap, arrow, pulse) and an empty beat before the number ("$ ? B").
+- Title options: (1) How Visa Really Makes Money: Where the 2% Swipe Fee Goes ✔ (2) Where Your 2% Swipe Fee Actually Goes (3) How Visa Makes $45.9B Without Being a Bank (4) Visa Keeps Only a Sliver of Your Swipe Fee (5) Who Really Gets Your Credit Card Swipe Fee?
+- Delivered: videos/2026-12-01/cb-004-visa-swipe-fee.mp4 (commit 79278de); vidIQ upload f3959615-…; post 68d41ce7-ec63-46da-925c-ff12d2a83369 published to YouTube with publishAt Wed 2 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=tSWuwNA8Z2k (private until then). vidIQ free plan: 3 YouTube uploads/day via vidIQ.
+- Housekeeping: ASSET_LICENSES was missing the CB003 music row (Unsolved Story Documentary Music); added it with today's bed.
+
 ## 2026-11-30 (Mon) · CB003 · production
 - vidIQ: balance 45 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status. Paid (Monday allowance): 1 × outliers (5 cr) on "how LEGO almost went bankrupt" (Shorts). Balance now 40.
 - Slots: CB001 public since 29 Nov; CB002 uploaded with YouTube publishAt 30 Nov 19:00 Jerusalem (vidIQ shows it completed). First free day = Tue 1 Dec.
