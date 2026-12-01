@@ -1,0 +1,796 @@
+{
+ "slug": "visa-swipe-fee",
+ "total": 52.82,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Tap a Visa credit card on a $100 purchase, and the store pays around $2 in fees. Visa keeps only a sliver.",
+   "start": 0.25,
+   "end": 7.76,
+   "words": [
+    {
+     "w": "Tap",
+     "s": 0.25,
+     "e": 0.41
+    },
+    {
+     "w": "a",
+     "s": 0.41,
+     "e": 0.59
+    },
+    {
+     "w": "Visa",
+     "s": 0.59,
+     "e": 0.73
+    },
+    {
+     "w": "credit",
+     "s": 0.73,
+     "e": 1.05
+    },
+    {
+     "w": "card",
+     "s": 1.05,
+     "e": 1.43
+    },
+    {
+     "w": "on",
+     "s": 1.43,
+     "e": 1.61
+    },
+    {
+     "w": "a",
+     "s": 1.61,
+     "e": 1.73
+    },
+    {
+     "w": "$100",
+     "s": 1.73,
+     "e": 2.09
+    },
+    {
+     "w": "purchase,",
+     "s": 2.09,
+     "e": 2.73
+    },
+    {
+     "w": "and",
+     "s": 3.25,
+     "e": 3.33
+    },
+    {
+     "w": "the",
+     "s": 3.33,
+     "e": 3.43
+    },
+    {
+     "w": "store",
+     "s": 3.43,
+     "e": 3.69
+    },
+    {
+     "w": "pays",
+     "s": 3.69,
+     "e": 4.07
+    },
+    {
+     "w": "around",
+     "s": 4.07,
+     "e": 4.35
+    },
+    {
+     "w": "$2",
+     "s": 4.35,
+     "e": 4.71
+    },
+    {
+     "w": "in",
+     "s": 4.71,
+     "e": 5.21
+    },
+    {
+     "w": "fees.",
+     "s": 5.21,
+     "e": 5.55
+    },
+    {
+     "w": "Visa",
+     "s": 6.07,
+     "e": 6.43
+    },
+    {
+     "w": "keeps",
+     "s": 6.43,
+     "e": 6.75
+    },
+    {
+     "w": "only",
+     "s": 6.75,
+     "e": 7.13
+    },
+    {
+     "w": "a",
+     "s": 7.13,
+     "e": 7.27
+    },
+    {
+     "w": "sliver.",
+     "s": 7.27,
+     "e": 7.61
+    }
+   ],
+   "heard": "Tap a Visa credit card on a $100 purchase, and the store pays around $2 in fees. Visa keeps only a sliver.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "The biggest slice is called interchange, and it goes to the bank that gave you the card.",
+   "start": 8.26,
+   "end": 12.786,
+   "words": [
+    {
+     "w": "The",
+     "s": 8.26,
+     "e": 8.34
+    },
+    {
+     "w": "biggest",
+     "s": 8.34,
+     "e": 8.58
+    },
+    {
+     "w": "slice",
+     "s": 8.58,
+     "e": 9.0
+    },
+    {
+     "w": "is",
+     "s": 9.0,
+     "e": 9.24
+    },
+    {
+     "w": "called",
+     "s": 9.24,
+     "e": 9.5
+    },
+    {
+     "w": "interchange,",
+     "s": 9.5,
+     "e": 10.1
+    },
+    {
+     "w": "and",
+     "s": 10.1,
+     "e": 10.8
+    },
+    {
+     "w": "it",
+     "s": 10.8,
+     "e": 10.9
+    },
+    {
+     "w": "goes",
+     "s": 10.9,
+     "e": 11.1
+    },
+    {
+     "w": "to",
+     "s": 11.1,
+     "e": 11.3
+    },
+    {
+     "w": "the",
+     "s": 11.3,
+     "e": 11.38
+    },
+    {
+     "w": "bank",
+     "s": 11.38,
+     "e": 11.62
+    },
+    {
+     "w": "that",
+     "s": 11.62,
+     "e": 11.82
+    },
+    {
+     "w": "gave",
+     "s": 11.82,
+     "e": 12.06
+    },
+    {
+     "w": "you",
+     "s": 12.06,
+     "e": 12.18
+    },
+    {
+     "w": "the",
+     "s": 12.18,
+     "e": 12.28
+    },
+    {
+     "w": "card.",
+     "s": 12.28,
+     "e": 12.56
+    }
+   ],
+   "heard": "The biggest slice is called interchange and it goes to the bank that gave you the card.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "Visa sets those rates. But by its own filing, Visa isn't a bank. It doesn't issue cards or lend you money.",
+   "start": 13.086,
+   "end": 19.454,
+   "words": [
+    {
+     "w": "Visa",
+     "s": 13.086,
+     "e": 13.286
+    },
+    {
+     "w": "sets",
+     "s": 13.286,
+     "e": 13.646
+    },
+    {
+     "w": "those",
+     "s": 13.646,
+     "e": 13.906
+    },
+    {
+     "w": "rates.",
+     "s": 13.906,
+     "e": 14.286
+    },
+    {
+     "w": "But",
+     "s": 14.626,
+     "e": 14.826
+    },
+    {
+     "w": "by",
+     "s": 14.826,
+     "e": 14.966
+    },
+    {
+     "w": "its",
+     "s": 14.966,
+     "e": 15.146
+    },
+    {
+     "w": "own",
+     "s": 15.146,
+     "e": 15.326
+    },
+    {
+     "w": "filing,",
+     "s": 15.326,
+     "e": 15.746
+    },
+    {
+     "w": "Visa",
+     "s": 15.986,
+     "e": 16.286
+    },
+    {
+     "w": "isn't",
+     "s": 16.286,
+     "e": 16.706
+    },
+    {
+     "w": "a",
+     "s": 16.706,
+     "e": 16.706
+    },
+    {
+     "w": "bank.",
+     "s": 16.706,
+     "e": 16.986
+    },
+    {
+     "w": "It",
+     "s": 17.386,
+     "e": 17.486
+    },
+    {
+     "w": "doesn't",
+     "s": 17.486,
+     "e": 17.746
+    },
+    {
+     "w": "issue",
+     "s": 17.746,
+     "e": 17.926
+    },
+    {
+     "w": "cards",
+     "s": 17.926,
+     "e": 18.386
+    },
+    {
+     "w": "or",
+     "s": 18.386,
+     "e": 18.666
+    },
+    {
+     "w": "lend",
+     "s": 18.666,
+     "e": 18.906
+    },
+    {
+     "w": "you",
+     "s": 18.906,
+     "e": 19.066
+    },
+    {
+     "w": "money.",
+     "s": 19.066,
+     "e": 19.286
+    }
+   ],
+   "heard": "Visa sets those rates, but by its own filing, Visa isn't a bank. It doesn't issue cards or lend you money.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "The store's payment processor adds its own markup.",
+   "start": 19.854,
+   "end": 22.633,
+   "words": [
+    {
+     "w": "The",
+     "s": 19.854,
+     "e": 19.934
+    },
+    {
+     "w": "store's",
+     "s": 19.934,
+     "e": 20.334
+    },
+    {
+     "w": "payment",
+     "s": 20.334,
+     "e": 20.594
+    },
+    {
+     "w": "processor",
+     "s": 20.594,
+     "e": 21.194
+    },
+    {
+     "w": "adds",
+     "s": 21.194,
+     "e": 21.594
+    },
+    {
+     "w": "its",
+     "s": 21.594,
+     "e": 21.794
+    },
+    {
+     "w": "own",
+     "s": 21.794,
+     "e": 21.974
+    },
+    {
+     "w": "markup.",
+     "s": 21.974,
+     "e": 22.474
+    }
+   ],
+   "heard": "The store's payment processor adds its own markup.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Visa's own network fee? A fraction of one percent.",
+   "start": 22.933,
+   "end": 26.095,
+   "words": [
+    {
+     "w": "Visa's",
+     "s": 22.933,
+     "e": 23.284
+    },
+    {
+     "w": "own",
+     "s": 23.284,
+     "e": 23.535
+    },
+    {
+     "w": "network",
+     "s": 23.535,
+     "e": 23.987
+    },
+    {
+     "w": "fee?",
+     "s": 23.987,
+     "e": 24.237
+    },
+    {
+     "w": "A",
+     "s": 24.237,
+     "e": 24.388
+    },
+    {
+     "w": "fraction",
+     "s": 24.388,
+     "e": 24.89
+    },
+    {
+     "w": "of",
+     "s": 24.89,
+     "e": 25.09
+    },
+    {
+     "w": "one",
+     "s": 25.09,
+     "e": 25.341
+    },
+    {
+     "w": "percent.",
+     "s": 25.341,
+     "e": 25.793
+    }
+   ],
+   "heard": "Visa's own network fee, a fraction of 1%.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "So how did Visa bring in $45.9 billion in fiscal 2026?",
+   "start": 26.595,
+   "end": 32.057,
+   "words": [
+    {
+     "w": "So",
+     "s": 26.595,
+     "e": 26.919
+    },
+    {
+     "w": "how",
+     "s": 26.919,
+     "e": 27.324
+    },
+    {
+     "w": "did",
+     "s": 27.324,
+     "e": 27.729
+    },
+    {
+     "w": "Visa",
+     "s": 27.729,
+     "e": 28.214
+    },
+    {
+     "w": "bring",
+     "s": 28.214,
+     "e": 28.781
+    },
+    {
+     "w": "in",
+     "s": 28.781,
+     "e": 29.105
+    },
+    {
+     "w": "$45.9",
+     "s": 29.105,
+     "e": 29.51
+    },
+    {
+     "w": "billion",
+     "s": 29.51,
+     "e": 30.238
+    },
+    {
+     "w": "in",
+     "s": 30.238,
+     "e": 30.562
+    },
+    {
+     "w": "fiscal",
+     "s": 30.562,
+     "e": 31.21
+    },
+    {
+     "w": "2026?",
+     "s": 31.21,
+     "e": 31.695
+    }
+   ],
+   "heard": "So how did Visa bring in $45 .9 billion in fiscal 2026?",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "Volume. In just three months, its network processed 74 billion transactions.",
+   "start": 32.457,
+   "end": 37.312,
+   "words": [
+    {
+     "w": "Volume.",
+     "s": 32.457,
+     "e": 32.817
+    },
+    {
+     "w": "In",
+     "s": 32.817,
+     "e": 33.097
+    },
+    {
+     "w": "just",
+     "s": 33.097,
+     "e": 33.277
+    },
+    {
+     "w": "three",
+     "s": 33.277,
+     "e": 33.537
+    },
+    {
+     "w": "months,",
+     "s": 33.537,
+     "e": 33.857
+    },
+    {
+     "w": "its",
+     "s": 34.137,
+     "e": 34.217
+    },
+    {
+     "w": "network",
+     "s": 34.217,
+     "e": 34.597
+    },
+    {
+     "w": "processed",
+     "s": 34.597,
+     "e": 35.097
+    },
+    {
+     "w": "74",
+     "s": 35.097,
+     "e": 35.677
+    },
+    {
+     "w": "billion",
+     "s": 35.677,
+     "e": 36.317
+    },
+    {
+     "w": "transactions.",
+     "s": 36.317,
+     "e": 36.797
+    }
+   ],
+   "heard": "Volume in just three months, its network processed 74 billion transactions.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "A few cents a tap, plus fees for processing, cross-border payments and extra services.",
+   "start": 37.613,
+   "end": 42.66,
+   "words": [
+    {
+     "w": "A",
+     "s": 37.613,
+     "e": 37.76
+    },
+    {
+     "w": "few",
+     "s": 37.76,
+     "e": 38.007
+    },
+    {
+     "w": "cents",
+     "s": 38.007,
+     "e": 38.352
+    },
+    {
+     "w": "a",
+     "s": 38.352,
+     "e": 38.5
+    },
+    {
+     "w": "tap,",
+     "s": 38.5,
+     "e": 38.746
+    },
+    {
+     "w": "plus",
+     "s": 38.746,
+     "e": 39.042
+    },
+    {
+     "w": "fees",
+     "s": 39.042,
+     "e": 39.337
+    },
+    {
+     "w": "for",
+     "s": 39.337,
+     "e": 39.584
+    },
+    {
+     "w": "processing,",
+     "s": 39.584,
+     "e": 40.175
+    },
+    {
+     "w": "cross-border",
+     "s": 40.175,
+     "e": 40.816
+    },
+    {
+     "w": "payments",
+     "s": 40.816,
+     "e": 41.308
+    },
+    {
+     "w": "and",
+     "s": 41.308,
+     "e": 41.555
+    },
+    {
+     "w": "extra",
+     "s": 41.555,
+     "e": 41.9
+    },
+    {
+     "w": "services.",
+     "s": 41.9,
+     "e": 42.393
+    }
+   ],
+   "heard": "A few cents a tap plus fees for processing cross -border payments and extra services.",
+   "matched": false
+  },
+  {
+   "id": "L9",
+   "text": "$23.5 billion of it was profit. More than half of every dollar.",
+   "start": 43.06,
+   "end": 47.194,
+   "words": [
+    {
+     "w": "$23.5",
+     "s": 43.06,
+     "e": 43.331
+    },
+    {
+     "w": "billion",
+     "s": 43.331,
+     "e": 43.819
+    },
+    {
+     "w": "of",
+     "s": 43.819,
+     "e": 44.035
+    },
+    {
+     "w": "it",
+     "s": 44.035,
+     "e": 44.252
+    },
+    {
+     "w": "was",
+     "s": 44.252,
+     "e": 44.523
+    },
+    {
+     "w": "profit.",
+     "s": 44.523,
+     "e": 44.956
+    },
+    {
+     "w": "More",
+     "s": 44.956,
+     "e": 45.281
+    },
+    {
+     "w": "than",
+     "s": 45.281,
+     "e": 45.606
+    },
+    {
+     "w": "half",
+     "s": 45.606,
+     "e": 45.931
+    },
+    {
+     "w": "of",
+     "s": 45.931,
+     "e": 46.148
+    },
+    {
+     "w": "every",
+     "s": 46.148,
+     "e": 46.527
+    },
+    {
+     "w": "dollar.",
+     "s": 46.527,
+     "e": 46.96
+    }
+   ],
+   "heard": "23 and a half billion of it was profit, more than half of every dollar.",
+   "matched": false
+  },
+  {
+   "id": "L10",
+   "text": "Visa doesn't hold your money. It owns the road your money travels on.",
+   "start": 47.794,
+   "end": 51.619,
+   "words": [
+    {
+     "w": "Visa",
+     "s": 47.794,
+     "e": 47.974
+    },
+    {
+     "w": "doesn't",
+     "s": 47.974,
+     "e": 48.394
+    },
+    {
+     "w": "hold",
+     "s": 48.394,
+     "e": 48.574
+    },
+    {
+     "w": "your",
+     "s": 48.574,
+     "e": 48.734
+    },
+    {
+     "w": "money.",
+     "s": 48.734,
+     "e": 48.994
+    },
+    {
+     "w": "It",
+     "s": 49.394,
+     "e": 49.514
+    },
+    {
+     "w": "owns",
+     "s": 49.514,
+     "e": 49.814
+    },
+    {
+     "w": "the",
+     "s": 49.814,
+     "e": 50.034
+    },
+    {
+     "w": "road",
+     "s": 50.034,
+     "e": 50.314
+    },
+    {
+     "w": "your",
+     "s": 50.314,
+     "e": 50.494
+    },
+    {
+     "w": "money",
+     "s": 50.494,
+     "e": 50.774
+    },
+    {
+     "w": "travels",
+     "s": 50.774,
+     "e": 51.134
+    },
+    {
+     "w": "on.",
+     "s": 51.134,
+     "e": 51.474
+    }
+   ],
+   "heard": "Visa doesn't hold your money. It owns the road your money travels on.",
+   "matched": true
+  }
+ ]
+}

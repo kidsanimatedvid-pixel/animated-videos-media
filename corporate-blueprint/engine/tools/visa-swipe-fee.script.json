@@ -1,0 +1,61 @@
+{
+ "slug": "visa-swipe-fee",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Tap a Visa credit card on a $100 purchase, and the store pays around $2 in fees. Visa keeps only a sliver.",
+   "spoken": "Tap a Visa credit card on a hundred-dollar purchase, and the store pays around two dollars in fees. Visa keeps only a sliver.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L2",
+   "text": "The biggest slice is called interchange, and it goes to the bank that gave you the card.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "Visa sets those rates. But by its own filing, Visa isn't a bank. It doesn't issue cards or lend you money.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "The store's payment processor adds its own markup.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Visa's own network fee? A fraction of one percent.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L6",
+   "text": "So how did Visa bring in $45.9 billion in fiscal 2026?",
+   "spoken": "So how did Visa bring in forty-five point nine billion dollars in fiscal twenty twenty-six?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "Volume. In just three months, its network processed 74 billion transactions.",
+   "spoken": "Volume. In just three months, its network processed seventy-four billion transactions.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L8",
+   "text": "A few cents a tap, plus fees for processing, cross-border payments and extra services.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L9",
+   "text": "$23.5 billion of it was profit. More than half of every dollar.",
+   "spoken": "Twenty-three and a half billion of it was profit. More than half of every dollar.",
+   "pauseAfter": 0.6
+  },
+  {
+   "id": "L10",
+   "text": "Visa doesn't hold your money. It owns the road your money travels on."
+  }
+ ]
+}

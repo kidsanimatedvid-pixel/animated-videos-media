@@ -47,6 +47,24 @@ Primary: LEGO company releases (archived copies at tech-insider.org/lego-mindsto
 Not used: "losing $1 million a day" (only on LinkedIn/blog posts, no primary source); exact piece counts.
 Note: 2004 figures were restated between the 2004 and 2005 releases (AR2004: 2004 pre-tax −1,237m continuing; 2006 release: −1,688m incl. discontinuing). The video uses the 2006 figures for 2004→2005 and the AR2004 figure for 2003.
 
+## CB004 · visa-swipe-fee · "Where your ~2% card fee goes (Visa)" (checked 1 Dec 2026)
+Primary: Visa Inc. Form 10-K for fiscal 2025 (filed Nov 2025; copy at fortune.com/company-assets/689/quartr/annual-report-10-k-db390-2025-11-06-09-56-12.pdf), Item 1 Business; Visa 8-K earnings release for fiscal Q4 and full-year 2026 (filed 27 Oct 2026, SEC accession 0001403161-26-000126; FY2026 10-K is 0001403161-26-000134, filed 5 Nov 2026). Second sources: Digital Transactions, "Visa posts a robust final quarter to fiscal 2026" (28 Oct 2026); Reuters via BNN Bloomberg / The Daily Record (10 Jun 2026) and Spokesman-Review (16 Nov 2026) on the merchant settlement; St. Louis Fed, "Banking Analytics: Credit and Debit Card Fees Collected by Banks Rose in 2025" (9 Apr 2026); Helcim, Visa USA interchange and card-brand fee tables (undated page, read 1 Dec 2026); Nevada State Treasurer, credit card assessment fees (rev. 01/2019).
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| store pays around $2 on $100 (credit card) | average fee 2.36% (Merchants Payments Coalition figure, as reported by Reuters); Visa consumer-credit interchange 1.51%–2.10% + $0.10 card-present (Helcim table) | Reuters 10 Jun 2026; Helcim |
+| biggest slice = interchange, goes to the card-issuing bank | "Generally, IRFs are paid by acquirers to issuers." | Visa 10-K FY2025, Item 1 |
+| Visa sets those rates | Visa sets default interchange (IRF) rates; it says its own fees "are not derived from IRFs or MDRs" | Visa 10-K FY2025, Item 1 |
+| Visa isn't a bank; doesn't issue cards or lend | "Visa is not a financial institution." "We do not issue cards, extend credit or set rates and fees for account holders of Visa products" | Visa 10-K FY2025, Item 1, p. 6 |
+| processor adds its own markup (varies) | acquirer pays the merchant "minus the merchant discount rate (MDR)"; MDR is set by the acquirer | Visa 10-K FY2025, Item 1 |
+| Visa's network fee: a fraction of 1% (on screen ≈0.14%, labelled typical US credit, processor-published) | Helcim "Visa Card-Brand 0.1400%"; Nevada Treasurer ".13% - Visa Assessment Fee - Credit" (2019) | Helcim; Nevada Treasurer (secondary, labelled as such) |
+| $45.9B in fiscal 2026 (year to 30 Sep 2026) | "Net revenue of $45.9B, an increase of 15%" | Visa 8-K 27 Oct 2026; Digital Transactions 28 Oct 2026 |
+| 74 billion transactions in three months; ≈800M a day | fiscal Q4 2026 processed transactions "were 74.2 billion, a 10% increase"; 74.2B ÷ 92 days (Jul–Sep) = 0.81B | Visa 8-K 27 Oct 2026; Digital Transactions; own arithmetic |
+| revenue types: processing, cross-border, services | service, data processing, international transaction, other revenue | Visa 10-K FY2025, Item 1 table |
+| $23.5B profit; more than half of every dollar (51¢) | "GAAP net income of $23.5B or $12.32 per share"; 23.5 ÷ 45.9 = 51.2% | Visa 8-K 27 Oct 2026; own arithmetic |
+| "owns the road your money travels on" | interpretation (network/toll metaphor), not a quote | — |
+Context not in the video (description only): Visa/Mastercard merchant settlement (0.1 pp cut for 5 years; standard consumer rates capped at 1.25% for 8 years) got preliminary approval 9 Jun 2026; final-approval hearing 16 Nov 2026, no ruling as of 17 Nov 2026 (Reuters/Spokesman-Review; Settlement Insight).
+Not used: the Nilson 2025 fee total (paywalled); St. Louis Fed $66B (issuer-side bank collections, different scope from merchant totals); the exact 3-way dollar split (the on-screen coin is labelled illustrative).
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.
