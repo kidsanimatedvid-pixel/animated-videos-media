@@ -1,2 +1,3 @@
 date,scope,video_id,metric_window,views,engaged_views,avg_view_pct,avg_view_duration_s,stayed_to_watch_pct,subs_gained,likes,comments,shares,traffic_top_source,notes
 2026-11-28,channel (kids era baseline),all,2026-11-20..2026-11-28,21,12,,,,,,,,YT_CHANNEL (15) / Shorts feed 0,pre-rebrand baseline from vidIQ traffic_sources; 4 subs total
+2026-12-01,channel,all,lifetime to 2026-12-01 ~14:00 UTC,216,,,,,,,,,,"vidIQ user_channels (free): 216 lifetime channel views (22 on 28 Nov kids-era), 4 subs, 2 public videos (CB001, CB002). Per-video 24 h/72 h numbers for CB001/CB002 not pulled: video_stats costs 5 cr and today (Tue) has no paid allowance; deferred to Thu 3 Dec top_videos call"
