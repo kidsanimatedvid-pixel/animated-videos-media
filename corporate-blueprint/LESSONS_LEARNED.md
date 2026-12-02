@@ -1,4 +1,5 @@
 # Lessons learned (newest first; keep each to one line)
+- 2026-12-02 · Accuracy/motion: "the year CUDA launched" was ambiguous (announced Nov 2006, SDK 2007, different fiscal years), so the VO now says "announced". The 2 fps strip showed 2–4 s empty openings (blank monitor, empty coin scene, bar waiting for its number): start each scene's drawing on its first frame and let numbers count up across the whole line.
 - 2026-12-01 · Layout: a label near the right edge (vault caption) and props near the kicker (¢ coins) only showed up on the contact sheet; check x ≤ 940 and y ≥ 380 for every label. Free calls give no per-video numbers (video_stats is 5 cr): plan the 24 h/72 h rows around the Mon/Thu paid calls.
 - 2026-11-30 · Sound: single-pass loudnorm let true peak reach +0.9 dBFS. Use loudnorm (TP −2) → volume +1.2 dB → alimiter 0.75, then measure with ebur128 peak=true. Ducking the music to 0.08 under the voice fixed the masked "Then".
 - 2026-11-30 · Hook: v1 put the contradiction in line 2 and scored 83. Put the "X wasn't the problem" twist in line 1. Kokoro can't say Danish names cleanly: drop the middle name in speech, keep the full name on screen.

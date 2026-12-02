@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-02 (Wed) · CB005 · production
+- vidIQ: balance 40 credits (resets 22 Dec). Free calls only (Wednesday): balance, user_channels, social_post_list, social_post_status. Balance still 40.
+- Slots: CB001 public 29 Nov; CB002 public 30 Nov; CB003 public 1 Dec; CB004 scheduled today 19:00 Jerusalem. First free day = Thu 3 Dec.
+- Channel (user_channels 2 Dec): 4 subs, 266 lifetime views (+50 since 1 Dec), 3 public videos. Per-video numbers still not pulled (video_stats = 5 cr; due Thu 3 Dec top_videos call).
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10):
+  1. NVIDIA's bet on AI before AI (CUDA): 22/20/17/8/7/9 = **83**. Fresh evidence (web, 2 Dec): NVIDIA "CUDA at 20" blog 16 Nov 2026; 8800 GTX 20-year post 5 Nov; record Q3 FY2027 ($115.8B) 17 Nov; leadership news drives NVIDIA searches. Angle sharpened: CUDA was built for scientists, AI found it. **Chosen** (calendar day 5).
+  2. How Netflix really makes money: 20/19/16/11/6/9 = 81 (CANDIDATE, not fact-checked)
+  3. Airlines overbook, yet almost no one is bumped: 21/17/19/9/7/8 = 81 (no fresh evidence)
+  4. Red Bull is a media company: 21/17/19/9/7/8 = 81 (no fresh evidence)
+  5. ASML: the machine every chipmaker needs: 22/17/17/8/7/9 = 80 (ASML 2025 results only)
+- Premise VERIFIED: NVIDIA blog 16 Nov 2026 (CUDA announced Nov 2006, SC06, 11M+ developers, AlexNet on two GPUs); NVIDIA 5 Nov 2026 (8800 GTX on shelves 8 Nov 2006, first CUDA-capable); NIPS 2012 paper (two GTX 580, 15.3% vs 26.2%); NVIDIA FY2007 release 13 Feb 2007 ($3.07B); Q3 FY2027 release 17 Nov 2026 ($115.8B, Data Center $107.6B). Context kept out of the video: Huang resigned as CEO (disclosed 12 Nov 2026), Kress interim CEO.
+- QC v1 (internal, strip) found 2–4 s empty openings in S2/S3/S8 and an ambiguous "launched"; fixed (VO now "announced"), re-rendered. Final QC = **86** (hook 17, story 18, animation 20, sound 8, originality 8, accuracy 10, technical 5).
+- Title options: (1) Why NVIDIA Dominates AI: A 2006 Tool Built for Scientists ✔ (2) How NVIDIA Won AI With Software Made for Scientists (3) How NVIDIA Went From $3B a Year to $115.8B a Quarter (4) NVIDIA Didn't Predict AI. It Built CUDA in 2006 (5) How NVIDIA Became an AI Giant (CUDA Explained).
+- Delivered: videos/2026-12-02/cb-005-nvidia-cuda-bet.mp4 (commit 24811ea); vidIQ upload 53295784-…; post f33d6626-b016-44eb-a381-15d37910f11b published to YouTube with publishAt Thu 3 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=I6Dix77agvA (private until then).
+
 ## 2026-12-01 (Tue) · CB004 · production
 - vidIQ: balance 40 credits (resets 22 Dec). Free calls only (Tuesday): balance, user_channels, social_post_list, social_post_status. No paid call. Balance still 40.
 - Slots: CB001 public 29 Nov; CB002 public 30 Nov 19:00; CB003 scheduled today 19:00 Jerusalem. First free day = Wed 2 Dec.

@@ -10,8 +10,9 @@
 | Music: "History Documentary" by The_Mountain | CB002 | pixabay.com/music/the_mountain-history-documentary-167616 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
 | Music: "Unsolved Story Documentary Music" by Diamond_Tunes | CB003 | pixabay.com/music/diamond_tunes-unsolved-story-documentary-music-187555 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` (row added 1 Dec 2026; was missing) |
 | Music: "Suspense Cinematic" by Sub_Clair | CB004 | pixabay.com/music/sub_clair-suspense-cinematic-633037 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
-| whoosh.wav, stamp.wav, shimmer.wav | CB001–CB004 | self-synthesised by `scripts/make_sfx.py` | own work | script in engine |
-| cb_tick.wav | CB001–CB004 | self-synthesised 28 Nov 2026 (numpy) | own work | this log |
+| Music: "Dark Mystery" by EchoBrainz | CB005 | pixabay.com/music/echobrainz-dark-mystery-637056 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
+| whoosh.wav, stamp.wav, shimmer.wav | CB001–CB005 | self-synthesised by `scripts/make_sfx.py` | own work | script in engine |
+| cb_tick.wav | CB001–CB005 | self-synthesised 28 Nov 2026 (numpy) | own work | this log |
 | Logo, banner, watermark, all drawings and animation | channel | original, made in this repo (HTML/SVG/Remotion) | own work | `corporate-blueprint/brand/` |
 
 **Not allowed:** company logos as artwork, product photos, news footage, likenesses of real people, voice clones, and any music or SFX without a row here. `public/sfx/tick.wav` (unknown provenance) is excluded.
