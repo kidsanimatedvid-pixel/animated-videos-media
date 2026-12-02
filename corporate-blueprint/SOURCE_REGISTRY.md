@@ -65,6 +65,22 @@ Primary: Visa Inc. Form 10-K for fiscal 2025 (filed Nov 2025; copy at fortune.co
 Context not in the video (description only): Visa/Mastercard merchant settlement (0.1 pp cut for 5 years; standard consumer rates capped at 1.25% for 8 years) got preliminary approval 9 Jun 2026; final-approval hearing 16 Nov 2026, no ruling as of 17 Nov 2026 (Reuters/Spokesman-Review; Settlement Insight).
 Not used: the Nilson 2025 fee total (paywalled); St. Louis Fed $66B (issuer-side bank collections, different scope from merchant totals); the exact 3-way dollar split (the on-screen coin is labelled illustrative).
 
+## CB005 · nvidia-cuda-bet · "NVIDIA's AI empire runs on software it made for scientists" (checked 2 Dec 2026)
+Primary: NVIDIA Q3 FY2027 results release, 17 Nov 2026 (investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/); NVIDIA blog "CUDA at 20: How the Platform Transformed Scientific Computing", 16 Nov 2026 (blogs.nvidia.com/blog/20-years-cuda/); NVIDIA GeForce news "GeForce 8800 GTX: Celebrating 20 Years Of Gaming And CUDA", 5 Nov 2026; NVIDIA FY2007 results release, 13 Feb 2007 (SEC 8-K exhibit, sec.gov/Archives/edgar/data/0001045810/000104581007000004/pressreleaseq407.htm); Krizhevsky, Sutskever & Hinton, "ImageNet Classification with Deep Convolutional Neural Networks", NIPS 2012 (papers.nips.cc/paper/4824). Second sources: Credence Research 18 Nov 2026 and Guru3D (Q3 FY2027 figures match); TweakTown / Jon Peddie Research on 8800 GTX as first CUDA-capable GPU.
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| Nov 2006: a gaming company selling graphics cards; 8800 GTX on shelves | "hit shop shelves November 8th, 2006"; "the first CUDA-capable graphics card" | NVIDIA GeForce news 5 Nov 2026; TweakTown |
+| same month NVIDIA announces CUDA; program a graphics chip for math, not just pixels | NVIDIA "announced CUDA in November 2006"; "extended accelerated computing beyond graphics use cases" | NVIDIA blog 16 Nov 2026 |
+| scientists start running simulations on it | brought to the scientific community at SC06; post title "transformed scientific computing" (physics/biology/climate icons labelled illustrative) | NVIDIA blog 16 Nov 2026 |
+| 2012, three Toronto researchers, AlexNet, two NVIDIA graphics cards | "five to six days on two NVIDIA GTX 580 3GB GPUs"; blog: "trained AlexNet on just two NVIDIA GPUs" | NIPS 2012 paper; NVIDIA blog |
+| wins ImageNet, 15% vs runner-up 26% (screen 15.3% vs 26.2%, top-5 test error) | "winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry" | NIPS 2012 paper (abstract) |
+| deep learning takes off and it runs on CUDA; 11M+ developers | "more than 11 million developers" build on CUDA | NVIDIA blog 16 Nov 2026 (interpretation: "takes off") |
+| the year CUDA launched, revenue $3 billion (screen $3.07B, FY2007 to 28 Jan 2007) | "Revenue for the fiscal year ended January 28, 2007 was a record $3.07 billion" | NVIDIA release 13 Feb 2007 (SEC) |
+| three months to Oct 2026: $115.8B; $107.6B data center | Q3 FY2027 (ended 25 Oct 2026) revenue $115.8B, up 103%; Data Center $107.6B | NVIDIA release 17 Nov 2026; Credence Research 18 Nov 2026 |
+| "built a door, AI walked through it" | interpretation, not a quote | — |
+Context not in the video: NVIDIA disclosed on 12 Nov 2026 that Jensen Huang resigned as CEO; Colette Kress is interim CEO and CFO (release 17 Nov 2026 quotes her with that title; Credence Research 18 Nov 2026). No reason given. Deliberately not mentioned or speculated on in the video.
+Not used: claims about what CUDA cost NVIDIA or how its stock reacted in 2006–2008 (no primary source found today).
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.
