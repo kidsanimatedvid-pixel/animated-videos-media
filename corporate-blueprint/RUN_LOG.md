@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-03 (Thu) · CB006 · production
+- vidIQ: balance 40 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Paid: 1 × channel_analytics top_videos (5 cr), the Thursday call, used for the overdue per-video rows. Balance after: 35.
+- Analytics (data lags ~1–2 days): CB001 222 views / 86 engaged / 61.7% avg viewed / 27 s; CB002 27 / 14 / 31.8% / 14 s; CB003 2 / 2 / 47.6%; CB004 not reported yet. 0 subs gained on any video; channel 285 lifetime views, 4 subs.
+- Slot check: CB005 holds 3 Dec 19:00; 4 Dec was free (social_post_list), so CB006 goes to Fri 4 Dec 19:00 Jerusalem.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 3 Dec (the paid call went to analytics):
+  1. Why printer ink costs so much (HP): 23/18/18/10/8/8 = **85**. HP's FY2026 results came out 24 Nov 2026: printing out-earned PCs ($3.08B vs $1.93B) on 2.7x less revenue; supplies $10.8B. Familiar consumer pain + fresh primary numbers. **Chosen.**
+  2. Hermès bags hard to buy: 23/17/17/8/8/10 = 83 (NUANCE)
+  3. Red Bull is a media company: 21/17/19/9/7/8 = 81 (record 2025 can sales reported Jan 2026)
+  4. Airlines overbook: 21/17/19/9/7/8 = 81
+  5. ASML (today's calendar slot): 22/16/17/7/7/9 = 78. Q3 2026 sales €11.7B (SEC 6-K), but B2B, low familiarity, and a chip story right after NVIDIA. Moved to day 22.
+- Premise: VERIFIED against the HP release PDF (twelve-month segment table) plus the GlobeNewswire copy; Lores quotes verbatim from The Register 19 Jan 2024 (PetaPixel/TechSpot same). Dropped: "printers sold at a loss" and cartridge-blocking lawsuits.
+- QC v1 (contact sheet): hook scene too small and top-heavy, labels past x=940 in the revenue split, razor emblem on the kicker, a printer body showing before it was drawn → fixed. Render: 12-month loop circle crossed the quote → replaced with a rounded frame and re-rendered. Final QC **85**.
+- Title options: (1) How HP Really Makes Money: Why Printer Ink Costs So Much ✔ (2) How HP Really Makes Money (Hint: Not the Printer) (3) HP Sold 2.7x More PCs. Printing Made More Profit (4) Why Printer Ink Is So Expensive (HP's Real Business) (5) How HP Makes More From Printing Than From PCs.
+- Delivered: videos/2026-12-03/cb-006-hp-printer-ink.mp4 (commit e39f093); vidIQ upload 5a22df24-713f-42ca-a4df-8a138492ee8f; post 65a1f0ab-f3ee-4315-a2d3-5c137ddd97ee published with publishAt Fri 4 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=CQsijicfkII (private until then).
+
 ## 2026-12-02 (Wed) · CB005 · production
 - vidIQ: balance 40 credits (resets 22 Dec). Free calls only (Wednesday): balance, user_channels, social_post_list, social_post_status. Balance still 40.
 - Slots: CB001 public 29 Nov; CB002 public 30 Nov; CB003 public 1 Dec; CB004 scheduled today 19:00 Jerusalem. First free day = Thu 3 Dec.

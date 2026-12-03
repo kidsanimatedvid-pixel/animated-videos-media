@@ -9,7 +9,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 3 | Short | Rise & fall | CB003 How LEGO nearly went broke (PRODUCED 30 Nov, scheduled 1 Dec 19:00) | VERIFIED | brick tower collapses, rebuilds |
 | 4 | Short | Secrets | Where your 2% swipe fee goes (Visa vs. banks) (PRODUCED 1 Dec, scheduled 2 Dec 19:00) | NUANCE | coin splits four ways |
 | 5 | Short | Strategies | NVIDIA's bet on AI before AI (CUDA, 2006) (PRODUCED 2 Dec, scheduled 3 Dec 19:00) | VERIFIED | 2006 chip, 2026 valuation |
-| 6 | Short | Monopolies | ASML: the machine every chipmaker needs | VERIFIED | one machine, one supplier |
+| 6 | Short | Secrets | How HP really makes money: printer ink (PRODUCED 3 Dec, scheduled 4 Dec 19:00) — swapped in for ASML | VERIFIED | sales bars flip into profit bars |
 | 7 | Short | Secrets | How Netflix really makes money (fact-check by day 6) | CANDIDATE | search demand ~68K/mo, low competition |
 | 8 | Short | Rise & fall | Blockbuster nearly won (Total Access) | NUANCE | the myth vs. the record |
 | 9 | Short | Secrets | Airlines overbook, yet almost no one is bumped | VERIFIED | seat map with 0.30 per 10,000 |
@@ -27,7 +27,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 20 | Short | Rise & fall | Nintendo survived every crisis | VERIFIED | playing card to Switch |
 | 21 | Short | Monopolies | BlackRock: whose money is it? | NUANCE | $15.5T owned by clients |
 | 22 | **Long-form #2** | Secrets | chosen from the best-performing Short of days 1–14 | | |
-| 22 | Short | Secrets | Why printer ink costs so much | VERIFIED | cheap printer, expensive drop |
+| 22 | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 6 on 3 Dec: chips two days running, B2B) | VERIFIED | one machine, one supplier |
 | 23 | Short | Monopolies | EssilorLuxottica and your glasses | CANDIDATE | |
 | 24 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
 | 25 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
