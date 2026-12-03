@@ -1,0 +1,661 @@
+{
+ "slug": "hp-printer-ink",
+ "total": 47.24,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "HP sold nearly three times more PCs than printing last year. Printing made more profit.",
+   "start": 0.25,
+   "end": 6.082,
+   "words": [
+    {
+     "w": "HP",
+     "s": 0.25,
+     "e": 0.53
+    },
+    {
+     "w": "sold",
+     "s": 0.53,
+     "e": 1.05
+    },
+    {
+     "w": "nearly",
+     "s": 1.05,
+     "e": 1.33
+    },
+    {
+     "w": "three",
+     "s": 1.33,
+     "e": 1.63
+    },
+    {
+     "w": "times",
+     "s": 1.63,
+     "e": 1.99
+    },
+    {
+     "w": "more",
+     "s": 1.99,
+     "e": 2.25
+    },
+    {
+     "w": "PCs",
+     "s": 2.25,
+     "e": 3.09
+    },
+    {
+     "w": "than",
+     "s": 3.09,
+     "e": 3.29
+    },
+    {
+     "w": "printing",
+     "s": 3.29,
+     "e": 3.59
+    },
+    {
+     "w": "last",
+     "s": 3.59,
+     "e": 3.91
+    },
+    {
+     "w": "year.",
+     "s": 3.91,
+     "e": 4.25
+    },
+    {
+     "w": "Printing",
+     "s": 4.59,
+     "e": 4.97
+    },
+    {
+     "w": "made",
+     "s": 4.97,
+     "e": 5.27
+    },
+    {
+     "w": "more",
+     "s": 5.27,
+     "e": 5.53
+    },
+    {
+     "w": "profit.",
+     "s": 5.53,
+     "e": 5.93
+    }
+   ],
+   "heard": "HP sold nearly three times more PCS than printing last year, printing made more profit.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "$44 billion of computers earned $1.9 billion.",
+   "start": 6.582,
+   "end": 10.725,
+   "words": [
+    {
+     "w": "$44",
+     "s": 6.582,
+     "e": 6.903
+    },
+    {
+     "w": "billion",
+     "s": 6.903,
+     "e": 7.627
+    },
+    {
+     "w": "of",
+     "s": 7.627,
+     "e": 7.949
+    },
+    {
+     "w": "computers",
+     "s": 7.949,
+     "e": 8.833
+    },
+    {
+     "w": "earned",
+     "s": 8.833,
+     "e": 9.476
+    },
+    {
+     "w": "$1.9",
+     "s": 9.476,
+     "e": 9.798
+    },
+    {
+     "w": "billion.",
+     "s": 9.798,
+     "e": 10.522
+    }
+   ],
+   "heard": "$44 billion of computers earned $1 .9 billion.",
+   "matched": false
+  },
+  {
+   "id": "L3",
+   "text": "$16.5 billion of printing earned $3.1 billion.",
+   "start": 11.025,
+   "end": 14.741,
+   "words": [
+    {
+     "w": "$16.5",
+     "s": 11.025,
+     "e": 11.378
+    },
+    {
+     "w": "billion",
+     "s": 11.378,
+     "e": 12.013
+    },
+    {
+     "w": "of",
+     "s": 12.013,
+     "e": 12.296
+    },
+    {
+     "w": "printing",
+     "s": 12.296,
+     "e": 13.002
+    },
+    {
+     "w": "earned",
+     "s": 13.002,
+     "e": 13.567
+    },
+    {
+     "w": "$3.1",
+     "s": 13.567,
+     "e": 13.849
+    },
+    {
+     "w": "billion.",
+     "s": 13.849,
+     "e": 14.485
+    }
+   ],
+   "heard": "16 .5 billion of printing earned 3 .1 billion.",
+   "matched": false
+  },
+  {
+   "id": "L4",
+   "text": "And the printers aren't really the business.",
+   "start": 15.241,
+   "end": 17.259,
+   "words": [
+    {
+     "w": "And",
+     "s": 15.241,
+     "e": 15.341
+    },
+    {
+     "w": "the",
+     "s": 15.341,
+     "e": 15.441
+    },
+    {
+     "w": "printers",
+     "s": 15.441,
+     "e": 15.781
+    },
+    {
+     "w": "aren't",
+     "s": 15.781,
+     "e": 16.241
+    },
+    {
+     "w": "really",
+     "s": 16.241,
+     "e": 16.461
+    },
+    {
+     "w": "the",
+     "s": 16.461,
+     "e": 16.641
+    },
+    {
+     "w": "business.",
+     "s": 16.641,
+     "e": 16.902
+    }
+   ],
+   "heard": "and the printers aren't really the business.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Ink and toner brought in $10.8 billion. About two of every three dollars printing made.",
+   "start": 17.559,
+   "end": 23.353,
+   "words": [
+    {
+     "w": "Ink",
+     "s": 17.559,
+     "e": 17.739
+    },
+    {
+     "w": "and",
+     "s": 17.739,
+     "e": 17.919
+    },
+    {
+     "w": "toner",
+     "s": 17.919,
+     "e": 18.339
+    },
+    {
+     "w": "brought",
+     "s": 18.339,
+     "e": 18.619
+    },
+    {
+     "w": "in",
+     "s": 18.619,
+     "e": 18.819
+    },
+    {
+     "w": "$10.8",
+     "s": 18.819,
+     "e": 19.119
+    },
+    {
+     "w": "billion.",
+     "s": 19.119,
+     "e": 19.659
+    },
+    {
+     "w": "About",
+     "s": 19.659,
+     "e": 20.039
+    },
+    {
+     "w": "two",
+     "s": 20.919,
+     "e": 21.239
+    },
+    {
+     "w": "of",
+     "s": 21.239,
+     "e": 21.539
+    },
+    {
+     "w": "every",
+     "s": 21.539,
+     "e": 21.679
+    },
+    {
+     "w": "three",
+     "s": 21.679,
+     "e": 21.899
+    },
+    {
+     "w": "dollars",
+     "s": 21.899,
+     "e": 22.279
+    },
+    {
+     "w": "printing",
+     "s": 22.279,
+     "e": 22.819
+    },
+    {
+     "w": "made.",
+     "s": 22.819,
+     "e": 23.199
+    }
+   ],
+   "heard": "Ink & Toner brought in $10 .8 billion, about two of every $3 printing made.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "It's the razor-and-blades model: sell the machine, then sell the refills for years.",
+   "start": 23.753,
+   "end": 28.381,
+   "words": [
+    {
+     "w": "It's",
+     "s": 23.753,
+     "e": 23.993
+    },
+    {
+     "w": "the",
+     "s": 23.993,
+     "e": 24.234
+    },
+    {
+     "w": "razor-and-blades",
+     "s": 24.234,
+     "e": 25.004
+    },
+    {
+     "w": "model:",
+     "s": 25.004,
+     "e": 25.341
+    },
+    {
+     "w": "sell",
+     "s": 25.341,
+     "e": 25.63
+    },
+    {
+     "w": "the",
+     "s": 25.63,
+     "e": 25.87
+    },
+    {
+     "w": "machine,",
+     "s": 25.87,
+     "e": 26.304
+    },
+    {
+     "w": "then",
+     "s": 26.304,
+     "e": 26.592
+    },
+    {
+     "w": "sell",
+     "s": 26.592,
+     "e": 26.881
+    },
+    {
+     "w": "the",
+     "s": 26.881,
+     "e": 27.122
+    },
+    {
+     "w": "refills",
+     "s": 27.122,
+     "e": 27.555
+    },
+    {
+     "w": "for",
+     "s": 27.555,
+     "e": 27.796
+    },
+    {
+     "w": "years.",
+     "s": 27.796,
+     "e": 28.133
+    }
+   ],
+   "heard": "It's the razor and blades model. Sell the machine, then sell the refills for years.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "In 2024, HP's CEO said it out loud: every printer is an investment.",
+   "start": 28.781,
+   "end": 33.846,
+   "words": [
+    {
+     "w": "In",
+     "s": 28.781,
+     "e": 28.881
+    },
+    {
+     "w": "2024,",
+     "s": 28.881,
+     "e": 29.541
+    },
+    {
+     "w": "HP's",
+     "s": 29.801,
+     "e": 30.461
+    },
+    {
+     "w": "CEO",
+     "s": 30.461,
+     "e": 30.801
+    },
+    {
+     "w": "said",
+     "s": 30.801,
+     "e": 31.301
+    },
+    {
+     "w": "it",
+     "s": 31.301,
+     "e": 31.421
+    },
+    {
+     "w": "out",
+     "s": 31.421,
+     "e": 31.541
+    },
+    {
+     "w": "loud:",
+     "s": 31.541,
+     "e": 31.881
+    },
+    {
+     "w": "every",
+     "s": 32.341,
+     "e": 32.581
+    },
+    {
+     "w": "printer",
+     "s": 32.581,
+     "e": 32.921
+    },
+    {
+     "w": "is",
+     "s": 32.921,
+     "e": 33.161
+    },
+    {
+     "w": "an",
+     "s": 33.161,
+     "e": 33.261
+    },
+    {
+     "w": "investment.",
+     "s": 33.261,
+     "e": 33.601
+    }
+   ],
+   "heard": "In 2024, HP's CEO said it out loud. Every printer is an investment.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "If a customer doesn't use HP supplies, it's a bad investment.",
+   "start": 34.145,
+   "end": 37.986,
+   "words": [
+    {
+     "w": "If",
+     "s": 34.146,
+     "e": 34.246
+    },
+    {
+     "w": "a",
+     "s": 34.246,
+     "e": 34.326
+    },
+    {
+     "w": "customer",
+     "s": 34.326,
+     "e": 34.706
+    },
+    {
+     "w": "doesn't",
+     "s": 34.706,
+     "e": 35.146
+    },
+    {
+     "w": "use",
+     "s": 35.146,
+     "e": 35.326
+    },
+    {
+     "w": "HP",
+     "s": 35.326,
+     "e": 35.686
+    },
+    {
+     "w": "supplies,",
+     "s": 35.686,
+     "e": 36.326
+    },
+    {
+     "w": "it's",
+     "s": 36.846,
+     "e": 37.046
+    },
+    {
+     "w": "a",
+     "s": 37.046,
+     "e": 37.066
+    },
+    {
+     "w": "bad",
+     "s": 37.066,
+     "e": 37.326
+    },
+    {
+     "w": "investment.",
+     "s": 37.326,
+     "e": 37.765
+    }
+   ],
+   "heard": "If a customer doesn't use HP supplies, it's a bad investment.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "His long-term goal? Make printing a subscription.",
+   "start": 38.286,
+   "end": 40.948,
+   "words": [
+    {
+     "w": "His",
+     "s": 38.286,
+     "e": 38.492
+    },
+    {
+     "w": "long-term",
+     "s": 38.492,
+     "e": 38.903
+    },
+    {
+     "w": "goal?",
+     "s": 38.903,
+     "e": 39.15
+    },
+    {
+     "w": "Make",
+     "s": 39.15,
+     "e": 39.396
+    },
+    {
+     "w": "printing",
+     "s": 39.396,
+     "e": 39.807
+    },
+    {
+     "w": "a",
+     "s": 39.807,
+     "e": 39.931
+    },
+    {
+     "w": "subscription.",
+     "s": 39.931,
+     "e": 40.506
+    }
+   ],
+   "heard": "His long -term goal make printing a subscription.",
+   "matched": false
+  },
+  {
+   "id": "L10",
+   "text": "So when you buy a printer, HP isn't selling you a machine. It's buying a customer.",
+   "start": 41.448,
+   "end": 46.042,
+   "words": [
+    {
+     "w": "So",
+     "s": 41.448,
+     "e": 41.588
+    },
+    {
+     "w": "when",
+     "s": 41.588,
+     "e": 41.768
+    },
+    {
+     "w": "you",
+     "s": 41.768,
+     "e": 41.868
+    },
+    {
+     "w": "buy",
+     "s": 41.868,
+     "e": 42.068
+    },
+    {
+     "w": "a",
+     "s": 42.068,
+     "e": 42.188
+    },
+    {
+     "w": "printer,",
+     "s": 42.188,
+     "e": 42.488
+    },
+    {
+     "w": "HP",
+     "s": 42.708,
+     "e": 42.948
+    },
+    {
+     "w": "isn't",
+     "s": 42.948,
+     "e": 43.468
+    },
+    {
+     "w": "selling",
+     "s": 43.468,
+     "e": 43.668
+    },
+    {
+     "w": "you",
+     "s": 43.668,
+     "e": 43.868
+    },
+    {
+     "w": "a",
+     "s": 43.868,
+     "e": 43.908
+    },
+    {
+     "w": "machine.",
+     "s": 43.908,
+     "e": 44.308
+    },
+    {
+     "w": "It's",
+     "s": 44.748,
+     "e": 44.988
+    },
+    {
+     "w": "buying",
+     "s": 44.988,
+     "e": 45.248
+    },
+    {
+     "w": "a",
+     "s": 45.248,
+     "e": 45.468
+    },
+    {
+     "w": "customer.",
+     "s": 45.468,
+     "e": 45.768
+    }
+   ],
+   "heard": "So when you buy a printer, HP isn't selling you a machine. It's buying a customer.",
+   "matched": true
+  }
+ ]
+}

@@ -81,6 +81,21 @@ Primary: NVIDIA Q3 FY2027 results release, 17 Nov 2026 (investor.nvidia.com/news
 Context not in the video: NVIDIA disclosed on 12 Nov 2026 that Jensen Huang resigned as CEO; Colette Kress is interim CEO and CFO (release 17 Nov 2026 quotes her with that title; Credence Research 18 Nov 2026). No reason given. Deliberately not mentioned or speculated on in the video.
 Not used: claims about what CUDA cost NVIDIA or how its stock reacted in 2006–2008 (no primary source found today).
 
+## CB006 · hp-printer-ink · "HP sold nearly 3x more PCs than printing; printing made more profit" (checked 3 Dec 2026)
+Primary: HP Inc. Q4/FY2026 earnings press release, 24 Nov 2026 (s203.q4cdn.com/918857832/files/content_files/Q4_26-HP-Inc-Earnings-Press-Release.pdf; GlobeNewswire copy via finviz.com/news/427100). Second sources: Thurrott "HP Revenues Up 9.3 Percent to $16 Billion" (Nov 2026, Q4 figures); The Register 19 Jan 2024 (Lores quotes from a CNBC interview), PetaPixel 24 Jan 2024 and TechSpot (same quotes).
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| HP sold nearly 3x more PCs than printing last year (screen 2.7x) | FY2026 (to 31 Oct 2026) net revenue: Personal Systems $43,982M; Printing $16,546M (43,982/16,546 = 2.66) | HP release 24 Nov 2026, twelve-month segment table |
+| $44B of computers earned $1.9B; 4.4% margin | Personal Systems earnings from operations $1,927M; operating margin 4.4% | same |
+| $16.5B of printing earned $3.1B; 18.6% margin | Printing earnings from operations $3,078M; operating margin 18.6% | same (footnote a: Print-as-a-Service moved into Printing from FY2026; FY2025 restated) |
+| ink and toner $10.8B, about 2 of every 3 printing dollars (screen ~65%) | Supplies $10,806M of Printing $16,546M = 65.3%; Commercial Printing $4,603M; Consumer Printing $1,137M | same |
+| Q4 cross-check (not on screen) | Q4 FY2026 Printing $4.3B at 19.7% margin; Personal Systems $11.8B at 3.0% | same release; Thurrott |
+| razor-and-blades model; cumulative-spend curve | interpretation; chart labelled illustrative | — |
+| "Every time a customer buys a printer, it's an investment for us." / "if that customer doesn't print enough or doesn't use our supplies, it's a bad investment." | Enrique Lores, HP CEO, CNBC interview, Jan 2024 | The Register 19 Jan 2024; PetaPixel 24 Jan 2024 |
+| long-term goal: "to make printing a subscription" | "our long-term objective is to make printing a subscription" (Lores) | The Register 19 Jan 2024 (event not named there); Yahoo News headline "HP CEO Says Goal Is to Make Printing a Subscription" (Jan 2024) |
+| "HP isn't selling you a machine. It's buying a customer." | interpretation, not a quote | — |
+Not used: claims that HP sells printers at a loss, and third-party cartridge blocking ("Dynamic Security") lawsuits — not needed for the mechanism and legally contested.
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.

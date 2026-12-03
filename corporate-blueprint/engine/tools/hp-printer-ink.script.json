@@ -1,0 +1,65 @@
+{
+ "slug": "hp-printer-ink",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "HP sold nearly three times more PCs than printing last year. Printing made more profit.",
+   "spoken": "H P sold nearly three times more P Cs than printing last year. Printing made more profit.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L2",
+   "text": "$44 billion of computers earned $1.9 billion.",
+   "spoken": "Forty-four billion dollars of computers earned one point nine billion.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "$16.5 billion of printing earned $3.1 billion.",
+   "spoken": "Sixteen and a half billion of printing earned three point one billion.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L4",
+   "text": "And the printers aren't really the business.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Ink and toner brought in $10.8 billion. About two of every three dollars printing made.",
+   "spoken": "Ink, and toner, brought in ten point eight billion dollars. About two of every three dollars printing made.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L6",
+   "text": "It's the razor-and-blades model: sell the machine, then sell the refills for years.",
+   "spoken": "It's the razor and blades model: sell the machine, then sell the refills for years.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "In 2024, HP's CEO said it out loud: every printer is an investment.",
+   "spoken": "In twenty twenty-four, H P's C E O said it out loud: every printer is an investment.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L8",
+   "text": "If a customer doesn't use HP supplies, it's a bad investment.",
+   "spoken": "If a customer doesn't use H P supplies, it's a bad investment.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L9",
+   "text": "His long-term goal? Make printing a subscription.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L10",
+   "text": "So when you buy a printer, HP isn't selling you a machine. It's buying a customer.",
+   "spoken": "So when you buy a printer, H P isn't selling you a machine. It's buying a customer."
+  }
+ ]
+}
