@@ -1,0 +1,53 @@
+{
+ "slug": "netflix-money",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Netflix has ads now. But this year, ads will bring in only about 5 cents of every Netflix dollar.",
+   "spoken": "Netflix has ads now. But this year, ads will bring in only about five cents of every Netflix dollar.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L2",
+   "text": "Almost everything else is subscriptions. Monthly payments, from people like you.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "Here's the trick. A show costs about the same to make whether one person watches it, or 300 million.",
+   "spoken": "Here's the trick. A show costs about the same to make, whether one person watches it, or three hundred million.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "So Netflix wins by getting more people to pay for the same shows.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L5",
+   "text": "In 2020, Netflix took in $25 billion, and 43 cents of every dollar went to content costs.",
+   "spoken": "In twenty twenty, Netflix took in twenty-five billion dollars, and forty-three cents of every dollar went to content costs.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L6",
+   "text": "By 2025, revenue hit $45 billion. Content costs grew, but slower: 36 cents per dollar.",
+   "spoken": "By twenty twenty-five, revenue hit forty-five billion. Content costs grew, but slower: thirty-six cents per dollar.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L7",
+   "text": "That gap is the business. Operating margin rose from 18% to almost 30%. This year, Netflix expects 31.5.",
+   "spoken": "That gap is the business. Operating margin rose from eighteen percent to almost thirty. This year, Netflix expects thirty-one and a half.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L8",
+   "text": "Netflix isn't really selling shows. It's selling the same shows, again and again, to over 325 million paid memberships.",
+   "spoken": "Netflix isn't really selling shows. It's selling the same shows, again and again, to over three hundred twenty-five million paid memberships."
+  }
+ ]
+}

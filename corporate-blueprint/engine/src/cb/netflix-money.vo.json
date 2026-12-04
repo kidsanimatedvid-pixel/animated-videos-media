@@ -1,0 +1,741 @@
+{
+ "slug": "netflix-money",
+ "total": 54.22,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Netflix has ads now. But this year, ads will bring in only about 5 cents of every Netflix dollar.",
+   "start": 0.25,
+   "end": 6.498,
+   "words": [
+    {
+     "w": "Netflix",
+     "s": 0.25,
+     "e": 0.51
+    },
+    {
+     "w": "has",
+     "s": 0.51,
+     "e": 0.83
+    },
+    {
+     "w": "ads",
+     "s": 0.83,
+     "e": 1.15
+    },
+    {
+     "w": "now.",
+     "s": 1.15,
+     "e": 1.47
+    },
+    {
+     "w": "But",
+     "s": 1.93,
+     "e": 2.09
+    },
+    {
+     "w": "this",
+     "s": 2.09,
+     "e": 2.31
+    },
+    {
+     "w": "year,",
+     "s": 2.31,
+     "e": 2.57
+    },
+    {
+     "w": "ads",
+     "s": 2.79,
+     "e": 3.11
+    },
+    {
+     "w": "will",
+     "s": 3.11,
+     "e": 3.29
+    },
+    {
+     "w": "bring",
+     "s": 3.29,
+     "e": 3.53
+    },
+    {
+     "w": "in",
+     "s": 3.53,
+     "e": 3.71
+    },
+    {
+     "w": "only",
+     "s": 3.71,
+     "e": 3.99
+    },
+    {
+     "w": "about",
+     "s": 3.99,
+     "e": 4.29
+    },
+    {
+     "w": "5",
+     "s": 4.29,
+     "e": 4.67
+    },
+    {
+     "w": "cents",
+     "s": 4.67,
+     "e": 5.01
+    },
+    {
+     "w": "of",
+     "s": 5.01,
+     "e": 5.23
+    },
+    {
+     "w": "every",
+     "s": 5.23,
+     "e": 5.49
+    },
+    {
+     "w": "Netflix",
+     "s": 5.49,
+     "e": 5.91
+    },
+    {
+     "w": "dollar.",
+     "s": 5.91,
+     "e": 6.31
+    }
+   ],
+   "heard": "Netflix has ads now, but this year, ads will bring in only about five cents of every Netflix dollar.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Almost everything else is subscriptions. Monthly payments, from people like you.",
+   "start": 6.998,
+   "end": 11.48,
+   "words": [
+    {
+     "w": "Almost",
+     "s": 6.998,
+     "e": 7.218
+    },
+    {
+     "w": "everything",
+     "s": 7.218,
+     "e": 7.678
+    },
+    {
+     "w": "else",
+     "s": 7.678,
+     "e": 8.018
+    },
+    {
+     "w": "is",
+     "s": 8.018,
+     "e": 8.218
+    },
+    {
+     "w": "subscriptions.",
+     "s": 8.218,
+     "e": 8.738
+    },
+    {
+     "w": "Monthly",
+     "s": 9.318,
+     "e": 9.718
+    },
+    {
+     "w": "payments,",
+     "s": 9.718,
+     "e": 10.158
+    },
+    {
+     "w": "from",
+     "s": 10.158,
+     "e": 10.518
+    },
+    {
+     "w": "people",
+     "s": 10.518,
+     "e": 10.818
+    },
+    {
+     "w": "like",
+     "s": 10.818,
+     "e": 11.098
+    },
+    {
+     "w": "you.",
+     "s": 11.098,
+     "e": 11.358
+    }
+   ],
+   "heard": "Almost everything else is subscriptions, monthly payments from people like you.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "Here's the trick. A show costs about the same to make whether one person watches it, or 300 million.",
+   "start": 11.88,
+   "end": 17.818,
+   "words": [
+    {
+     "w": "Here's",
+     "s": 11.88,
+     "e": 12.1
+    },
+    {
+     "w": "the",
+     "s": 12.1,
+     "e": 12.22
+    },
+    {
+     "w": "trick.",
+     "s": 12.22,
+     "e": 12.48
+    },
+    {
+     "w": "A",
+     "s": 12.78,
+     "e": 12.86
+    },
+    {
+     "w": "show",
+     "s": 12.86,
+     "e": 13.12
+    },
+    {
+     "w": "costs",
+     "s": 13.12,
+     "e": 13.56
+    },
+    {
+     "w": "about",
+     "s": 13.56,
+     "e": 13.76
+    },
+    {
+     "w": "the",
+     "s": 13.76,
+     "e": 13.94
+    },
+    {
+     "w": "same",
+     "s": 13.94,
+     "e": 14.18
+    },
+    {
+     "w": "to",
+     "s": 14.18,
+     "e": 14.36
+    },
+    {
+     "w": "make",
+     "s": 14.36,
+     "e": 14.64
+    },
+    {
+     "w": "whether",
+     "s": 14.94,
+     "e": 15.14
+    },
+    {
+     "w": "one",
+     "s": 15.14,
+     "e": 15.42
+    },
+    {
+     "w": "person",
+     "s": 15.42,
+     "e": 15.74
+    },
+    {
+     "w": "watches",
+     "s": 15.74,
+     "e": 16.18
+    },
+    {
+     "w": "it,",
+     "s": 16.18,
+     "e": 16.44
+    },
+    {
+     "w": "or",
+     "s": 16.44,
+     "e": 16.66
+    },
+    {
+     "w": "300",
+     "s": 16.66,
+     "e": 17.16
+    },
+    {
+     "w": "million.",
+     "s": 17.16,
+     "e": 17.56
+    }
+   ],
+   "heard": "Here's the trick, a show costs about the same to make, whether one person watches it or 300 million.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "So Netflix wins by getting more people to pay for the same shows.",
+   "start": 18.218,
+   "end": 21.856,
+   "words": [
+    {
+     "w": "So",
+     "s": 18.218,
+     "e": 18.338
+    },
+    {
+     "w": "Netflix",
+     "s": 18.338,
+     "e": 18.638
+    },
+    {
+     "w": "wins",
+     "s": 18.638,
+     "e": 19.098
+    },
+    {
+     "w": "by",
+     "s": 19.098,
+     "e": 19.418
+    },
+    {
+     "w": "getting",
+     "s": 19.418,
+     "e": 19.698
+    },
+    {
+     "w": "more",
+     "s": 19.698,
+     "e": 19.958
+    },
+    {
+     "w": "people",
+     "s": 19.958,
+     "e": 20.278
+    },
+    {
+     "w": "to",
+     "s": 20.278,
+     "e": 20.478
+    },
+    {
+     "w": "pay",
+     "s": 20.478,
+     "e": 20.698
+    },
+    {
+     "w": "for",
+     "s": 20.698,
+     "e": 20.858
+    },
+    {
+     "w": "the",
+     "s": 20.858,
+     "e": 20.998
+    },
+    {
+     "w": "same",
+     "s": 20.998,
+     "e": 21.238
+    },
+    {
+     "w": "shows.",
+     "s": 21.238,
+     "e": 21.598
+    }
+   ],
+   "heard": "So Netflix wins by getting more people to pay for the same shows.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "In 2020, Netflix took in $25 billion, and 43 cents of every dollar went to content costs.",
+   "start": 22.356,
+   "end": 29.31,
+   "words": [
+    {
+     "w": "In",
+     "s": 22.356,
+     "e": 22.456
+    },
+    {
+     "w": "2020,",
+     "s": 22.456,
+     "e": 22.996
+    },
+    {
+     "w": "Netflix",
+     "s": 23.356,
+     "e": 23.736
+    },
+    {
+     "w": "took",
+     "s": 23.736,
+     "e": 24.036
+    },
+    {
+     "w": "in",
+     "s": 24.036,
+     "e": 24.196
+    },
+    {
+     "w": "$25",
+     "s": 24.196,
+     "e": 24.796
+    },
+    {
+     "w": "billion,",
+     "s": 24.796,
+     "e": 25.176
+    },
+    {
+     "w": "and",
+     "s": 25.176,
+     "e": 26.216
+    },
+    {
+     "w": "43",
+     "s": 26.216,
+     "e": 26.896
+    },
+    {
+     "w": "cents",
+     "s": 26.896,
+     "e": 26.896
+    },
+    {
+     "w": "of",
+     "s": 26.896,
+     "e": 27.296
+    },
+    {
+     "w": "every",
+     "s": 27.296,
+     "e": 27.556
+    },
+    {
+     "w": "dollar",
+     "s": 27.556,
+     "e": 27.916
+    },
+    {
+     "w": "went",
+     "s": 27.916,
+     "e": 28.136
+    },
+    {
+     "w": "to",
+     "s": 28.136,
+     "e": 28.256
+    },
+    {
+     "w": "content",
+     "s": 28.256,
+     "e": 28.576
+    },
+    {
+     "w": "costs.",
+     "s": 28.576,
+     "e": 28.896
+    }
+   ],
+   "heard": "In 2020, Netflix took in $25 billion and $0 .43 of every dollar went to content costs.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "By 2025, revenue hit $45 billion. Content costs grew, but slower: 36 cents per dollar.",
+   "start": 29.71,
+   "end": 36.525,
+   "words": [
+    {
+     "w": "By",
+     "s": 29.71,
+     "e": 29.81
+    },
+    {
+     "w": "2025,",
+     "s": 29.81,
+     "e": 30.49
+    },
+    {
+     "w": "revenue",
+     "s": 30.87,
+     "e": 31.09
+    },
+    {
+     "w": "hit",
+     "s": 31.09,
+     "e": 31.39
+    },
+    {
+     "w": "$45",
+     "s": 31.39,
+     "e": 31.95
+    },
+    {
+     "w": "billion.",
+     "s": 31.95,
+     "e": 32.39
+    },
+    {
+     "w": "Content",
+     "s": 32.97,
+     "e": 33.33
+    },
+    {
+     "w": "costs",
+     "s": 33.33,
+     "e": 33.77
+    },
+    {
+     "w": "grew,",
+     "s": 33.77,
+     "e": 34.07
+    },
+    {
+     "w": "but",
+     "s": 34.23,
+     "e": 34.29
+    },
+    {
+     "w": "slower:",
+     "s": 34.29,
+     "e": 34.71
+    },
+    {
+     "w": "36",
+     "s": 35.11,
+     "e": 35.41
+    },
+    {
+     "w": "cents",
+     "s": 35.41,
+     "e": 35.81
+    },
+    {
+     "w": "per",
+     "s": 35.81,
+     "e": 36.03
+    },
+    {
+     "w": "dollar.",
+     "s": 36.03,
+     "e": 36.35
+    }
+   ],
+   "heard": "By 2025, revenue hit 45 billion. Content costs grew, but slower, 36 cents per dollar.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "That gap is the business. Operating margin rose from 18% to almost 30%. This year, Netflix expects 31.5.",
+   "start": 37.025,
+   "end": 44.87,
+   "words": [
+    {
+     "w": "That",
+     "s": 37.025,
+     "e": 37.421
+    },
+    {
+     "w": "gap",
+     "s": 37.421,
+     "e": 37.75
+    },
+    {
+     "w": "is",
+     "s": 37.75,
+     "e": 38.013
+    },
+    {
+     "w": "the",
+     "s": 38.013,
+     "e": 38.343
+    },
+    {
+     "w": "business.",
+     "s": 38.343,
+     "e": 39.001
+    },
+    {
+     "w": "Operating",
+     "s": 39.001,
+     "e": 39.726
+    },
+    {
+     "w": "margin",
+     "s": 39.726,
+     "e": 40.253
+    },
+    {
+     "w": "rose",
+     "s": 40.253,
+     "e": 40.648
+    },
+    {
+     "w": "from",
+     "s": 40.648,
+     "e": 41.043
+    },
+    {
+     "w": "18%",
+     "s": 41.043,
+     "e": 41.306
+    },
+    {
+     "w": "to",
+     "s": 41.306,
+     "e": 41.57
+    },
+    {
+     "w": "almost",
+     "s": 41.57,
+     "e": 42.097
+    },
+    {
+     "w": "30%.",
+     "s": 42.097,
+     "e": 42.36
+    },
+    {
+     "w": "This",
+     "s": 42.36,
+     "e": 42.755
+    },
+    {
+     "w": "year,",
+     "s": 42.755,
+     "e": 43.151
+    },
+    {
+     "w": "Netflix",
+     "s": 43.151,
+     "e": 43.743
+    },
+    {
+     "w": "expects",
+     "s": 43.743,
+     "e": 44.336
+    },
+    {
+     "w": "31.5.",
+     "s": 44.336,
+     "e": 44.665
+    }
+   ],
+   "heard": "That gap is the business. Operating margin rose from 18 % to almost 30. This year, Netflix expects 31 and a half.",
+   "matched": false
+  },
+  {
+   "id": "L8",
+   "text": "Netflix isn't really selling shows. It's selling the same shows, again and again, to over 325 million paid memberships.",
+   "start": 45.37,
+   "end": 53.023,
+   "words": [
+    {
+     "w": "Netflix",
+     "s": 45.37,
+     "e": 45.67
+    },
+    {
+     "w": "isn't",
+     "s": 45.67,
+     "e": 46.11
+    },
+    {
+     "w": "really",
+     "s": 46.11,
+     "e": 46.27
+    },
+    {
+     "w": "selling",
+     "s": 46.27,
+     "e": 46.59
+    },
+    {
+     "w": "shows.",
+     "s": 46.59,
+     "e": 47.01
+    },
+    {
+     "w": "It's",
+     "s": 47.63,
+     "e": 47.81
+    },
+    {
+     "w": "selling",
+     "s": 47.81,
+     "e": 48.01
+    },
+    {
+     "w": "the",
+     "s": 48.01,
+     "e": 48.19
+    },
+    {
+     "w": "same",
+     "s": 48.19,
+     "e": 48.43
+    },
+    {
+     "w": "shows,",
+     "s": 48.43,
+     "e": 48.83
+    },
+    {
+     "w": "again",
+     "s": 48.83,
+     "e": 49.27
+    },
+    {
+     "w": "and",
+     "s": 49.27,
+     "e": 49.47
+    },
+    {
+     "w": "again,",
+     "s": 49.47,
+     "e": 49.81
+    },
+    {
+     "w": "to",
+     "s": 49.81,
+     "e": 50.21
+    },
+    {
+     "w": "over",
+     "s": 50.21,
+     "e": 50.39
+    },
+    {
+     "w": "325",
+     "s": 50.39,
+     "e": 51.19
+    },
+    {
+     "w": "million",
+     "s": 51.19,
+     "e": 51.89
+    },
+    {
+     "w": "paid",
+     "s": 51.89,
+     "e": 52.23
+    },
+    {
+     "w": "memberships.",
+     "s": 52.23,
+     "e": 52.83
+    }
+   ],
+   "heard": "Netflix isn't really selling shows. It's selling the same shows again and again to over 325 million paid memberships.",
+   "matched": true
+  }
+ ]
+}

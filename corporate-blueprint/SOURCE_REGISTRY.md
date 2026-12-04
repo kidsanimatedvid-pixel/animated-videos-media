@@ -96,6 +96,21 @@ Primary: HP Inc. Q4/FY2026 earnings press release, 24 Nov 2026 (s203.q4cdn.com/9
 | "HP isn't selling you a machine. It's buying a customer." | interpretation, not a quote | — |
 Not used: claims that HP sells printers at a loss, and third-party cartridge blocking ("Dynamic Security") lawsuits — not needed for the mechanism and legally contested.
 
+## CB007 · netflix-money · "Ads are ~5¢ of Netflix's dollar; subscriptions + fixed content costs spread over more members drive the margin" (checked 4 Dec 2026)
+Primary: Netflix Q3 2026 shareholder letter, 20 Oct 2026 (SEC 8-K ex. 99.1: sec.gov/Archives/edgar/data/0001065280/000106528026000290/ex991_q326.htm); Netflix Q4 2025 shareholder letter, 20 Jan 2026 (s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf); Netflix Q4 2020 shareholder letter, 19 Jan 2021 (sec.gov/Archives/edgar/data/1065280/000106528021000037/ex991_q420.htm). Second sources: The Next Web 21 Oct 2026 "Netflix forecasts weak Q4 profit and cuts its 2026 ad sales target to $2.7B"; Marketing Dive 21 Oct 2026 "Netflix lowers ad revenue forecast by 10%".
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| ads ≈ 5¢ of every Netflix dollar this year | 2026 ad revenue expected ~$2.7B (cut from ~$3B); 2026 revenue forecast $51.1B → 5.3% | Q3 2026 letter; TNW + Marketing Dive 21 Oct 2026 |
+| almost everything else is subscriptions | revenue = membership fees + advertising; Q3 growth "driven primarily by subscription revenue" | Q3 2026 letter; Netflix 10-K revenue recognition |
+| a show costs about the same to make whatever the audience | interpretation (fixed production cost); dot grid and cost-per-member bar labelled illustrative | — |
+| 2020: $25B revenue, 43¢ of each $ to content costs | FY2020 revenue $24,996M; amortization of content assets $10,807M = 43.2% | Q4 2020 letter (income + cash-flow statements) |
+| 2025: $45B revenue, 36¢ per $ | FY2025 revenue $45,183M; amortization of content assets $16,422M = 36.3% | Q4 2025 letter |
+| revenue ×1.8, content costs ×1.5 (screen) | 45,183/24,996 = 1.81; 16,422/10,807 = 1.52 | computed from the two letters |
+| operating margin 18% → almost 30%; 31.5 expected this year | FY2020 18.3% (4,585/24,996); FY2025 29.5%; 2026 forecast 31.5% | Q4 2020 letter; Q4 2025 letter; Q3 2026 letter |
+| over 325 million paid memberships (Q4 2025) | "we crossed the 325M paid memberships milestone during the quarter"; Netflix no longer reports quarterly counts (none in the Q3 2026 letter) | Q4 2025 letter |
+| "Netflix isn't really selling shows…" | interpretation, not a quote | — |
+Not used: Warner Bros deal (Netflix declined to raise its bid 26 Feb 2026 and received a $2.8B break-up fee per Motley Fool 9 Mar 2026 — not needed for the mechanism); per-year margins 2021–2024 (not verified today, so the chart shows only 2020, 2025, 2026F); content cash spend ~$20B (derived, not stated).
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.
