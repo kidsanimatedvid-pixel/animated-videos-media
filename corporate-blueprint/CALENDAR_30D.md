@@ -10,7 +10,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 4 | Short | Secrets | Where your 2% swipe fee goes (Visa vs. banks) (PRODUCED 1 Dec, scheduled 2 Dec 19:00) | NUANCE | coin splits four ways |
 | 5 | Short | Strategies | NVIDIA's bet on AI before AI (CUDA, 2006) (PRODUCED 2 Dec, scheduled 3 Dec 19:00) | VERIFIED | 2006 chip, 2026 valuation |
 | 6 | Short | Secrets | How HP really makes money: printer ink (PRODUCED 3 Dec, scheduled 4 Dec 19:00) — swapped in for ASML | VERIFIED | sales bars flip into profit bars |
-| 7 | Short | Secrets | How Netflix really makes money (fact-check by day 6) | CANDIDATE | search demand ~68K/mo, low competition |
+| 7 | Short | Secrets | How Netflix really makes money (PRODUCED 4 Dec, scheduled 5 Dec 19:00) | VERIFIED | search demand ~68K/mo, low competition |
 | 8 | Short | Rise & fall | Blockbuster nearly won (Total Access) | NUANCE | the myth vs. the record |
 | 9 | Short | Secrets | Airlines overbook, yet almost no one is bumped | VERIFIED | seat map with 0.30 per 10,000 |
 | 10 | Short | Secrets | Red Bull is a media company | VERIFIED | can turns into a camera |

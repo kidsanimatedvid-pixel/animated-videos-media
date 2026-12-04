@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-04 (Fri) · CB007 · production
+- vidIQ: balance 35 credits at the start (resets 22 Dec). Free calls only (Friday): balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Balance still 35.
+- Analytics: channel 295 lifetime views (+10 since 3 Dec), 4 subs, 5 public videos. No per-video numbers today (no paid allowance); the 24 h/72 h rows for CB004–CB006 are due on the Mon 7 Dec top_videos call. No new numbers invented.
+- Slot check (social_post_list): CB006 holds Fri 4 Dec 19:00; Sat 5 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search + Netflix filings 4 Dec (no paid call on Fridays):
+  1. How Netflix really makes money (today's calendar slot): 22/20/17/11/6/9 = **85**. Search demand ~68K/mo at low competition (vidIQ 28 Nov); fresh primary data: Q3 2026 letter (20 Oct 2026) cut the 2026 ad forecast to ~$2.7B of $51.1B revenue; premise now VERIFIED. **Chosen.**
+  2. Hermès bags hard to buy: 23/17/17/8/8/10 = 83 (NUANCE)
+  3. Blockbuster nearly won (Total Access): 22/19/17/6/8/9 = 81 (NUANCE)
+  4. Red Bull is a media company: 21/17/19/9/7/8 = 81
+  5. Airlines overbook: 21/17/19/9/7/8 = 81
+- Premise: VERIFIED against Netflix shareholder letters Q4 2020 (19 Jan 2021), Q4 2025 (20 Jan 2026) and Q3 2026 (20 Oct 2026, SEC 8-K), plus TNW and Marketing Dive 21 Oct 2026. Dropped: the WBD bidding war (Netflix walked away 26 Feb 2026), unverified 2021–24 margins, the derived ~$20B content spend.
+- QC v1 (contact sheet): "95¢ / EVERYTHING ELSE" and "300,000,000" past x=940, cost-bar label wrapping over its bar, an empty second banknote showing before its line, an empty margin chart for ~3 s → all fixed before rendering. Final QC **85** (2 fps strip: viewer counter sits at 0 for ~3 s; accepted, noted as a lesson).
+- Title options: (1) How Netflix Really Makes Money (It's Not the Ads) ✔ (2) How Netflix Makes Money: Ads Are Just 5¢ of Each Dollar (3) Why Netflix Profits More Every Year (Same Shows, More Fans) (4) How Netflix Went From 18% to 30% Margins (5) Netflix Has Ads Now. They're Barely 5% of Its Money.
+- Delivered: videos/2026-12-04/cb-007-netflix-money.mp4 (commit 65063bd); vidIQ upload 23d92857-6e22-4fb9-8910-f6fa54ce67cb; post dd326ec5-0fba-46c4-a15a-11441dc95a2b published with publishAt Sat 5 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=W7DUVYapBUE (private until then).
+
 ## 2026-12-03 (Thu) · CB006 · production
 - vidIQ: balance 40 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Paid: 1 × channel_analytics top_videos (5 cr), the Thursday call, used for the overdue per-video rows. Balance after: 35.
 - Analytics (data lags ~1–2 days): CB001 222 views / 86 engaged / 61.7% avg viewed / 27 s; CB002 27 / 14 / 31.8% / 14 s; CB003 2 / 2 / 47.6%; CB004 not reported yet. 0 subs gained on any video; channel 285 lifetime views, 4 subs.

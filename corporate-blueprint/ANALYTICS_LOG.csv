@@ -6,3 +6,4 @@ date,scope,video_id,metric_window,views,engaged_views,avg_view_pct,avg_view_dura
 2026-12-03,video,CB002 LNIIDGVanyQ,~48–72h (public 30 Nov 17:00Z; same query),27,14,31.8,14,,0,5,0,0,,same call
 2026-12-03,video,CB003 ceZ8f1V7iao,~24h (public 1 Dec 17:00Z; same query),2,2,47.6,22,,0,1,0,0,,same call; likely only a partial first day reported
 2026-12-03,channel,all,lifetime to 2026-12-03 ~14:20 UTC,285,,,,,4,,,,,"vidIQ user_channels (free): 285 lifetime views (+19 since 2 Dec 12:00 UTC), 4 subs, 4 public videos. CB004 (public 2 Dec 17:00Z) not yet in Analytics"
+2026-12-04,channel,all,lifetime to 2026-12-04 ~14:00 UTC,295,,,,,4,,,,,"vidIQ user_channels (free): 295 lifetime views (+10 since 3 Dec 14:20 UTC), 4 subs, 5 public videos (CB006 goes public 4 Dec 17:00Z). Per-video 24 h/72 h/7 d rows for CB004/CB005 not pulled: Friday has no paid allowance (balance 35); due on Mon 7 Dec top_videos call"
