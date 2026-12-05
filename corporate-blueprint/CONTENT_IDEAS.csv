@@ -10,7 +10,7 @@ I005,Why Airlines Sell More Seats Than They Have,CS,21,17,19,9,7,8,81,VERIFIED,D
 I008,Why Red Bull Is a Media Company,CS,21,17,19,9,7,8,81,VERIFIED,"Media House, F1 teams, football clubs; €12.2B 2025"
 I013,How Disney Parks Make More Than Disney Films,CS,21,17,19,8,7,9,81,CANDIDATE,segment data in 10-K
 I030,The Company Behind Almost Every Pair of Glasses (EssilorLuxottica),HM,23,16,16,10,7,9,81,CANDIDATE,brands owned + retail
-I039,How Blockbuster Really Lost to Netflix,RF,22,19,17,6,8,9,81,NUANCE,Total Access near-win; Icahn; debt
+I039,How Blockbuster Really Lost to Netflix,RF,23,20,17,7,8,9,84,VERIFIED,"PRODUCED #008 (5 Dec 2026). Blockbuster 10-Qs 2007: online 3.0M (1 Apr) → ~3.6M (Q2); Netflix 10-Q Q2 2007: 6,797K → 6,742K + price cuts; 10-K FY2007: new CEO July 2007 cut Total Access ads/promotion, raised prices; Chapter 11 23 Sep 2010"
 I042,How Nintendo Survived Every Crisis,RF,21,18,18,7,8,9,81,VERIFIED,card maker 1889 → Switch
 I054,The Concorde: A Plane That Made No Money,RF,22,16,19,8,8,8,81,CANDIDATE,
 I058,How Emirates Built an Airline Empire in the Desert,BS,21,16,19,9,7,9,81,VERIFIED,8-hour reach; record profit FY25/26; subsidy claims contested

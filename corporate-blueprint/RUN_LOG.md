@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-05 (Sat) · CB008 · production
+- vidIQ: balance 35 credits at the start (resets 22 Dec). Free calls only (Saturday): balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Balance still 35.
+- Analytics: channel 354 lifetime views (+59 since 4 Dec 14:00 UTC), 4 subs, 6 public videos. No per-video numbers today (no paid allowance); 24 h/72 h/7 d rows for CB004–CB007 are due at the Sun 6 Dec weekly review (≤20 cr) or the Mon 7 Dec top_videos call. No numbers invented.
+- Slot check (social_post_list): CB007 holds Sat 5 Dec 19:00; Sun 6 Dec is free.
+- Experiments: E1 baseline (CB001–CB007) is complete in count but not yet measured at 72 h, so CB008 stays in the 18:00–21:00 window; E2 (posting time) is decided at the Sunday review.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search + SEC EDGAR 5 Dec (no paid call on Saturdays):
+  1. Blockbuster nearly won (Total Access), today's calendar slot: 23/20/17/7/8/9 = **84**. Netflix's own Q2 2007 10-Q shows a subscriber dip (6,797K → 6,742K) and price cuts under Total Access pressure; the CB007 Netflix Short goes live today (natural follow-on); evergreen "why Blockbuster failed" demand; premise now VERIFIED from filings. **Chosen.**
+  2. Hermès bags hard to buy: 23/17/17/8/8/10 = 83 (NUANCE; Q3 2026 leather goods +10.8%, Luxury Tribune/Idéal Investisseur Oct 2026)
+  3. Airlines overbook: 21/18/19/9/7/8 = 82 (DOT Air Travel Consumer Report, Nov 2026 edition; holiday travel)
+  4. Red Bull is a media company: 21/17/19/9/7/8 = 81
+  5. Nintendo survived every crisis: 21/18/18/7/8/9 = 81
+- Premise VERIFIED against Blockbuster 10-K FY2006 + FY2007 and 10-Qs Q1/Q2 2007, Netflix 10-Q Q2 2007 (all SEC EDGAR), Bloomberg/Law360 23 Sep 2010. Dropped: the 2000 "$50M offer" meeting, Icahn proxy-fight details (HBR 2011 summary page would not load), the Bend store, Keyes's bankruptcy-headline argument.
+- QC v1 (contact sheet): hook labels past x=940, "+1 FREE RENTAL" overlapping the return label, store over the source line, APR bar label counting through false values (1.7M), first S3 beat too empty, punch target past the margin → fixed before rendering. Final-mix Whisper heard "ran a DVD" → music ducked 0.08 → 0.065, audio re-rendered (wav, ~4 min) and re-muxed; second Whisper pass word-perfect. Final QC **85** (hook 17, story 18, animation 20, sound 8, originality 8, accuracy 9, technical 5).
+- Title options: (1) Why Blockbuster Failed: It Was Gaining on Netflix in 2007 ✔ (2) Why Blockbuster Failed (It Almost Beat Netflix First) (3) Blockbuster vs Netflix: The 2007 Comeback Nobody Remembers (4) How Blockbuster Almost Beat Netflix, Then Pulled Back (5) Netflix Was Losing Customers in 2007. Blockbuster Was Gaining. Options 2 and 4 overstate ("almost beat": 3.6M vs 6.74M), so 1 was chosen.
+- Delivered: videos/2026-12-05/cb-008-blockbuster-total-access.mp4 (commit d7c1fd3); vidIQ upload da3d85a3-0908-49df-8970-1f2a1168efbe; post d7a660d0-6058-4f95-a42c-70cd6e6a1eef published with publishAt Sun 6 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=QNcqxCeCIfI (private until then).
+
 ## 2026-12-04 (Fri) · CB007 · production
 - vidIQ: balance 35 credits at the start (resets 22 Dec). Free calls only (Friday): balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Balance still 35.
 - Analytics: channel 295 lifetime views (+10 since 3 Dec), 4 subs, 5 public videos. No per-video numbers today (no paid allowance); the 24 h/72 h rows for CB004–CB006 are due on the Mon 7 Dec top_videos call. No new numbers invented.
