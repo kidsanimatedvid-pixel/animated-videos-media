@@ -1,0 +1,64 @@
+{
+ "slug": "blockbuster-total-access",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In 2007, it was Netflix losing customers, and Blockbuster gaining them.",
+   "spoken": "In two thousand seven, it was Netflix losing customers, and Blockbuster gaining them.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L2",
+   "text": "The weapon was called Total Access.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "Rent a DVD by mail. Return it at a Blockbuster store, and walk out with a free movie.",
+   "spoken": "Rent a D V D by mail. Return it at a Blockbuster store, and walk out with a free movie.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "In six months, Blockbuster's online members doubled. By July: 3.6 million.",
+   "spoken": "In six months, Blockbuster's online members doubled. By July, three point six million.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Netflix slipped to 6.74 million, and cut its prices.",
+   "spoken": "Netflix slipped, to six point seven four million, and cut its prices.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L6",
+   "text": "But every free swap cost money: more discs on the shelves. Blockbuster's rental margin fell almost 8 points.",
+   "spoken": "But every free swap cost money: more discs on the shelves. Blockbuster's rental margin fell almost eight points.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "Then, in July 2007, a new CEO took over.",
+   "spoken": "Then, in July two thousand seven, a new C E O took over.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L8",
+   "text": "The new team raised prices, cut the ads, and played the offer down in stores. Many of the costliest members left.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L9",
+   "text": "In September 2010, Blockbuster filed for bankruptcy.",
+   "spoken": "In September twenty ten, Blockbuster filed for bankruptcy.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L10",
+   "text": "The famous story says Netflix crushed a sleeping giant. The filings show a giant that woke up, landed a punch, then pulled it back."
+  }
+ ]
+}

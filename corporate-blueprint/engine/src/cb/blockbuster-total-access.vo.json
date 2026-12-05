@@ -1,0 +1,776 @@
+{
+ "slug": "blockbuster-total-access",
+ "total": 54.37,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In 2007, it was Netflix losing customers, and Blockbuster gaining them.",
+   "start": 0.25,
+   "end": 5.097,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.25,
+     "e": 0.35
+    },
+    {
+     "w": "2007,",
+     "s": 0.35,
+     "e": 1.17
+    },
+    {
+     "w": "it",
+     "s": 1.51,
+     "e": 1.59
+    },
+    {
+     "w": "was",
+     "s": 1.59,
+     "e": 1.71
+    },
+    {
+     "w": "Netflix",
+     "s": 1.71,
+     "e": 2.11
+    },
+    {
+     "w": "losing",
+     "s": 2.11,
+     "e": 2.53
+    },
+    {
+     "w": "customers,",
+     "s": 2.53,
+     "e": 3.11
+    },
+    {
+     "w": "and",
+     "s": 3.11,
+     "e": 3.65
+    },
+    {
+     "w": "Blockbuster",
+     "s": 3.65,
+     "e": 4.31
+    },
+    {
+     "w": "gaining",
+     "s": 4.31,
+     "e": 4.69
+    },
+    {
+     "w": "them.",
+     "s": 4.69,
+     "e": 4.95
+    }
+   ],
+   "heard": "In 2007, it was Netflix losing customers and Blockbuster gaining them.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "The weapon was called Total Access.",
+   "start": 5.597,
+   "end": 7.594,
+   "words": [
+    {
+     "w": "The",
+     "s": 5.597,
+     "e": 5.677
+    },
+    {
+     "w": "weapon",
+     "s": 5.677,
+     "e": 5.957
+    },
+    {
+     "w": "was",
+     "s": 5.957,
+     "e": 6.197
+    },
+    {
+     "w": "called",
+     "s": 6.197,
+     "e": 6.457
+    },
+    {
+     "w": "Total",
+     "s": 6.457,
+     "e": 6.837
+    },
+    {
+     "w": "Access.",
+     "s": 6.837,
+     "e": 7.257
+    }
+   ],
+   "heard": "The weapon was called Total Access.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "Rent a DVD by mail. Return it at a Blockbuster store, and walk out with a free movie.",
+   "start": 7.894,
+   "end": 13.239,
+   "words": [
+    {
+     "w": "Rent",
+     "s": 7.894,
+     "e": 8.034
+    },
+    {
+     "w": "a",
+     "s": 8.034,
+     "e": 8.154
+    },
+    {
+     "w": "DVD",
+     "s": 8.154,
+     "e": 8.574
+    },
+    {
+     "w": "by",
+     "s": 8.574,
+     "e": 9.114
+    },
+    {
+     "w": "mail.",
+     "s": 9.114,
+     "e": 9.494
+    },
+    {
+     "w": "Return",
+     "s": 9.834,
+     "e": 10.294
+    },
+    {
+     "w": "it",
+     "s": 10.294,
+     "e": 10.574
+    },
+    {
+     "w": "at",
+     "s": 10.574,
+     "e": 10.674
+    },
+    {
+     "w": "a",
+     "s": 10.674,
+     "e": 10.774
+    },
+    {
+     "w": "Blockbuster",
+     "s": 10.774,
+     "e": 11.274
+    },
+    {
+     "w": "store,",
+     "s": 11.274,
+     "e": 11.694
+    },
+    {
+     "w": "and",
+     "s": 11.694,
+     "e": 11.934
+    },
+    {
+     "w": "walk",
+     "s": 11.934,
+     "e": 12.134
+    },
+    {
+     "w": "out",
+     "s": 12.134,
+     "e": 12.354
+    },
+    {
+     "w": "with",
+     "s": 12.354,
+     "e": 12.534
+    },
+    {
+     "w": "a",
+     "s": 12.534,
+     "e": 12.634
+    },
+    {
+     "w": "free",
+     "s": 12.634,
+     "e": 12.794
+    },
+    {
+     "w": "movie.",
+     "s": 12.794,
+     "e": 13.094
+    }
+   ],
+   "heard": "Rent a DVD by mail. Return it at a blockbuster store and walk out with a free movie.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "In six months, Blockbuster's online members doubled. By July: 3.6 million.",
+   "start": 13.639,
+   "end": 18.992,
+   "words": [
+    {
+     "w": "In",
+     "s": 13.639,
+     "e": 13.896
+    },
+    {
+     "w": "six",
+     "s": 13.896,
+     "e": 14.217
+    },
+    {
+     "w": "months,",
+     "s": 14.217,
+     "e": 14.731
+    },
+    {
+     "w": "Blockbuster's",
+     "s": 14.731,
+     "e": 15.631
+    },
+    {
+     "w": "online",
+     "s": 15.631,
+     "e": 16.145
+    },
+    {
+     "w": "members",
+     "s": 16.145,
+     "e": 16.723
+    },
+    {
+     "w": "doubled.",
+     "s": 16.723,
+     "e": 17.301
+    },
+    {
+     "w": "By",
+     "s": 17.301,
+     "e": 17.558
+    },
+    {
+     "w": "July:",
+     "s": 17.558,
+     "e": 17.944
+    },
+    {
+     "w": "3.6",
+     "s": 17.944,
+     "e": 18.201
+    },
+    {
+     "w": "million.",
+     "s": 18.201,
+     "e": 18.779
+    }
+   ],
+   "heard": "In six months, Blockbuster's online members doubled by July 3 .6 million.",
+   "matched": false
+  },
+  {
+   "id": "L5",
+   "text": "Netflix slipped to 6.74 million, and cut its prices.",
+   "start": 19.293,
+   "end": 23.216,
+   "words": [
+    {
+     "w": "Netflix",
+     "s": 19.292,
+     "e": 19.848
+    },
+    {
+     "w": "slipped",
+     "s": 19.848,
+     "e": 20.403
+    },
+    {
+     "w": "to",
+     "s": 20.403,
+     "e": 20.65
+    },
+    {
+     "w": "6.74",
+     "s": 20.65,
+     "e": 20.958
+    },
+    {
+     "w": "million,",
+     "s": 20.958,
+     "e": 21.514
+    },
+    {
+     "w": "and",
+     "s": 21.514,
+     "e": 21.822
+    },
+    {
+     "w": "cut",
+     "s": 21.822,
+     "e": 22.13
+    },
+    {
+     "w": "its",
+     "s": 22.13,
+     "e": 22.439
+    },
+    {
+     "w": "prices.",
+     "s": 22.439,
+     "e": 22.932
+    }
+   ],
+   "heard": "Netflix slipped to $6 .74 million and cut its prices.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "But every free swap cost money: more discs on the shelves. Blockbuster's rental margin fell almost 8 points.",
+   "start": 23.716,
+   "end": 30.488,
+   "words": [
+    {
+     "w": "But",
+     "s": 23.716,
+     "e": 23.816
+    },
+    {
+     "w": "every",
+     "s": 23.816,
+     "e": 24.056
+    },
+    {
+     "w": "free",
+     "s": 24.056,
+     "e": 24.316
+    },
+    {
+     "w": "swap",
+     "s": 24.316,
+     "e": 24.636
+    },
+    {
+     "w": "cost",
+     "s": 24.636,
+     "e": 24.996
+    },
+    {
+     "w": "money:",
+     "s": 24.996,
+     "e": 25.376
+    },
+    {
+     "w": "more",
+     "s": 25.696,
+     "e": 25.876
+    },
+    {
+     "w": "discs",
+     "s": 25.876,
+     "e": 26.216
+    },
+    {
+     "w": "on",
+     "s": 26.216,
+     "e": 26.456
+    },
+    {
+     "w": "the",
+     "s": 26.456,
+     "e": 26.556
+    },
+    {
+     "w": "shelves.",
+     "s": 26.556,
+     "e": 26.936
+    },
+    {
+     "w": "Blockbuster's",
+     "s": 27.596,
+     "e": 28.236
+    },
+    {
+     "w": "rental",
+     "s": 28.236,
+     "e": 28.456
+    },
+    {
+     "w": "margin",
+     "s": 28.456,
+     "e": 28.896
+    },
+    {
+     "w": "fell",
+     "s": 28.896,
+     "e": 29.196
+    },
+    {
+     "w": "almost",
+     "s": 29.196,
+     "e": 29.596
+    },
+    {
+     "w": "8",
+     "s": 29.596,
+     "e": 29.856
+    },
+    {
+     "w": "points.",
+     "s": 29.856,
+     "e": 30.196
+    }
+   ],
+   "heard": "But every free swap cost money, more discs on the shelves. Blockbuster's rental margin fell almost eight points.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Then, in July 2007, a new CEO took over.",
+   "start": 30.888,
+   "end": 34.389,
+   "words": [
+    {
+     "w": "Then,",
+     "s": 30.888,
+     "e": 31.008
+    },
+    {
+     "w": "in",
+     "s": 31.008,
+     "e": 31.168
+    },
+    {
+     "w": "July",
+     "s": 31.168,
+     "e": 31.368
+    },
+    {
+     "w": "2007,",
+     "s": 31.368,
+     "e": 32.348
+    },
+    {
+     "w": "a",
+     "s": 32.728,
+     "e": 32.828
+    },
+    {
+     "w": "new",
+     "s": 32.828,
+     "e": 33.008
+    },
+    {
+     "w": "CEO",
+     "s": 33.008,
+     "e": 33.508
+    },
+    {
+     "w": "took",
+     "s": 33.508,
+     "e": 33.948
+    },
+    {
+     "w": "over.",
+     "s": 33.948,
+     "e": 34.248
+    }
+   ],
+   "heard": "Then in July 2007, a new CEO took over.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "The new team raised prices, cut the ads, and played the offer down in stores. Many of the costliest members left.",
+   "start": 34.689,
+   "end": 41.456,
+   "words": [
+    {
+     "w": "The",
+     "s": 34.689,
+     "e": 34.769
+    },
+    {
+     "w": "new",
+     "s": 34.769,
+     "e": 34.889
+    },
+    {
+     "w": "team",
+     "s": 34.889,
+     "e": 35.109
+    },
+    {
+     "w": "raised",
+     "s": 35.109,
+     "e": 35.429
+    },
+    {
+     "w": "prices,",
+     "s": 35.429,
+     "e": 35.949
+    },
+    {
+     "w": "cut",
+     "s": 36.229,
+     "e": 36.369
+    },
+    {
+     "w": "the",
+     "s": 36.369,
+     "e": 36.529
+    },
+    {
+     "w": "ads,",
+     "s": 36.529,
+     "e": 36.869
+    },
+    {
+     "w": "and",
+     "s": 37.109,
+     "e": 37.149
+    },
+    {
+     "w": "played",
+     "s": 37.149,
+     "e": 37.369
+    },
+    {
+     "w": "the",
+     "s": 37.369,
+     "e": 37.549
+    },
+    {
+     "w": "offer",
+     "s": 37.549,
+     "e": 37.769
+    },
+    {
+     "w": "down",
+     "s": 37.769,
+     "e": 38.069
+    },
+    {
+     "w": "in",
+     "s": 38.069,
+     "e": 38.229
+    },
+    {
+     "w": "stores.",
+     "s": 38.229,
+     "e": 38.589
+    },
+    {
+     "w": "Many",
+     "s": 39.309,
+     "e": 39.569
+    },
+    {
+     "w": "of",
+     "s": 39.569,
+     "e": 39.769
+    },
+    {
+     "w": "the",
+     "s": 39.769,
+     "e": 39.909
+    },
+    {
+     "w": "costliest",
+     "s": 39.909,
+     "e": 40.489
+    },
+    {
+     "w": "members",
+     "s": 40.489,
+     "e": 40.829
+    },
+    {
+     "w": "left.",
+     "s": 40.829,
+     "e": 41.249
+    }
+   ],
+   "heard": "The new team raised prices, cut the ads, and played the offer down in stores. Many of the costliest members left.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "In September 2010, Blockbuster filed for bankruptcy.",
+   "start": 41.956,
+   "end": 45.323,
+   "words": [
+    {
+     "w": "In",
+     "s": 41.956,
+     "e": 42.076
+    },
+    {
+     "w": "September",
+     "s": 42.076,
+     "e": 42.396
+    },
+    {
+     "w": "2010,",
+     "s": 42.396,
+     "e": 43.056
+    },
+    {
+     "w": "Blockbuster",
+     "s": 43.436,
+     "e": 43.936
+    },
+    {
+     "w": "filed",
+     "s": 43.936,
+     "e": 44.336
+    },
+    {
+     "w": "for",
+     "s": 44.336,
+     "e": 44.536
+    },
+    {
+     "w": "bankruptcy.",
+     "s": 44.536,
+     "e": 44.836
+    }
+   ],
+   "heard": "In September 2010, Blockbuster filed for bankruptcy.",
+   "matched": true
+  },
+  {
+   "id": "L10",
+   "text": "The famous story says Netflix crushed a sleeping giant. The filings show a giant that woke up, landed a punch, then pulled it back.",
+   "start": 45.823,
+   "end": 53.175,
+   "words": [
+    {
+     "w": "The",
+     "s": 45.823,
+     "e": 45.903
+    },
+    {
+     "w": "famous",
+     "s": 45.903,
+     "e": 46.163
+    },
+    {
+     "w": "story",
+     "s": 46.163,
+     "e": 46.603
+    },
+    {
+     "w": "says",
+     "s": 46.603,
+     "e": 46.803
+    },
+    {
+     "w": "Netflix",
+     "s": 46.803,
+     "e": 47.223
+    },
+    {
+     "w": "crushed",
+     "s": 47.223,
+     "e": 47.623
+    },
+    {
+     "w": "a",
+     "s": 47.623,
+     "e": 47.823
+    },
+    {
+     "w": "sleeping",
+     "s": 47.823,
+     "e": 48.123
+    },
+    {
+     "w": "giant.",
+     "s": 48.123,
+     "e": 48.603
+    },
+    {
+     "w": "The",
+     "s": 49.183,
+     "e": 49.303
+    },
+    {
+     "w": "filings",
+     "s": 49.303,
+     "e": 49.823
+    },
+    {
+     "w": "show",
+     "s": 49.823,
+     "e": 50.023
+    },
+    {
+     "w": "a",
+     "s": 50.023,
+     "e": 50.143
+    },
+    {
+     "w": "giant",
+     "s": 50.143,
+     "e": 50.463
+    },
+    {
+     "w": "that",
+     "s": 50.463,
+     "e": 50.603
+    },
+    {
+     "w": "woke",
+     "s": 50.603,
+     "e": 50.803
+    },
+    {
+     "w": "up,",
+     "s": 50.803,
+     "e": 51.103
+    },
+    {
+     "w": "landed",
+     "s": 51.283,
+     "e": 51.523
+    },
+    {
+     "w": "a",
+     "s": 51.523,
+     "e": 51.683
+    },
+    {
+     "w": "punch,",
+     "s": 51.683,
+     "e": 51.943
+    },
+    {
+     "w": "then",
+     "s": 52.203,
+     "e": 52.323
+    },
+    {
+     "w": "pulled",
+     "s": 52.323,
+     "e": 52.583
+    },
+    {
+     "w": "it",
+     "s": 52.583,
+     "e": 52.743
+    },
+    {
+     "w": "back.",
+     "s": 52.743,
+     "e": 52.963
+    }
+   ],
+   "heard": "The famous story says Netflix crushed a sleeping giant. The filings show a giant that woke up, landed a punch, then pulled it back.",
+   "matched": true
+  }
+ ]
+}
