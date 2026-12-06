@@ -1,0 +1,51 @@
+{
+ "slug": "airline-overbooking",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Delta oversold so many seats, it needed 49,000 volunteers in three months, and bumped no one against their will.",
+   "spoken": "Delta oversold so many seats, it needed forty-nine thousand volunteers in three months, and bumped no one against their will.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "Airlines overbook because some ticket holders never show up.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "And once the door closes, an empty seat earns nothing.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L4",
+   "text": "So when everyone does show up, the gate becomes an auction. The offer rises until someone says yes.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Frontier, the same quarter: 841 volunteers, and 2,500 people bumped.",
+   "spoken": "Frontier, the same quarter: eight hundred forty-one volunteers, and twenty-five hundred people bumped.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "About 4% of the passengers. 69% of all the bumps.",
+   "spoken": "About four percent of the passengers. Sixty-nine percent of all the bumps.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L7",
+   "text": "American did 60% of all bumping in 2025. Now its gates can't close the door until enough volunteers say yes.",
+   "spoken": "American did sixty percent of all bumping in twenty twenty-five. Now its gates can't close the door until enough volunteers say yes.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "So getting bumped isn't bad luck. It's an airline that stopped bidding."
+  }
+ ]
+}

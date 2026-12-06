@@ -1,0 +1,626 @@
+{
+ "slug": "airline-overbooking",
+ "total": 44.23,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Delta oversold so many seats, it needed 49,000 volunteers in three months, and bumped no one against their will.",
+   "start": 0.25,
+   "end": 7.684,
+   "words": [
+    {
+     "w": "Delta",
+     "s": 0.25,
+     "e": 0.648
+    },
+    {
+     "w": "oversold",
+     "s": 0.648,
+     "e": 1.217
+    },
+    {
+     "w": "so",
+     "s": 1.217,
+     "e": 1.444
+    },
+    {
+     "w": "many",
+     "s": 1.444,
+     "e": 1.786
+    },
+    {
+     "w": "seats,",
+     "s": 1.786,
+     "e": 2.184
+    },
+    {
+     "w": "it",
+     "s": 2.184,
+     "e": 2.411
+    },
+    {
+     "w": "needed",
+     "s": 2.411,
+     "e": 2.866
+    },
+    {
+     "w": "49,000",
+     "s": 2.866,
+     "e": 3.264
+    },
+    {
+     "w": "volunteers",
+     "s": 3.264,
+     "e": 3.947
+    },
+    {
+     "w": "in",
+     "s": 3.947,
+     "e": 4.174
+    },
+    {
+     "w": "three",
+     "s": 4.174,
+     "e": 4.572
+    },
+    {
+     "w": "months,",
+     "s": 4.572,
+     "e": 5.028
+    },
+    {
+     "w": "and",
+     "s": 5.028,
+     "e": 5.312
+    },
+    {
+     "w": "bumped",
+     "s": 5.312,
+     "e": 5.767
+    },
+    {
+     "w": "no",
+     "s": 5.767,
+     "e": 5.994
+    },
+    {
+     "w": "one",
+     "s": 5.994,
+     "e": 6.279
+    },
+    {
+     "w": "against",
+     "s": 6.279,
+     "e": 6.791
+    },
+    {
+     "w": "their",
+     "s": 6.791,
+     "e": 7.189
+    },
+    {
+     "w": "will.",
+     "s": 7.189,
+     "e": 7.53
+    }
+   ],
+   "heard": "Delta oversold so many seats. It needed 49 ,000 volunteers in three months and bumped no one against their will.",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "Airlines overbook because some ticket holders never show up.",
+   "start": 8.084,
+   "end": 11.336,
+   "words": [
+    {
+     "w": "Airlines",
+     "s": 8.084,
+     "e": 8.444
+    },
+    {
+     "w": "overbook",
+     "s": 8.444,
+     "e": 9.064
+    },
+    {
+     "w": "because",
+     "s": 9.064,
+     "e": 9.404
+    },
+    {
+     "w": "some",
+     "s": 9.404,
+     "e": 9.704
+    },
+    {
+     "w": "ticket",
+     "s": 9.704,
+     "e": 10.004
+    },
+    {
+     "w": "holders",
+     "s": 10.004,
+     "e": 10.444
+    },
+    {
+     "w": "never",
+     "s": 10.444,
+     "e": 10.784
+    },
+    {
+     "w": "show",
+     "s": 10.784,
+     "e": 11.064
+    },
+    {
+     "w": "up.",
+     "s": 11.064,
+     "e": 11.264
+    }
+   ],
+   "heard": "Airlines overbook because some ticket holders never show up.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "And once the door closes, an empty seat earns nothing.",
+   "start": 11.586,
+   "end": 14.431,
+   "words": [
+    {
+     "w": "And",
+     "s": 11.586,
+     "e": 11.686
+    },
+    {
+     "w": "once",
+     "s": 11.686,
+     "e": 11.826
+    },
+    {
+     "w": "the",
+     "s": 11.826,
+     "e": 11.986
+    },
+    {
+     "w": "door",
+     "s": 11.986,
+     "e": 12.146
+    },
+    {
+     "w": "closes,",
+     "s": 12.146,
+     "e": 12.626
+    },
+    {
+     "w": "an",
+     "s": 12.866,
+     "e": 12.966
+    },
+    {
+     "w": "empty",
+     "s": 12.966,
+     "e": 13.266
+    },
+    {
+     "w": "seat",
+     "s": 13.266,
+     "e": 13.606
+    },
+    {
+     "w": "earns",
+     "s": 13.606,
+     "e": 13.846
+    },
+    {
+     "w": "nothing.",
+     "s": 13.846,
+     "e": 14.206
+    }
+   ],
+   "heard": "And once the door closes, an empty seat earns nothing.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "So when everyone does show up, the gate becomes an auction. The offer rises until someone says yes.",
+   "start": 14.781,
+   "end": 20.444,
+   "words": [
+    {
+     "w": "So",
+     "s": 14.781,
+     "e": 14.901
+    },
+    {
+     "w": "when",
+     "s": 14.901,
+     "e": 15.021
+    },
+    {
+     "w": "everyone",
+     "s": 15.021,
+     "e": 15.321
+    },
+    {
+     "w": "does",
+     "s": 15.321,
+     "e": 15.561
+    },
+    {
+     "w": "show",
+     "s": 15.561,
+     "e": 15.841
+    },
+    {
+     "w": "up,",
+     "s": 15.841,
+     "e": 16.081
+    },
+    {
+     "w": "the",
+     "s": 16.241,
+     "e": 16.301
+    },
+    {
+     "w": "gate",
+     "s": 16.301,
+     "e": 16.561
+    },
+    {
+     "w": "becomes",
+     "s": 16.561,
+     "e": 16.961
+    },
+    {
+     "w": "an",
+     "s": 16.961,
+     "e": 17.121
+    },
+    {
+     "w": "auction.",
+     "s": 17.121,
+     "e": 17.421
+    },
+    {
+     "w": "The",
+     "s": 18.021,
+     "e": 18.121
+    },
+    {
+     "w": "offer",
+     "s": 18.121,
+     "e": 18.401
+    },
+    {
+     "w": "rises",
+     "s": 18.401,
+     "e": 18.941
+    },
+    {
+     "w": "until",
+     "s": 18.941,
+     "e": 19.261
+    },
+    {
+     "w": "someone",
+     "s": 19.261,
+     "e": 19.661
+    },
+    {
+     "w": "says",
+     "s": 19.661,
+     "e": 19.921
+    },
+    {
+     "w": "yes.",
+     "s": 19.921,
+     "e": 20.201
+    }
+   ],
+   "heard": "So when everyone does show up, the gate becomes an auction. The offer rises until someone says yes.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Frontier, the same quarter: 841 volunteers, and 2,500 people bumped.",
+   "start": 20.794,
+   "end": 26.283,
+   "words": [
+    {
+     "w": "Frontier,",
+     "s": 20.794,
+     "e": 21.502
+    },
+    {
+     "w": "the",
+     "s": 21.502,
+     "e": 21.856
+    },
+    {
+     "w": "same",
+     "s": 21.856,
+     "e": 22.281
+    },
+    {
+     "w": "quarter:",
+     "s": 22.281,
+     "e": 22.919
+    },
+    {
+     "w": "841",
+     "s": 22.919,
+     "e": 23.273
+    },
+    {
+     "w": "volunteers,",
+     "s": 23.273,
+     "e": 24.122
+    },
+    {
+     "w": "and",
+     "s": 24.122,
+     "e": 24.476
+    },
+    {
+     "w": "2,500",
+     "s": 24.476,
+     "e": 24.901
+    },
+    {
+     "w": "people",
+     "s": 24.901,
+     "e": 25.468
+    },
+    {
+     "w": "bumped.",
+     "s": 25.468,
+     "e": 26.034
+    }
+   ],
+   "heard": "Frontier the same quarter, 841 volunteers and 2 ,500 people bumped.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "About 4% of the passengers. 69% of all the bumps.",
+   "start": 26.583,
+   "end": 30.827,
+   "words": [
+    {
+     "w": "About",
+     "s": 26.583,
+     "e": 27.073
+    },
+    {
+     "w": "4%",
+     "s": 27.073,
+     "e": 27.283
+    },
+    {
+     "w": "of",
+     "s": 27.283,
+     "e": 27.563
+    },
+    {
+     "w": "the",
+     "s": 27.563,
+     "e": 27.913
+    },
+    {
+     "w": "passengers.",
+     "s": 27.913,
+     "e": 28.753
+    },
+    {
+     "w": "69%",
+     "s": 28.753,
+     "e": 29.033
+    },
+    {
+     "w": "of",
+     "s": 29.033,
+     "e": 29.313
+    },
+    {
+     "w": "all",
+     "s": 29.313,
+     "e": 29.663
+    },
+    {
+     "w": "the",
+     "s": 29.663,
+     "e": 30.013
+    },
+    {
+     "w": "bumps.",
+     "s": 30.013,
+     "e": 30.503
+    }
+   ],
+   "heard": "About 4 % of the passengers, 69 % of all the bumps.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "American did 60% of all bumping in 2025. Now its gates can't close the door until enough volunteers say yes.",
+   "start": 31.177,
+   "end": 38.841,
+   "words": [
+    {
+     "w": "American",
+     "s": 31.177,
+     "e": 31.772
+    },
+    {
+     "w": "did",
+     "s": 31.772,
+     "e": 32.07
+    },
+    {
+     "w": "60%",
+     "s": 32.07,
+     "e": 32.308
+    },
+    {
+     "w": "of",
+     "s": 32.308,
+     "e": 32.546
+    },
+    {
+     "w": "all",
+     "s": 32.546,
+     "e": 32.843
+    },
+    {
+     "w": "bumping",
+     "s": 32.843,
+     "e": 33.379
+    },
+    {
+     "w": "in",
+     "s": 33.379,
+     "e": 33.617
+    },
+    {
+     "w": "2025.",
+     "s": 33.617,
+     "e": 33.974
+    },
+    {
+     "w": "Now",
+     "s": 33.974,
+     "e": 34.272
+    },
+    {
+     "w": "its",
+     "s": 34.272,
+     "e": 34.569
+    },
+    {
+     "w": "gates",
+     "s": 34.569,
+     "e": 34.986
+    },
+    {
+     "w": "can't",
+     "s": 34.986,
+     "e": 35.343
+    },
+    {
+     "w": "close",
+     "s": 35.343,
+     "e": 35.76
+    },
+    {
+     "w": "the",
+     "s": 35.76,
+     "e": 36.057
+    },
+    {
+     "w": "door",
+     "s": 36.057,
+     "e": 36.415
+    },
+    {
+     "w": "until",
+     "s": 36.415,
+     "e": 36.831
+    },
+    {
+     "w": "enough",
+     "s": 36.831,
+     "e": 37.307
+    },
+    {
+     "w": "volunteers",
+     "s": 37.307,
+     "e": 38.022
+    },
+    {
+     "w": "say",
+     "s": 38.022,
+     "e": 38.319
+    },
+    {
+     "w": "yes.",
+     "s": 38.319,
+     "e": 38.617
+    }
+   ],
+   "heard": "American did 60 % of all bumping in 2025. Now its gates can't close the door until enough volunteers say yes.",
+   "matched": false
+  },
+  {
+   "id": "L8",
+   "text": "So getting bumped isn't bad luck. It's an airline that stopped bidding.",
+   "start": 39.241,
+   "end": 43.029,
+   "words": [
+    {
+     "w": "So",
+     "s": 39.241,
+     "e": 39.381
+    },
+    {
+     "w": "getting",
+     "s": 39.381,
+     "e": 39.601
+    },
+    {
+     "w": "bumped",
+     "s": 39.601,
+     "e": 39.961
+    },
+    {
+     "w": "isn't",
+     "s": 39.961,
+     "e": 40.321
+    },
+    {
+     "w": "bad",
+     "s": 40.321,
+     "e": 40.541
+    },
+    {
+     "w": "luck.",
+     "s": 40.541,
+     "e": 40.861
+    },
+    {
+     "w": "It's",
+     "s": 41.281,
+     "e": 41.421
+    },
+    {
+     "w": "an",
+     "s": 41.421,
+     "e": 41.521
+    },
+    {
+     "w": "airline",
+     "s": 41.521,
+     "e": 41.841
+    },
+    {
+     "w": "that",
+     "s": 41.841,
+     "e": 42.201
+    },
+    {
+     "w": "stopped",
+     "s": 42.201,
+     "e": 42.481
+    },
+    {
+     "w": "bidding.",
+     "s": 42.481,
+     "e": 42.781
+    }
+   ],
+   "heard": "So getting bumped isn't bad luck. It's an airline that stopped bidding.",
+   "matched": true
+  }
+ ]
+}

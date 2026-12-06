@@ -12,17 +12,17 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 6 | Short | Secrets | How HP really makes money: printer ink (PRODUCED 3 Dec, scheduled 4 Dec 19:00) — swapped in for ASML | VERIFIED | sales bars flip into profit bars |
 | 7 | Short | Secrets | How Netflix really makes money (PRODUCED 4 Dec, scheduled 5 Dec 19:00) | VERIFIED | search demand ~68K/mo, low competition |
 | 8 | Short | Rise & fall | Blockbuster nearly won (Total Access) (PRODUCED 5 Dec, scheduled 6 Dec 19:00) | VERIFIED | the myth vs. the record |
-| 9 | Short | Secrets | Airlines overbook, yet almost no one is bumped | VERIFIED | seat map with 0.30 per 10,000 |
+| 9 | Short | Secrets | Airlines overbook: the gate is an auction (PRODUCED 6 Dec, scheduled 7 Dec 19:00) | VERIFIED | Delta 49,231 volunteers vs 0 bumped (Q3 2026) |
 | 10 | Short | Secrets | Red Bull is a media company | VERIFIED | can turns into a camera |
-| 11 | Short | Strategies | How Zara makes fashion fast | VERIFIED | design-to-store loop |
-| 12 | Short | Rise & fall | WeWork: long leases, short memberships | VERIFIED | mismatch clock |
-| 13 | Short | Strategies | Emirates built an empire in the desert | VERIFIED | 8-hour circle on a globe |
+| 11 | Short | Secrets | Coca-Cola barely bottles Coke (moved up from day 15, weekly review 6 Dec) | VERIFIED | concentrate drop to 200 bottlers |
+| 12 | Short | Strategies | How Zara makes fashion fast (moved from day 11) | VERIFIED | design-to-store loop |
+| 13 | Short | Secrets | Why Hermès bags are hard to buy (moved up from day 18) | NUANCE | one artisan, 18 hours |
 | 14 | Short | Psychology | IKEA's one-way path | NUANCE | maze from above (shortcuts shown) |
 | 15 | **Long-form #1** | Rise & fall | The Blockbuster story you were told is wrong (see LONGFORM_001.md) | NUANCE | |
-| 15 | Short | Secrets | Coca-Cola barely bottles Coke | VERIFIED | concentrate drop to 200 bottlers |
+| 15 | Short | Rise & fall | WeWork: long leases, short memberships (moved from day 12) | VERIFIED | mismatch clock |
 | 16 | Short | Rise & fall | How Nokia lost the phone war (not bankrupt) | NUANCE | 2010 share bar flips |
 | 17 | Short | Secrets | The business behind duty-free | NUANCE | airport concession split |
-| 18 | Short | Secrets | Why Hermès bags are hard to buy | NUANCE | one artisan, 18 hours |
+| 18 | Short | Strategies | Emirates built an empire in the desert (moved from day 13) | VERIFIED | 8-hour circle on a globe |
 | 19 | Short | Strategies | Rolex and the economics of scarcity (estimates labelled) | NUANCE | an empty display case |
 | 20 | Short | Rise & fall | Nintendo survived every crisis | VERIFIED | playing card to Switch |
 | 21 | Short | Monopolies | BlackRock: whose money is it? | NUANCE | $15.5T owned by clients |
@@ -41,3 +41,5 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 The weekly review re-orders the second half based on what wins.
 
 **Weekly review 29 Nov 2026:** no Corporate Blueprint video is public yet (CB001 is held until the audience default is set), so there is no performance data. One change, for search demand (CHANNEL_STRATEGY §9): Netflix moves into day 7, printer ink moves to day 22, and Disney parks goes back to the backlog. Day 1 still waits for the rebrand to go live. CB001 and CB002 form a ready buffer.
+
+**Weekly review 6 Dec 2026:** familiar consumer brands with a price or everyday-object hook lead by far (Costco 88 engaged views; McDonald's 20; abstract B2B/history topics 1–10). Days 10–14 now front-load consumer brands (Red Bull, Coca-Cola, Zara, Hermès, IKEA); WeWork and Emirates move to days 15 and 18. Shorts 9–14 also run experiment E2 (length 38–44 s).

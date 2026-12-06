@@ -8,3 +8,10 @@ date,scope,video_id,metric_window,views,engaged_views,avg_view_pct,avg_view_dura
 2026-12-03,channel,all,lifetime to 2026-12-03 ~14:20 UTC,285,,,,,4,,,,,"vidIQ user_channels (free): 285 lifetime views (+19 since 2 Dec 12:00 UTC), 4 subs, 4 public videos. CB004 (public 2 Dec 17:00Z) not yet in Analytics"
 2026-12-04,channel,all,lifetime to 2026-12-04 ~14:00 UTC,295,,,,,4,,,,,"vidIQ user_channels (free): 295 lifetime views (+10 since 3 Dec 14:20 UTC), 4 subs, 5 public videos (CB006 goes public 4 Dec 17:00Z). Per-video 24 h/72 h/7 d rows for CB004/CB005 not pulled: Friday has no paid allowance (balance 35); due on Mon 7 Dec top_videos call"
 2026-12-05,channel,all,lifetime to 2026-12-05 ~14:20 UTC,354,,,,,4,,,,,"vidIQ user_channels (free): 354 lifetime views (+59 since 4 Dec 14:00 UTC), 4 subs, 6 public videos (CB007 goes public 5 Dec 17:00Z). Per-video 24 h/72 h/7 d rows for CB004-CB007 not pulled: Saturday has no paid allowance (balance 35); due on Sun 6 Dec weekly review or Mon 7 Dec top_videos call"
+2026-12-06,video,CB001 efBeXjagthA,"~7d (public 29 Nov 20:08Z; YT Analytics 28 Nov–6 Dec, data lags ~1–2 days)",224,88,62.84,27,,0,6,0,0,,vidIQ channel_analytics top_videos (5 cr) queried 6 Dec ~14:30 UTC (weekly review)
+2026-12-06,video,CB002 LNIIDGVanyQ,~5–6d (public 30 Nov 17:00Z; same query),51,20,42.78,19,,0,5,0,0,,same call
+2026-12-06,video,CB003 ceZ8f1V7iao,~72h–5d (public 1 Dec 17:00Z; same query),8,7,35.68,17,,0,3,0,0,,same call
+2026-12-06,video,CB004 tSWuwNA8Z2k,~72h (public 2 Dec 17:00Z; same query),7,4,43.66,23,,0,3,0,0,,same call
+2026-12-06,video,CB005 I6Dix77agvA,~48–72h (public 3 Dec 17:00Z; same query),17,10,29.52,17,,0,2,0,0,,same call
+2026-12-06,video,CB006 CQsijicfkII,~24h (public 4 Dec 17:00Z; same query),2,1,107.31,51,,0,1,0,0,,same call; likely partial first day (avg % >100 = rewatch)
+2026-12-06,channel,all,lifetime to 2026-12-06 ~14:15 UTC,474,,,,,4,,,,,"vidIQ user_channels (free): 474 lifetime views (+120 since 5 Dec 14:20 UTC), 4 subs, 7 videos. CB007 (public 5 Dec 17:00Z) not yet in Analytics; CB008 goes public 6 Dec 17:00Z"
