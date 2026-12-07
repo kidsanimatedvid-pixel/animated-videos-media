@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-07 (Mon) · CB010 · production
+- vidIQ: balance 30 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Paid (Monday allowance, balance not below 30): 1 × channel_analytics top_videos (5 cr) for the overdue 72 h/7 d rows. Balance now 25, so Thursday has no paid call unless credits are added.
+- Analytics (data to ~5 Dec): CB005 NVIDIA 72 views / 35 engaged / 57.3% / 33 s (up from 10 engaged); CB006 HP 89 / 27 / 30.4%; CB002 51 / 20; CB004 8 / 5 / 51.1%; CB003 8 / 7. CB007 and CB008 not reported yet. 0 subs gained. Channel 510 lifetime views (+36 since 6 Dec 14:15 UTC), 4 subs.
+- Slot check (social_post_list): CB009 holds Mon 7 Dec 19:00; Tue 8 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 7 Dec (paid call went to analytics):
+  1. Hermès bags hard to buy: 23/18/17/9/7/10 = 84, but premise is NUANCE and freshly contested (Reuters 21 Oct 2026: "the Birkin bag is losing its scarcity appeal"), so not verified today.
+  2. Red Bull is a media company (calendar day 10): 21/18/19/9/7/8 = **82**. Fresh: record 2025 can volumes (Bloomberg/Salzburger Nachrichten 21 Jan 2026); familiar consumer object, which led the 6 Dec review. Premise VERIFIED. **Chosen.**
+  3. IKEA's one-way path: 22/17/19/7/6/8 = 79 (NUANCE)
+  4. Coca-Cola barely bottles Coke: 20/17/18/10/5/9 = 79 (FY2025 results 10 Feb 2026)
+  5. How Zara makes fashion fast: 21/17/17/7/6/9 = 77
+- Premise VERIFIED: Red Bull company profile (2025: 13.969bn cans, EUR 12.196bn), Salzburg24/APA and GuruFocus 21 Jan 2026; The Race 19 Sep 2026 + RacingNews365 23 May 2026 (both F1 teams owned by Red Bull GmbH); Red Bull Media House about page (2007; TV, audio, print); YouTube blog 14 Oct 2012 (8M+ concurrent streams). Dropped: "a third of revenue on marketing" (no primary source), Guinness record wording (page 404), Stratos altitude, a count of continents.
+- Script: "rent attention" was heard as "run attention" → "buy attention"; "three continents" → "around the world" (Red Bull also has a club in Japan). Contact sheet: right-edge labels and the live-stream grid drifted past x=940 with the scene push, the media-house box overlapped PRINT, stars formed a line, and the capsule covered its label → fixed. A stale background render (old composition, 1222 frames) was caught by the frame count and discarded. 2 fps strip: hook looked near-static for ~3 s → cars now overtake, track dashes run, ring rotates. Final Whisper word-perfect. Final QC **85** (hook 18, story 18, animation 19, sound 8, originality 8, accuracy 9, technical 5). Length 40.5 s (E2 target met).
+- Title options: (1) Why Red Bull Owns Two F1 Teams (It's a Media Company) ✔ (2) How Red Bull Really Makes Money: It Makes the Show (rejected: the money comes from cans) (3) Red Bull Sold 14 Billion Cans. Its Real Product Is Content (4) Why Red Bull Is Really a Media Company (5) Red Bull's Marketing Secret: It Doesn't Buy Ads (rejected: misleading, Red Bull does buy ads).
+- Delivered: videos/2026-12-07/cb-010-redbull-media.mp4 (commit e804cdf); vidIQ upload 815cfb4e-1fee-4d43-bf35-3e52d00d4b44; post e510e1e8-3d12-4eb6-bee2-72247c923200 published with publishAt Tue 8 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=6KNTnbrXn4Q (private until then).
+
 ## 2026-12-06 (Sun) · CB009 · weekly review + production
 - vidIQ: balance 35 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Paid: 1 × channel_analytics top_videos (5 cr) for the weekly review (≤20 allowed; kept to 5 so Monday's call stays possible). Balance now 30.
 - Analytics (data through ~4 Dec): CB001 224 views / 88 engaged / 62.8% / 27 s; CB002 51 / 20 / 42.8%; CB005 17 / 10 / 29.5%; CB003 8 / 7 / 35.7%; CB004 7 / 4 / 43.7%; CB006 2 / 1 (partial day). CB007 not reported yet. 0 subs gained on every video. Channel 474 lifetime views (+120 in 24 h), 4 subs.
