@@ -1,0 +1,50 @@
+{
+ "slug": "redbull-media",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Red Bull sells energy drinks. So why does it own two Formula One teams?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "Plus football clubs around the world, and its own media house making TV, audio and print.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "Most brands buy attention: they pay to put an ad inside someone else's show.",
+   "spoken": "Most brands buy attention. They pay to put an ad, inside someone else's show.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L4",
+   "text": "Red Bull makes the show.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L5",
+   "text": "In 2012, it sent a man to jump from the edge of space. YouTube counted more than 8 million live streams at once.",
+   "spoken": "In twenty twelve, it sent a man to jump from the edge of space. YouTube counted more than eight million live streams at once.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "Nobody skipped that ad.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "The cans still pay for it: almost 14 billion sold in 2025, worth \u20ac12.2 billion.",
+   "spoken": "The cans still pay for it. Almost fourteen billion sold in twenty twenty-five, worth twelve point two billion euros.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "Every race and every jump sells the next can. In effect, it's a media company that sells drinks."
+  }
+ ]
+}

@@ -15,3 +15,9 @@ date,scope,video_id,metric_window,views,engaged_views,avg_view_pct,avg_view_dura
 2026-12-06,video,CB005 I6Dix77agvA,~48–72h (public 3 Dec 17:00Z; same query),17,10,29.52,17,,0,2,0,0,,same call
 2026-12-06,video,CB006 CQsijicfkII,~24h (public 4 Dec 17:00Z; same query),2,1,107.31,51,,0,1,0,0,,same call; likely partial first day (avg % >100 = rewatch)
 2026-12-06,channel,all,lifetime to 2026-12-06 ~14:15 UTC,474,,,,,4,,,,,"vidIQ user_channels (free): 474 lifetime views (+120 since 5 Dec 14:20 UTC), 4 subs, 7 videos. CB007 (public 5 Dec 17:00Z) not yet in Analytics; CB008 goes public 6 Dec 17:00Z"
+2026-12-07,video,CB002 LNIIDGVanyQ,"~7d (public 30 Nov 17:00Z; YT Analytics 28 Nov–7 Dec, data lags ~1–2 days)",51,20,42.78,19,,0,5,0,0,,vidIQ channel_analytics top_videos (5 cr) queried 7 Dec ~12:20 UTC; unchanged since 6 Dec
+2026-12-07,video,CB003 ceZ8f1V7iao,~5–6d (public 1 Dec 17:00Z; same query),8,7,35.68,17,,0,3,0,0,,same call; unchanged since 6 Dec
+2026-12-07,video,CB004 tSWuwNA8Z2k,~4–5d (public 2 Dec 17:00Z; same query),8,5,51.09,27,,0,3,0,0,,same call
+2026-12-07,video,CB005 I6Dix77agvA,~72h–4d (public 3 Dec 17:00Z; same query),72,35,57.27,33,,0,5,0,0,,same call; up from 17 views / 10 engaged on 6 Dec
+2026-12-07,video,CB006 CQsijicfkII,~48–72h (public 4 Dec 17:00Z; same query),89,27,30.39,14,,0,3,0,0,,same call; up from 2 / 1 on 6 Dec
+2026-12-07,channel,all,lifetime to 2026-12-07 ~12:15 UTC,510,,,,,4,,,,,"vidIQ user_channels (free): 510 lifetime views (+36 since 6 Dec 14:15 UTC), 4 subs, 8 videos. CB007 (public 5 Dec 17:00Z) and CB008 (6 Dec 17:00Z) not yet in Analytics; CB009 goes public 7 Dec 17:00Z"

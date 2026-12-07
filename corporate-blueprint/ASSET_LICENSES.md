@@ -13,8 +13,9 @@
 | Music: "Dark Mystery" by EchoBrainz | CB005 | pixabay.com/music/echobrainz-dark-mystery-637056 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
 | Music: "Suspense Short" by alex_besss | CB006 | pixabay.com/music/alex_besss-suspense-short-636375 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
 | Music: "The Epic Dramatic Movie Score (Short)" by alex_besss | CB007 | pixabay.com/music/alex_besss-the-epic-dramatic-movie-score-short-636358 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
-| whoosh.wav, stamp.wav, shimmer.wav | CB001–CB009 | self-synthesised by `scripts/make_sfx.py` | own work | script in engine |
-| cb_tick.wav | CB001–CB009 | self-synthesised 28 Nov 2026 (numpy) | own work | this log |
+| Music: "Epic Sport Trap" by AudioEra | CB010 | pixabay.com/music/audioera-epic-sport-trap-637711 | Pixabay Content License (commercial use, no attribution) | engine `public/sfx/music_library.json` |
+| whoosh.wav, stamp.wav, shimmer.wav | CB001–CB010 | self-synthesised by `scripts/make_sfx.py` | own work | script in engine |
+| cb_tick.wav | CB001–CB010 | self-synthesised 28 Nov 2026 (numpy) | own work | this log |
 | Logo, banner, watermark, all drawings and animation | channel | original, made in this repo (HTML/SVG/Remotion) | own work | `corporate-blueprint/brand/` |
 
 **Not allowed:** company logos as artwork, product photos, news footage, likenesses of real people, voice clones, and any music or SFX without a row here. `public/sfx/tick.wav` (unknown provenance) is excluded.

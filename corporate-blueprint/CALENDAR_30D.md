@@ -13,7 +13,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 7 | Short | Secrets | How Netflix really makes money (PRODUCED 4 Dec, scheduled 5 Dec 19:00) | VERIFIED | search demand ~68K/mo, low competition |
 | 8 | Short | Rise & fall | Blockbuster nearly won (Total Access) (PRODUCED 5 Dec, scheduled 6 Dec 19:00) | VERIFIED | the myth vs. the record |
 | 9 | Short | Secrets | Airlines overbook: the gate is an auction (PRODUCED 6 Dec, scheduled 7 Dec 19:00) | VERIFIED | Delta 49,231 volunteers vs 0 bumped (Q3 2026) |
-| 10 | Short | Secrets | Red Bull is a media company | VERIFIED | can turns into a camera |
+| 10 | Short | Secrets | Red Bull is a media company (PRODUCED 7 Dec, scheduled 8 Dec 19:00) | VERIFIED | can + two F1 cars: "why?" |
 | 11 | Short | Secrets | Coca-Cola barely bottles Coke (moved up from day 15, weekly review 6 Dec) | VERIFIED | concentrate drop to 200 bottlers |
 | 12 | Short | Strategies | How Zara makes fashion fast (moved from day 11) | VERIFIED | design-to-store loop |
 | 13 | Short | Secrets | Why Hermès bags are hard to buy (moved up from day 18) | NUANCE | one artisan, 18 hours |
