@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-08 (Tue) · CB011 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Free calls only (Tuesday, and balance < 30): balance, user_channels, social_post_list, social_account_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
+- Analytics: channel 536 lifetime views (+26 since 7 Dec 12:15 UTC), 4 subs, 9 videos. No per-video rows today (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB010 stay open until credits return (22 Dec) or a free source appears.
+- Slot check (social_post_list): CB010 holds Tue 8 Dec 19:00; Wed 9 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 8 Dec (no paid call):
+  1. Hermès bags hard to buy: 23/17/17/8/7/10 = 82, premise NUANCE and contested (Reuters 21 Oct 2026), so not verified.
+  2. Coca-Cola barely bottles Coke (calendar day 11): 21/18/18/10/5/9 = **81**. Fresh: Q3 2026 results 27 Oct 2026 (op. margin 33.4%); familiar consumer object, which led the 6 Dec review. Premise VERIFIED. **Chosen.**
+  3. IKEA's one-way path: 22/17/19/7/6/8 = 79 (NUANCE; fresh: small-store openings 2026)
+  4. WeWork long leases / short memberships: 22/18/16/6/8/9 = 79
+  5. How Zara makes fashion fast: 21/18/17/7/6/9 = 78 (fresh: Inditex 9-month results 2 Dec 2026)
+- Premise VERIFIED: Coca-Cola system page (2.2B servings/day, 200+ bottlers, 950+ plants, Bottling Investments 52% of revenue 2015 → 12% 2025); 10-K FY2025 ("independent contractors", concentrate ops 85% of volume); Q3 2026 release 27 Oct 2026 (op. margin 33.4%). A fact-check after the first render found the FY2015 10-K as filed reportedly gives Bottling Investments 15.1%; the FY2016 10-K gives 51.7% for 2015 on the basis the company page uses (North American bottling inside the segment), so the 52% → 12% comparison stands, like for like. Dropped: gross margin 61.6% (machine summary only), bottler margins.
+- Script: dry VO heard "Then more" as "than more" and "bottlers Coca-Cola" as "Butler's" → "More than 200…", "the bottling businesses Coca-Cola owned" (also more exact than "plants"); pause after L5 lengthened so 12% stays on screen. Contact sheet: recipe placeholder box before its draw, 200+ over the node fan, labels under drum/chimney, empty 2015 column ~5 s, stacked plants, bottles past x=940 → fixed. Strip: static bottle at the start of S8 → bob + bubbles; re-rendered (1314 frames = expected). Final Whisper word-perfect. Final QC **85** (hook 17, story 18, animation 19, sound 8, originality 8, accuracy 10, technical 5). Length 43.9 s (E2 38–44 s met).
+- Title options: (1) How Coca-Cola Really Makes Money (It Sells the Concentrate) ✔ (2) Why Coca-Cola Doesn't Bottle Most of Its Drinks (3) How Coca-Cola Really Makes Money: It Sells the Recipe (rejected: "recipe" is our metaphor) (4) Coca-Cola's Business Model: 200 Bottlers Do the Work (5) How Coca-Cola Makes Money Without Bottling It (rejected: it still owns some bottlers).
+- Delivered: videos/2026-12-08/cb-011-coca-cola-concentrate.mp4 (commit 1bdf19c); vidIQ upload db488053-6415-4d96-b1d9-d41f328212f0; post 5880a54a-d648-4cd0-985e-57d1362b2fe1 published with publishAt Wed 9 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=NWgui46ccFw (private until then).
+
 ## 2026-12-07 (Mon) · CB010 · production
 - vidIQ: balance 30 credits at the start (resets 22 Dec). Free calls: balance, user_channels, social_post_list, social_post_status, video_upload, draft_create, publish. Paid (Monday allowance, balance not below 30): 1 × channel_analytics top_videos (5 cr) for the overdue 72 h/7 d rows. Balance now 25, so Thursday has no paid call unless credits are added.
 - Analytics (data to ~5 Dec): CB005 NVIDIA 72 views / 35 engaged / 57.3% / 33 s (up from 10 engaged); CB006 HP 89 / 27 / 30.4%; CB002 51 / 20; CB004 8 / 5 / 51.1%; CB003 8 / 7. CB007 and CB008 not reported yet. 0 subs gained. Channel 510 lifetime views (+36 since 6 Dec 14:15 UTC), 4 subs.
