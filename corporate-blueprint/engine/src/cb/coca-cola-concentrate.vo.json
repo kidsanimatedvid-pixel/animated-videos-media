@@ -1,0 +1,646 @@
+{
+ "slug": "coca-cola-concentrate",
+ "total": 43.19,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Coca-Cola's drinks are served 2.2 billion times a day. Yet the company doesn't bottle most of them.",
+   "start": 0.25,
+   "end": 6.406,
+   "words": [
+    {
+     "w": "Coca-Cola's",
+     "s": 0.25,
+     "e": 0.849
+    },
+    {
+     "w": "drinks",
+     "s": 0.849,
+     "e": 1.284
+    },
+    {
+     "w": "are",
+     "s": 1.284,
+     "e": 1.556
+    },
+    {
+     "w": "served",
+     "s": 1.556,
+     "e": 1.991
+    },
+    {
+     "w": "2.2",
+     "s": 1.991,
+     "e": 2.209
+    },
+    {
+     "w": "billion",
+     "s": 2.209,
+     "e": 2.699
+    },
+    {
+     "w": "times",
+     "s": 2.699,
+     "e": 3.08
+    },
+    {
+     "w": "a",
+     "s": 3.08,
+     "e": 3.243
+    },
+    {
+     "w": "day.",
+     "s": 3.243,
+     "e": 3.515
+    },
+    {
+     "w": "Yet",
+     "s": 3.515,
+     "e": 3.787
+    },
+    {
+     "w": "the",
+     "s": 3.787,
+     "e": 4.059
+    },
+    {
+     "w": "company",
+     "s": 4.059,
+     "e": 4.549
+    },
+    {
+     "w": "doesn't",
+     "s": 4.549,
+     "e": 4.984
+    },
+    {
+     "w": "bottle",
+     "s": 4.984,
+     "e": 5.419
+    },
+    {
+     "w": "most",
+     "s": 5.419,
+     "e": 5.746
+    },
+    {
+     "w": "of",
+     "s": 5.746,
+     "e": 5.964
+    },
+    {
+     "w": "them.",
+     "s": 5.964,
+     "e": 6.29
+    }
+   ],
+   "heard": "Coca -Cola's drinks are served 2 .2 billion times a day, yet the company doesn't bottle most of them.",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "It makes the concentrate: the part that holds the recipe.",
+   "start": 6.806,
+   "end": 10.154,
+   "words": [
+    {
+     "w": "It",
+     "s": 6.806,
+     "e": 6.906
+    },
+    {
+     "w": "makes",
+     "s": 6.906,
+     "e": 7.126
+    },
+    {
+     "w": "the",
+     "s": 7.126,
+     "e": 7.286
+    },
+    {
+     "w": "concentrate:",
+     "s": 7.286,
+     "e": 7.866
+    },
+    {
+     "w": "the",
+     "s": 8.346,
+     "e": 8.466
+    },
+    {
+     "w": "part",
+     "s": 8.466,
+     "e": 8.706
+    },
+    {
+     "w": "that",
+     "s": 8.706,
+     "e": 8.946
+    },
+    {
+     "w": "holds",
+     "s": 8.946,
+     "e": 9.246
+    },
+    {
+     "w": "the",
+     "s": 9.246,
+     "e": 9.486
+    },
+    {
+     "w": "recipe.",
+     "s": 9.486,
+     "e": 9.886
+    }
+   ],
+   "heard": "It makes the concentrate, the part that holds the recipe.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "More than 200 independent bottlers buy it, mix it, bottle it, and deliver it to stores.",
+   "start": 10.454,
+   "end": 15.533,
+   "words": [
+    {
+     "w": "More",
+     "s": 10.454,
+     "e": 10.574
+    },
+    {
+     "w": "than",
+     "s": 10.574,
+     "e": 10.754
+    },
+    {
+     "w": "200",
+     "s": 10.754,
+     "e": 11.214
+    },
+    {
+     "w": "independent",
+     "s": 11.214,
+     "e": 11.594
+    },
+    {
+     "w": "bottlers",
+     "s": 11.594,
+     "e": 12.214
+    },
+    {
+     "w": "buy",
+     "s": 12.214,
+     "e": 12.494
+    },
+    {
+     "w": "it,",
+     "s": 12.494,
+     "e": 12.694
+    },
+    {
+     "w": "mix",
+     "s": 12.914,
+     "e": 13.134
+    },
+    {
+     "w": "it,",
+     "s": 13.134,
+     "e": 13.354
+    },
+    {
+     "w": "bottle",
+     "s": 13.514,
+     "e": 13.854
+    },
+    {
+     "w": "it,",
+     "s": 13.854,
+     "e": 14.094
+    },
+    {
+     "w": "and",
+     "s": 14.274,
+     "e": 14.334
+    },
+    {
+     "w": "deliver",
+     "s": 14.334,
+     "e": 14.594
+    },
+    {
+     "w": "it",
+     "s": 14.594,
+     "e": 14.794
+    },
+    {
+     "w": "to",
+     "s": 14.794,
+     "e": 14.874
+    },
+    {
+     "w": "stores.",
+     "s": 14.874,
+     "e": 15.194
+    }
+   ],
+   "heard": "More than 200 independent bottlers buy it, mix it, bottle it, and deliver it to stores.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "The plants, the trucks, the heavy lifting: that's their business.",
+   "start": 15.833,
+   "end": 19.017,
+   "words": [
+    {
+     "w": "The",
+     "s": 15.833,
+     "e": 15.913
+    },
+    {
+     "w": "plants,",
+     "s": 15.913,
+     "e": 16.213
+    },
+    {
+     "w": "the",
+     "s": 16.373,
+     "e": 16.433
+    },
+    {
+     "w": "trucks,",
+     "s": 16.433,
+     "e": 16.753
+    },
+    {
+     "w": "the",
+     "s": 16.893,
+     "e": 16.973
+    },
+    {
+     "w": "heavy",
+     "s": 16.973,
+     "e": 17.173
+    },
+    {
+     "w": "lifting:",
+     "s": 17.173,
+     "e": 17.533
+    },
+    {
+     "w": "that's",
+     "s": 17.953,
+     "e": 18.193
+    },
+    {
+     "w": "their",
+     "s": 18.193,
+     "e": 18.353
+    },
+    {
+     "w": "business.",
+     "s": 18.353,
+     "e": 18.673
+    }
+   ],
+   "heard": "The plants, the trucks, the heavy lifting, that's their business.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "In 2015, the bottling businesses Coca-Cola owned brought in 52% of its revenue. By 2025, just 12%.",
+   "start": 19.417,
+   "end": 27.197,
+   "words": [
+    {
+     "w": "In",
+     "s": 19.417,
+     "e": 19.694
+    },
+    {
+     "w": "2015,",
+     "s": 19.694,
+     "e": 20.11
+    },
+    {
+     "w": "the",
+     "s": 20.11,
+     "e": 20.457
+    },
+    {
+     "w": "bottling",
+     "s": 20.457,
+     "e": 21.151
+    },
+    {
+     "w": "businesses",
+     "s": 21.151,
+     "e": 21.983
+    },
+    {
+     "w": "Coca-Cola",
+     "s": 21.983,
+     "e": 22.677
+    },
+    {
+     "w": "owned",
+     "s": 22.677,
+     "e": 23.162
+    },
+    {
+     "w": "brought",
+     "s": 23.162,
+     "e": 23.786
+    },
+    {
+     "w": "in",
+     "s": 23.786,
+     "e": 24.064
+    },
+    {
+     "w": "52%",
+     "s": 24.064,
+     "e": 24.341
+    },
+    {
+     "w": "of",
+     "s": 24.341,
+     "e": 24.619
+    },
+    {
+     "w": "its",
+     "s": 24.619,
+     "e": 24.966
+    },
+    {
+     "w": "revenue.",
+     "s": 24.966,
+     "e": 25.59
+    },
+    {
+     "w": "By",
+     "s": 25.59,
+     "e": 25.867
+    },
+    {
+     "w": "2025,",
+     "s": 25.867,
+     "e": 26.283
+    },
+    {
+     "w": "just",
+     "s": 26.283,
+     "e": 26.699
+    },
+    {
+     "w": "12%.",
+     "s": 26.699,
+     "e": 26.977
+    }
+   ],
+   "heard": "In 2015, the bottling business's Coca -Cola owned brought in 52 % of its revenue by 2025, just 12.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "It sold most of them to partners, and kept the recipe and the brand.",
+   "start": 27.897,
+   "end": 31.683,
+   "words": [
+    {
+     "w": "It",
+     "s": 27.897,
+     "e": 27.977
+    },
+    {
+     "w": "sold",
+     "s": 27.977,
+     "e": 28.277
+    },
+    {
+     "w": "most",
+     "s": 28.277,
+     "e": 28.577
+    },
+    {
+     "w": "of",
+     "s": 28.577,
+     "e": 28.777
+    },
+    {
+     "w": "them",
+     "s": 28.777,
+     "e": 28.897
+    },
+    {
+     "w": "to",
+     "s": 28.897,
+     "e": 29.037
+    },
+    {
+     "w": "partners,",
+     "s": 29.037,
+     "e": 29.497
+    },
+    {
+     "w": "and",
+     "s": 29.497,
+     "e": 29.957
+    },
+    {
+     "w": "kept",
+     "s": 29.957,
+     "e": 30.177
+    },
+    {
+     "w": "the",
+     "s": 30.177,
+     "e": 30.337
+    },
+    {
+     "w": "recipe",
+     "s": 30.337,
+     "e": 30.777
+    },
+    {
+     "w": "and",
+     "s": 30.777,
+     "e": 31.057
+    },
+    {
+     "w": "the",
+     "s": 31.057,
+     "e": 31.157
+    },
+    {
+     "w": "brand.",
+     "s": 31.157,
+     "e": 31.417
+    }
+   ],
+   "heard": "It sold most of them to partners and kept the recipe and the brand.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Last quarter, about a third of every sales dollar was operating profit.",
+   "start": 32.033,
+   "end": 35.974,
+   "words": [
+    {
+     "w": "Last",
+     "s": 32.033,
+     "e": 32.213
+    },
+    {
+     "w": "quarter,",
+     "s": 32.213,
+     "e": 32.633
+    },
+    {
+     "w": "about",
+     "s": 32.833,
+     "e": 33.013
+    },
+    {
+     "w": "a",
+     "s": 33.013,
+     "e": 33.193
+    },
+    {
+     "w": "third",
+     "s": 33.193,
+     "e": 33.433
+    },
+    {
+     "w": "of",
+     "s": 33.433,
+     "e": 33.653
+    },
+    {
+     "w": "every",
+     "s": 33.653,
+     "e": 33.853
+    },
+    {
+     "w": "sales",
+     "s": 33.853,
+     "e": 34.213
+    },
+    {
+     "w": "dollar",
+     "s": 34.213,
+     "e": 34.653
+    },
+    {
+     "w": "was",
+     "s": 34.653,
+     "e": 34.893
+    },
+    {
+     "w": "operating",
+     "s": 34.893,
+     "e": 35.313
+    },
+    {
+     "w": "profit.",
+     "s": 35.313,
+     "e": 35.653
+    }
+   ],
+   "heard": "Last quarter, about a third of every sales dollar was operating profit.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Coca-Cola doesn't really sell drinks. It sells the recipe, and lets its partners carry the bottles.",
+   "start": 36.374,
+   "end": 41.99,
+   "words": [
+    {
+     "w": "Coca-Cola",
+     "s": 36.374,
+     "e": 36.855
+    },
+    {
+     "w": "doesn't",
+     "s": 36.855,
+     "e": 37.24
+    },
+    {
+     "w": "really",
+     "s": 37.24,
+     "e": 37.625
+    },
+    {
+     "w": "sell",
+     "s": 37.625,
+     "e": 37.914
+    },
+    {
+     "w": "drinks.",
+     "s": 37.914,
+     "e": 38.299
+    },
+    {
+     "w": "It",
+     "s": 38.299,
+     "e": 38.491
+    },
+    {
+     "w": "sells",
+     "s": 38.491,
+     "e": 38.828
+    },
+    {
+     "w": "the",
+     "s": 38.828,
+     "e": 39.068
+    },
+    {
+     "w": "recipe,",
+     "s": 39.068,
+     "e": 39.453
+    },
+    {
+     "w": "and",
+     "s": 39.453,
+     "e": 39.694
+    },
+    {
+     "w": "lets",
+     "s": 39.694,
+     "e": 39.982
+    },
+    {
+     "w": "its",
+     "s": 39.982,
+     "e": 40.223
+    },
+    {
+     "w": "partners",
+     "s": 40.223,
+     "e": 40.704
+    },
+    {
+     "w": "carry",
+     "s": 40.704,
+     "e": 41.041
+    },
+    {
+     "w": "the",
+     "s": 41.041,
+     "e": 41.281
+    },
+    {
+     "w": "bottles.",
+     "s": 41.281,
+     "e": 41.714
+    }
+   ],
+   "heard": "Coca -Cola doesn't really sell drinks. It sells the recipe and lets its partners carry the bottles.",
+   "matched": false
+  }
+ ]
+}

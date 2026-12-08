@@ -1,0 +1,53 @@
+{
+ "slug": "coca-cola-concentrate",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Coca-Cola's drinks are served 2.2 billion times a day. Yet the company doesn't bottle most of them.",
+   "spoken": "Coca-Cola's drinks are served two point two billion times a day. Yet the company doesn't bottle most of them.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "It makes the concentrate: the part that holds the recipe.",
+   "spoken": "It makes the concentrate. The part that holds the recipe.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "More than 200 independent bottlers buy it, mix it, bottle it, and deliver it to stores.",
+   "spoken": "More than two hundred independent bottlers buy it, mix it, bottle it, and deliver it to stores.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L4",
+   "text": "The plants, the trucks, the heavy lifting: that's their business.",
+   "spoken": "The plants, the trucks, the heavy lifting. That's their business.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L5",
+   "text": "In 2015, the bottling businesses Coca-Cola owned brought in 52% of its revenue. By 2025, just 12%.",
+   "spoken": "In twenty fifteen, the bottling businesses Coca-Cola owned brought in fifty-two percent of its revenue. By twenty twenty-five, just twelve.",
+   "pauseAfter": 0.7
+  },
+  {
+   "id": "L6",
+   "text": "It sold most of them to partners, and kept the recipe and the brand.",
+   "pauseAfter": 0.35,
+   "spoken": "It sold most of them to partners, and kept the recipe, and the brand."
+  },
+  {
+   "id": "L7",
+   "text": "Last quarter, about a third of every sales dollar was operating profit.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "Coca-Cola doesn't really sell drinks. It sells the recipe, and lets its partners carry the bottles."
+  }
+ ]
+}
