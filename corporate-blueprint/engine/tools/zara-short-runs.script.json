@@ -1,0 +1,51 @@
+{
+ "slug": "zara-short-runs",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "For every 1,000 items Zara's owner sold in 2024, only about 6 were left over.",
+   "spoken": "For every thousand items Zara's owner sold in twenty twenty-four, only about six were left over.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "The trick isn't guessing better. It's guessing less.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L3",
+   "text": "A big share of its clothes is made close to home: Spain, Portugal, Morocco and Turkey.",
+   "spoken": "A big share of its clothes is made close to home. Spain, Portugal, Morocco, and Turkey.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L4",
+   "text": "So instead of ordering a whole season months ahead,",
+   "pauseAfter": 0.1
+  },
+  {
+   "id": "L5",
+   "text": "it makes short runs, watches what sells, and makes more of the winners mid-season.",
+   "spoken": "it makes short runs, watches what sells, and makes more of the winners, mid-season.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "Less guessing means less stock left over to discount.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "Last fiscal year, the group sold \u20ac39.9 billion and kept 58 cents of every euro after the cost of goods.",
+   "spoken": "Last fiscal year, the group sold thirty-nine point nine billion euros, and kept fifty-eight cents of every euro after the cost of goods.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L8",
+   "text": "Zara doesn't win by predicting fashion. It wins by waiting to see what you buy."
+  }
+ ]
+}

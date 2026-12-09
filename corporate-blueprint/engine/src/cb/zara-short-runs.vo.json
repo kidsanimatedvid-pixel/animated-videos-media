@@ -1,0 +1,616 @@
+{
+ "slug": "zara-short-runs",
+ "total": 39.4,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "For every 1,000 items Zara's owner sold in 2024, only about 6 were left over.",
+   "start": 0.25,
+   "end": 5.957,
+   "words": [
+    {
+     "w": "For",
+     "s": 0.25,
+     "e": 0.35
+    },
+    {
+     "w": "every",
+     "s": 0.35,
+     "e": 0.59
+    },
+    {
+     "w": "1,000",
+     "s": 0.59,
+     "e": 1.05
+    },
+    {
+     "w": "items",
+     "s": 1.05,
+     "e": 1.39
+    },
+    {
+     "w": "Zara's",
+     "s": 1.39,
+     "e": 2.03
+    },
+    {
+     "w": "owner",
+     "s": 2.03,
+     "e": 2.27
+    },
+    {
+     "w": "sold",
+     "s": 2.27,
+     "e": 2.65
+    },
+    {
+     "w": "in",
+     "s": 2.65,
+     "e": 2.87
+    },
+    {
+     "w": "2024,",
+     "s": 2.87,
+     "e": 3.65
+    },
+    {
+     "w": "only",
+     "s": 4.13,
+     "e": 4.45
+    },
+    {
+     "w": "about",
+     "s": 4.45,
+     "e": 4.73
+    },
+    {
+     "w": "6",
+     "s": 4.73,
+     "e": 5.11
+    },
+    {
+     "w": "were",
+     "s": 5.11,
+     "e": 5.33
+    },
+    {
+     "w": "left",
+     "s": 5.33,
+     "e": 5.49
+    },
+    {
+     "w": "over.",
+     "s": 5.49,
+     "e": 5.81
+    }
+   ],
+   "heard": "For every thousand items Zara's owner sold in 2024, only about six were left over.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "The trick isn't guessing better. It's guessing less.",
+   "start": 6.357,
+   "end": 8.843,
+   "words": [
+    {
+     "w": "The",
+     "s": 6.357,
+     "e": 6.417
+    },
+    {
+     "w": "trick",
+     "s": 6.417,
+     "e": 6.617
+    },
+    {
+     "w": "isn't",
+     "s": 6.617,
+     "e": 6.957
+    },
+    {
+     "w": "guessing",
+     "s": 6.957,
+     "e": 7.117
+    },
+    {
+     "w": "better.",
+     "s": 7.117,
+     "e": 7.517
+    },
+    {
+     "w": "It's",
+     "s": 7.817,
+     "e": 7.957
+    },
+    {
+     "w": "guessing",
+     "s": 7.957,
+     "e": 8.257
+    },
+    {
+     "w": "less.",
+     "s": 8.257,
+     "e": 8.577
+    }
+   ],
+   "heard": "The trick isn't guessing better, it's guessing less.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "A big share of its clothes is made close to home: Spain, Portugal, Morocco and Turkey.",
+   "start": 9.193,
+   "end": 14.562,
+   "words": [
+    {
+     "w": "A",
+     "s": 9.193,
+     "e": 9.273
+    },
+    {
+     "w": "big",
+     "s": 9.273,
+     "e": 9.453
+    },
+    {
+     "w": "share",
+     "s": 9.453,
+     "e": 9.693
+    },
+    {
+     "w": "of",
+     "s": 9.693,
+     "e": 9.833
+    },
+    {
+     "w": "its",
+     "s": 9.833,
+     "e": 9.933
+    },
+    {
+     "w": "clothes",
+     "s": 9.933,
+     "e": 10.273
+    },
+    {
+     "w": "is",
+     "s": 10.273,
+     "e": 10.493
+    },
+    {
+     "w": "made",
+     "s": 10.493,
+     "e": 10.693
+    },
+    {
+     "w": "close",
+     "s": 10.693,
+     "e": 10.973
+    },
+    {
+     "w": "to",
+     "s": 10.973,
+     "e": 11.173
+    },
+    {
+     "w": "home:",
+     "s": 11.173,
+     "e": 11.453
+    },
+    {
+     "w": "Spain,",
+     "s": 12.013,
+     "e": 12.413
+    },
+    {
+     "w": "Portugal,",
+     "s": 12.713,
+     "e": 13.033
+    },
+    {
+     "w": "Morocco",
+     "s": 13.353,
+     "e": 13.733
+    },
+    {
+     "w": "and",
+     "s": 14.013,
+     "e": 14.033
+    },
+    {
+     "w": "Turkey.",
+     "s": 14.033,
+     "e": 14.313
+    }
+   ],
+   "heard": "A big share of its clothes is made close to home, Spain, Portugal, Morocco, and Turkey.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "So instead of ordering a whole season months ahead,",
+   "start": 14.862,
+   "end": 17.584,
+   "words": [
+    {
+     "w": "So",
+     "s": 14.862,
+     "e": 15.022
+    },
+    {
+     "w": "instead",
+     "s": 15.022,
+     "e": 15.382
+    },
+    {
+     "w": "of",
+     "s": 15.382,
+     "e": 15.602
+    },
+    {
+     "w": "ordering",
+     "s": 15.602,
+     "e": 15.922
+    },
+    {
+     "w": "a",
+     "s": 15.922,
+     "e": 16.082
+    },
+    {
+     "w": "whole",
+     "s": 16.082,
+     "e": 16.302
+    },
+    {
+     "w": "season",
+     "s": 16.302,
+     "e": 16.682
+    },
+    {
+     "w": "months",
+     "s": 16.682,
+     "e": 17.002
+    },
+    {
+     "w": "ahead,",
+     "s": 17.002,
+     "e": 17.302
+    }
+   ],
+   "heard": "so instead of ordering a whole season months ahead.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "it makes short runs, watches what sells, and makes more of the winners mid-season.",
+   "start": 17.684,
+   "end": 21.923,
+   "words": [
+    {
+     "w": "it",
+     "s": 17.684,
+     "e": 17.857
+    },
+    {
+     "w": "makes",
+     "s": 17.857,
+     "e": 18.158
+    },
+    {
+     "w": "short",
+     "s": 18.158,
+     "e": 18.459
+    },
+    {
+     "w": "runs,",
+     "s": 18.459,
+     "e": 18.717
+    },
+    {
+     "w": "watches",
+     "s": 18.717,
+     "e": 19.104
+    },
+    {
+     "w": "what",
+     "s": 19.104,
+     "e": 19.362
+    },
+    {
+     "w": "sells,",
+     "s": 19.362,
+     "e": 19.663
+    },
+    {
+     "w": "and",
+     "s": 19.663,
+     "e": 19.878
+    },
+    {
+     "w": "makes",
+     "s": 19.878,
+     "e": 20.179
+    },
+    {
+     "w": "more",
+     "s": 20.179,
+     "e": 20.437
+    },
+    {
+     "w": "of",
+     "s": 20.437,
+     "e": 20.609
+    },
+    {
+     "w": "the",
+     "s": 20.609,
+     "e": 20.824
+    },
+    {
+     "w": "winners",
+     "s": 20.824,
+     "e": 21.211
+    },
+    {
+     "w": "mid-season.",
+     "s": 21.211,
+     "e": 21.684
+    }
+   ],
+   "heard": "It makes short runs, watches what sells, and makes more of the winners mid -season.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "Less guessing means less stock left over to discount.",
+   "start": 22.273,
+   "end": 24.892,
+   "words": [
+    {
+     "w": "Less",
+     "s": 22.273,
+     "e": 22.433
+    },
+    {
+     "w": "guessing",
+     "s": 22.433,
+     "e": 22.773
+    },
+    {
+     "w": "means",
+     "s": 22.773,
+     "e": 23.053
+    },
+    {
+     "w": "less",
+     "s": 23.053,
+     "e": 23.333
+    },
+    {
+     "w": "stock",
+     "s": 23.333,
+     "e": 23.693
+    },
+    {
+     "w": "left",
+     "s": 23.693,
+     "e": 23.893
+    },
+    {
+     "w": "over",
+     "s": 23.893,
+     "e": 24.173
+    },
+    {
+     "w": "to",
+     "s": 24.173,
+     "e": 24.353
+    },
+    {
+     "w": "discount.",
+     "s": 24.353,
+     "e": 24.613
+    }
+   ],
+   "heard": "Less guessing means less stock left over to discount.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Last fiscal year, the group sold \u20ac39.9 billion and kept 58 cents of every euro after the cost of goods.",
+   "start": 25.292,
+   "end": 32.965,
+   "words": [
+    {
+     "w": "Last",
+     "s": 25.292,
+     "e": 25.661
+    },
+    {
+     "w": "fiscal",
+     "s": 25.661,
+     "e": 26.153
+    },
+    {
+     "w": "year,",
+     "s": 26.153,
+     "e": 26.522
+    },
+    {
+     "w": "the",
+     "s": 26.522,
+     "e": 26.829
+    },
+    {
+     "w": "group",
+     "s": 26.829,
+     "e": 27.26
+    },
+    {
+     "w": "sold",
+     "s": 27.26,
+     "e": 27.629
+    },
+    {
+     "w": "\u20ac39.9",
+     "s": 27.629,
+     "e": 27.936
+    },
+    {
+     "w": "billion",
+     "s": 27.936,
+     "e": 28.49
+    },
+    {
+     "w": "and",
+     "s": 28.49,
+     "e": 28.797
+    },
+    {
+     "w": "kept",
+     "s": 28.797,
+     "e": 29.166
+    },
+    {
+     "w": "58",
+     "s": 29.166,
+     "e": 29.412
+    },
+    {
+     "w": "cents",
+     "s": 29.412,
+     "e": 29.843
+    },
+    {
+     "w": "of",
+     "s": 29.843,
+     "e": 30.089
+    },
+    {
+     "w": "every",
+     "s": 30.089,
+     "e": 30.519
+    },
+    {
+     "w": "euro",
+     "s": 30.519,
+     "e": 30.888
+    },
+    {
+     "w": "after",
+     "s": 30.888,
+     "e": 31.319
+    },
+    {
+     "w": "the",
+     "s": 31.319,
+     "e": 31.626
+    },
+    {
+     "w": "cost",
+     "s": 31.626,
+     "e": 31.995
+    },
+    {
+     "w": "of",
+     "s": 31.995,
+     "e": 32.241
+    },
+    {
+     "w": "goods.",
+     "s": 32.241,
+     "e": 32.672
+    }
+   ],
+   "heard": "Last fiscal year, the group sold 39 .9 billion euros and kept 58 cents of every euro after the cost of goods.",
+   "matched": false
+  },
+  {
+   "id": "L8",
+   "text": "Zara doesn't win by predicting fashion. It wins by waiting to see what you buy.",
+   "start": 33.415,
+   "end": 38.204,
+   "words": [
+    {
+     "w": "Zara",
+     "s": 33.415,
+     "e": 33.735
+    },
+    {
+     "w": "doesn't",
+     "s": 33.735,
+     "e": 34.115
+    },
+    {
+     "w": "win",
+     "s": 34.115,
+     "e": 34.315
+    },
+    {
+     "w": "by",
+     "s": 34.315,
+     "e": 34.575
+    },
+    {
+     "w": "predicting",
+     "s": 34.575,
+     "e": 34.975
+    },
+    {
+     "w": "fashion.",
+     "s": 34.975,
+     "e": 35.475
+    },
+    {
+     "w": "It",
+     "s": 36.075,
+     "e": 36.135
+    },
+    {
+     "w": "wins",
+     "s": 36.135,
+     "e": 36.415
+    },
+    {
+     "w": "by",
+     "s": 36.415,
+     "e": 36.715
+    },
+    {
+     "w": "waiting",
+     "s": 36.715,
+     "e": 36.995
+    },
+    {
+     "w": "to",
+     "s": 36.995,
+     "e": 37.235
+    },
+    {
+     "w": "see",
+     "s": 37.235,
+     "e": 37.435
+    },
+    {
+     "w": "what",
+     "s": 37.435,
+     "e": 37.615
+    },
+    {
+     "w": "you",
+     "s": 37.615,
+     "e": 37.755
+    },
+    {
+     "w": "buy.",
+     "s": 37.755,
+     "e": 37.995
+    }
+   ],
+   "heard": "Zara doesn't win by predicting fashion. It wins by waiting to see what you buy.",
+   "matched": true
+  }
+ ]
+}

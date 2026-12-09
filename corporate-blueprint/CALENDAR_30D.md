@@ -15,7 +15,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 9 | Short | Secrets | Airlines overbook: the gate is an auction (PRODUCED 6 Dec, scheduled 7 Dec 19:00) | VERIFIED | Delta 49,231 volunteers vs 0 bumped (Q3 2026) |
 | 10 | Short | Secrets | Red Bull is a media company (PRODUCED 7 Dec, scheduled 8 Dec 19:00) | VERIFIED | can + two F1 cars: "why?" |
 | 11 | Short | Secrets | Coca-Cola barely bottles Coke (PRODUCED 8 Dec, scheduled 9 Dec 19:00) | VERIFIED | concentrate drop to 200 bottlers |
-| 12 | Short | Strategies | How Zara makes fashion fast (moved from day 11) | VERIFIED | design-to-store loop |
+| 12 | Short | Strategies | How Zara makes fashion fast (PRODUCED 9 Dec, scheduled 10 Dec 19:00) | VERIFIED | 6 left over per 1,000 sold (Inditex 2024) |
 | 13 | Short | Secrets | Why Hermès bags are hard to buy (moved up from day 18) | NUANCE | one artisan, 18 hours |
 | 14 | Short | Psychology | IKEA's one-way path | NUANCE | maze from above (shortcuts shown) |
 | 15 | **Long-form #1** | Rise & fall | The Blockbuster story you were told is wrong (see LONGFORM_001.md) | NUANCE | |
