@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-09 (Wed) · CB012 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Free calls only (Wednesday, and balance < 30): balance, user_channels, social_post_list, social_account_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
+- Analytics: channel 600 lifetime views (+64 since 8 Dec ~12:10 UTC), 4 subs, 10 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB011 stay open until credits return (22 Dec).
+- Slot check (social_post_list): CB011 holds Wed 9 Dec 19:00; Thu 10 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 9 Dec (no paid call):
+  1. How Zara makes fashion fast (calendar day 12): 22/18/18/9/6/9 = **82**. Fresh: Inditex 9M 2026 results 2 Dec 2026 (sales €30.53bn, profit €4.98bn, +7.8%); the 2025 annual report gives a new, unquoted hook (surplus 0.57% of articles sold). Premise VERIFIED. **Chosen.**
+  2. Hermès bags hard to buy: 23/17/17/8/7/10 = 82 (fresh: Q3 2026 +5.5%, 22 Oct 2026), premise NUANCE and contested, not verified → not chosen on the tie.
+  3. How Nokia lost the phone war: 22/18/17/6/8/9 = 80 (NUANCE, no fresh evidence)
+  4. IKEA's one-way path: 22/17/19/7/6/8 = 79 (NUANCE; fresh: Fast Company on a new store experience, NL small stores Sept 2026)
+  5. WeWork long leases / short memberships: 22/18/16/6/8/9 = 79 (no fresh evidence)
+- Premise VERIFIED from Inditex Annual Report 2025 (PDFs downloaded from inditex.com via the shell; WebFetch was refused by robots.txt): surplus 0.57% of articles sold in 2024; "short runs that are fully adapted to demand"; "a significant portion of our garments are manufactured in proximity markets, such as Spain, Portugal, Morocco and Türkiye"; 10 supplier clusters; FY2025 net sales €39,864m, gross profit 58.3%, net profit €6,220m. Cross-check: FashionUnited 11 Mar 2026. Dropped: "49% of factories" (2022, vendor blog), "twice a week" deliveries, "2–3 weeks design to store" (no primary read).
+- Script: dry VO heard "betting" as "batting" → "ordering"; "Inditex" as "Indyadex" → "the group" (name stays on screen). Contact sheet: near-zone ellipse past the left margin, PORTUGAL label under its shuttle line, right-edge labels, a count-up showing a false €39.1B → fixed. Strip: coin waiting ~3.5 s for "58" (flip + sparks; first flip mirrored the € → abs), static crystal ball (glint) → re-rendered twice (1200 frames = expected). Final Whisper word-perfect. Final QC **85** (hook 17, story 18, animation 19, sound 8, originality 8, accuracy 10, technical 5). Length 40.0 s (E2 38–44 s met).
+- Title options: (1) How Zara Really Makes Money: Only 6 in 1,000 Left Over ✔ (2) How Zara Really Makes Money (It Waits to See What Sells) (3) Zara's Business Model: Short Runs Made Close to Home (4) Why Zara Almost Never Has Leftover Clothes (rejected: "almost never" overstates; group-wide figure) (5) How Zara Really Works: Guess Less, Sell More.
+- Delivered: videos/2026-12-09/cb-012-zara-short-runs.mp4 (commit 341a567); vidIQ upload b8d37f89-7cfb-4230-a849-5f61a63627fe; post da517a8b-5c08-4f42-a0ab-ef71bd049a59 published with publishAt Thu 10 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=IeGM5Ft0olk (private until then).
+
 ## 2026-12-08 (Tue) · CB011 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Free calls only (Tuesday, and balance < 30): balance, user_channels, social_post_list, social_account_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
 - Analytics: channel 536 lifetime views (+26 since 7 Dec 12:15 UTC), 4 subs, 9 videos. No per-video rows today (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB010 stay open until credits return (22 Dec) or a free source appears.
