@@ -1,0 +1,58 @@
+{
+ "slug": "starbucks-card-float",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Starbucks owes its customers $1.68 billion. In coffee.",
+   "spoken": "Starbucks owes its customers one point six eight billion dollars. In coffee.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "That's money sitting on Starbucks cards and in the app, plus Stars nobody has used yet.",
+   "spoken": "That's money sitting on Starbucks cards, and in the app, plus Stars nobody has used yet.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L3",
+   "text": "The trick is simple: you pay first, and drink later.",
+   "spoken": "The trick is simple. You pay first, and drink later.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L4",
+   "text": "Last fiscal year, customers loaded or earned $15.1 billion this way.",
+   "spoken": "Last fiscal year, customers loaded or earned fifteen point one billion dollars this way.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "So Starbucks often has your cash before it makes a single drink.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "And some of it never gets spent.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L7",
+   "text": "Balances it expects nobody will redeem: $222 million last year, counted as revenue.",
+   "spoken": "Balances it expects nobody will redeem. Two hundred twenty-two million dollars last year, counted as revenue.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "That's about $600,000 a day.",
+   "spoken": "That's about six hundred thousand dollars a day.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L9",
+   "text": "Every top-up is a small loan to Starbucks. Some of it, nobody ever collects."
+  }
+ ]
+}

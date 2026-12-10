@@ -1,0 +1,576 @@
+{
+ "slug": "starbucks-card-float",
+ "total": 39.9,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Starbucks owes its customers $1.68 billion. In coffee.",
+   "start": 0.25,
+   "end": 4.81,
+   "words": [
+    {
+     "w": "Starbucks",
+     "s": 0.25,
+     "e": 1.059
+    },
+    {
+     "w": "owes",
+     "s": 1.059,
+     "e": 1.501
+    },
+    {
+     "w": "its",
+     "s": 1.501,
+     "e": 1.868
+    },
+    {
+     "w": "customers",
+     "s": 1.868,
+     "e": 2.677
+    },
+    {
+     "w": "$1.68",
+     "s": 2.677,
+     "e": 3.045
+    },
+    {
+     "w": "billion.",
+     "s": 3.045,
+     "e": 3.707
+    },
+    {
+     "w": "In",
+     "s": 3.707,
+     "e": 4.002
+    },
+    {
+     "w": "coffee.",
+     "s": 4.002,
+     "e": 4.59
+    }
+   ],
+   "heard": "Starbucks owes its customers $1 .68 billion in coffee.",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "That's money sitting on Starbucks cards and in the app, plus Stars nobody has used yet.",
+   "start": 5.21,
+   "end": 9.933,
+   "words": [
+    {
+     "w": "That's",
+     "s": 5.21,
+     "e": 5.43
+    },
+    {
+     "w": "money",
+     "s": 5.43,
+     "e": 5.59
+    },
+    {
+     "w": "sitting",
+     "s": 5.59,
+     "e": 5.87
+    },
+    {
+     "w": "on",
+     "s": 5.87,
+     "e": 6.07
+    },
+    {
+     "w": "Starbucks",
+     "s": 6.07,
+     "e": 6.47
+    },
+    {
+     "w": "cards",
+     "s": 6.47,
+     "e": 6.97
+    },
+    {
+     "w": "and",
+     "s": 7.29,
+     "e": 7.43
+    },
+    {
+     "w": "in",
+     "s": 7.43,
+     "e": 7.51
+    },
+    {
+     "w": "the",
+     "s": 7.51,
+     "e": 7.63
+    },
+    {
+     "w": "app,",
+     "s": 7.63,
+     "e": 7.89
+    },
+    {
+     "w": "plus",
+     "s": 8.09,
+     "e": 8.25
+    },
+    {
+     "w": "Stars",
+     "s": 8.25,
+     "e": 8.61
+    },
+    {
+     "w": "nobody",
+     "s": 8.61,
+     "e": 9.05
+    },
+    {
+     "w": "has",
+     "s": 9.05,
+     "e": 9.35
+    },
+    {
+     "w": "used",
+     "s": 9.35,
+     "e": 9.61
+    },
+    {
+     "w": "yet.",
+     "s": 9.61,
+     "e": 9.85
+    }
+   ],
+   "heard": "That's money sitting on Starbucks cards, and in the app, plus stars nobody has used yet.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "The trick is simple: you pay first, and drink later.",
+   "start": 10.283,
+   "end": 13.005,
+   "words": [
+    {
+     "w": "The",
+     "s": 10.283,
+     "e": 10.343
+    },
+    {
+     "w": "trick",
+     "s": 10.343,
+     "e": 10.543
+    },
+    {
+     "w": "is",
+     "s": 10.543,
+     "e": 10.723
+    },
+    {
+     "w": "simple:",
+     "s": 10.723,
+     "e": 11.063
+    },
+    {
+     "w": "you",
+     "s": 11.383,
+     "e": 11.463
+    },
+    {
+     "w": "pay",
+     "s": 11.463,
+     "e": 11.663
+    },
+    {
+     "w": "first,",
+     "s": 11.663,
+     "e": 12.023
+    },
+    {
+     "w": "and",
+     "s": 12.023,
+     "e": 12.283
+    },
+    {
+     "w": "drink",
+     "s": 12.283,
+     "e": 12.503
+    },
+    {
+     "w": "later.",
+     "s": 12.503,
+     "e": 12.803
+    }
+   ],
+   "heard": "The trick is simple, you pay first and drink later.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Last fiscal year, customers loaded or earned $15.1 billion this way.",
+   "start": 13.305,
+   "end": 18.373,
+   "words": [
+    {
+     "w": "Last",
+     "s": 13.305,
+     "e": 13.696
+    },
+    {
+     "w": "fiscal",
+     "s": 13.696,
+     "e": 14.218
+    },
+    {
+     "w": "year,",
+     "s": 14.218,
+     "e": 14.61
+    },
+    {
+     "w": "customers",
+     "s": 14.61,
+     "e": 15.328
+    },
+    {
+     "w": "loaded",
+     "s": 15.328,
+     "e": 15.85
+    },
+    {
+     "w": "or",
+     "s": 15.85,
+     "e": 16.111
+    },
+    {
+     "w": "earned",
+     "s": 16.111,
+     "e": 16.633
+    },
+    {
+     "w": "$15.1",
+     "s": 16.633,
+     "e": 16.959
+    },
+    {
+     "w": "billion",
+     "s": 16.959,
+     "e": 17.547
+    },
+    {
+     "w": "this",
+     "s": 17.547,
+     "e": 17.938
+    },
+    {
+     "w": "way.",
+     "s": 17.938,
+     "e": 18.265
+    }
+   ],
+   "heard": "Last fiscal year, customers loaded or earned $15 .1 billion this way.",
+   "matched": false
+  },
+  {
+   "id": "L5",
+   "text": "So Starbucks often has your cash before it makes a single drink.",
+   "start": 18.673,
+   "end": 22.06,
+   "words": [
+    {
+     "w": "So",
+     "s": 18.673,
+     "e": 18.773
+    },
+    {
+     "w": "Starbucks",
+     "s": 18.773,
+     "e": 19.153
+    },
+    {
+     "w": "often",
+     "s": 19.153,
+     "e": 19.633
+    },
+    {
+     "w": "has",
+     "s": 19.633,
+     "e": 19.873
+    },
+    {
+     "w": "your",
+     "s": 19.873,
+     "e": 19.993
+    },
+    {
+     "w": "cash",
+     "s": 19.993,
+     "e": 20.293
+    },
+    {
+     "w": "before",
+     "s": 20.293,
+     "e": 20.713
+    },
+    {
+     "w": "it",
+     "s": 20.713,
+     "e": 20.913
+    },
+    {
+     "w": "makes",
+     "s": 20.913,
+     "e": 21.093
+    },
+    {
+     "w": "a",
+     "s": 21.093,
+     "e": 21.233
+    },
+    {
+     "w": "single",
+     "s": 21.233,
+     "e": 21.513
+    },
+    {
+     "w": "drink.",
+     "s": 21.513,
+     "e": 21.833
+    }
+   ],
+   "heard": "So Starbucks often has your cash before it makes a single drink.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "And some of it never gets spent.",
+   "start": 22.41,
+   "end": 24.095,
+   "words": [
+    {
+     "w": "And",
+     "s": 22.41,
+     "e": 22.53
+    },
+    {
+     "w": "some",
+     "s": 22.53,
+     "e": 22.73
+    },
+    {
+     "w": "of",
+     "s": 22.73,
+     "e": 22.87
+    },
+    {
+     "w": "it",
+     "s": 22.87,
+     "e": 22.99
+    },
+    {
+     "w": "never",
+     "s": 22.99,
+     "e": 23.23
+    },
+    {
+     "w": "gets",
+     "s": 23.23,
+     "e": 23.53
+    },
+    {
+     "w": "spent.",
+     "s": 23.53,
+     "e": 23.85
+    }
+   ],
+   "heard": "and some of it never gets spent.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Balances it expects nobody will redeem: $222 million last year, counted as revenue.",
+   "start": 24.395,
+   "end": 30.761,
+   "words": [
+    {
+     "w": "Balances",
+     "s": 24.395,
+     "e": 24.835
+    },
+    {
+     "w": "it",
+     "s": 24.835,
+     "e": 25.055
+    },
+    {
+     "w": "expects",
+     "s": 25.055,
+     "e": 25.415
+    },
+    {
+     "w": "nobody",
+     "s": 25.415,
+     "e": 25.935
+    },
+    {
+     "w": "will",
+     "s": 25.935,
+     "e": 26.235
+    },
+    {
+     "w": "redeem:",
+     "s": 26.235,
+     "e": 26.635
+    },
+    {
+     "w": "$222",
+     "s": 27.155,
+     "e": 28.035
+    },
+    {
+     "w": "million",
+     "s": 28.035,
+     "e": 28.335
+    },
+    {
+     "w": "last",
+     "s": 28.335,
+     "e": 29.075
+    },
+    {
+     "w": "year,",
+     "s": 29.075,
+     "e": 29.455
+    },
+    {
+     "w": "counted",
+     "s": 29.455,
+     "e": 29.915
+    },
+    {
+     "w": "as",
+     "s": 29.915,
+     "e": 30.195
+    },
+    {
+     "w": "revenue.",
+     "s": 30.195,
+     "e": 30.475
+    }
+   ],
+   "heard": "Balances it expects nobody will redeem, $222 million last year counted as revenue.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "That's about $600,000 a day.",
+   "start": 31.161,
+   "end": 33.717,
+   "words": [
+    {
+     "w": "That's",
+     "s": 31.161,
+     "e": 31.717
+    },
+    {
+     "w": "about",
+     "s": 31.717,
+     "e": 32.272
+    },
+    {
+     "w": "$600,000",
+     "s": 32.272,
+     "e": 32.907
+    },
+    {
+     "w": "a",
+     "s": 32.907,
+     "e": 33.145
+    },
+    {
+     "w": "day.",
+     "s": 33.145,
+     "e": 33.541
+    }
+   ],
+   "heard": "That's about $600 ,000 a day.",
+   "matched": false
+  },
+  {
+   "id": "L9",
+   "text": "Every top-up is a small loan to Starbucks. Some of it, nobody ever collects.",
+   "start": 34.167,
+   "end": 38.7,
+   "words": [
+    {
+     "w": "Every",
+     "s": 34.167,
+     "e": 34.503
+    },
+    {
+     "w": "top-up",
+     "s": 34.503,
+     "e": 34.84
+    },
+    {
+     "w": "is",
+     "s": 34.84,
+     "e": 35.032
+    },
+    {
+     "w": "a",
+     "s": 35.032,
+     "e": 35.176
+    },
+    {
+     "w": "small",
+     "s": 35.176,
+     "e": 35.512
+    },
+    {
+     "w": "loan",
+     "s": 35.512,
+     "e": 35.801
+    },
+    {
+     "w": "to",
+     "s": 35.801,
+     "e": 35.993
+    },
+    {
+     "w": "Starbucks.",
+     "s": 35.993,
+     "e": 36.521
+    },
+    {
+     "w": "Some",
+     "s": 36.521,
+     "e": 36.81
+    },
+    {
+     "w": "of",
+     "s": 36.81,
+     "e": 37.002
+    },
+    {
+     "w": "it,",
+     "s": 37.002,
+     "e": 37.194
+    },
+    {
+     "w": "nobody",
+     "s": 37.194,
+     "e": 37.578
+    },
+    {
+     "w": "ever",
+     "s": 37.578,
+     "e": 37.867
+    },
+    {
+     "w": "collects.",
+     "s": 37.867,
+     "e": 38.347
+    }
+   ],
+   "heard": "Every top -up is a small loan to Starbucks. Some of it nobody ever collects.",
+   "matched": false
+  }
+ ]
+}
