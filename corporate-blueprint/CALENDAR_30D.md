@@ -16,7 +16,8 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 10 | Short | Secrets | Red Bull is a media company (PRODUCED 7 Dec, scheduled 8 Dec 19:00) | VERIFIED | can + two F1 cars: "why?" |
 | 11 | Short | Secrets | Coca-Cola barely bottles Coke (PRODUCED 8 Dec, scheduled 9 Dec 19:00) | VERIFIED | concentrate drop to 200 bottlers |
 | 12 | Short | Strategies | How Zara makes fashion fast (PRODUCED 9 Dec, scheduled 10 Dec 19:00) | VERIFIED | 6 left over per 1,000 sold (Inditex 2024) |
-| 13 | Short | Secrets | Why Hermès bags are hard to buy (moved up from day 18) | NUANCE | one artisan, 18 hours |
+| 13 | Short | Secrets | How Starbucks holds customers' money: $1.68B owed in coffee (PRODUCED 10 Dec, scheduled 11 Dec 19:00) — swapped in for Hermès | VERIFIED | IOU receipt printing '1 COFFEE' |
+| 13b | Short | Secrets | Why Hermès bags are hard to buy (passed over 8–10 Dec: premise NUANCE and contested; back to the backlog until verified) | NUANCE | one artisan, 18 hours |
 | 14 | Short | Psychology | IKEA's one-way path | NUANCE | maze from above (shortcuts shown) |
 | 15 | **Long-form #1** | Rise & fall | The Blockbuster story you were told is wrong (see LONGFORM_001.md) | NUANCE | |
 | 15 | Short | Rise & fall | WeWork: long leases, short memberships (moved from day 12) | VERIFIED | mismatch clock |

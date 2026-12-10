@@ -3,7 +3,7 @@ I001,Why Costco Won't Raise Its $1.50 Hot Dog Price,CS,23,18,18,9,8,9,85,VERIFIE
 I002,McDonald's Is Really a Landlord,CS,23,20,18,7,7,9,84,VERIFIED,"PRODUCED #002 (29 Nov 2026). FY2025 10-K: rents $10.442B = 63% of franchised revenue, 38.8% of total; real-estate quote is from the film The Founder, not used"
 I003,Where Your 2% Swipe Fee Actually Goes (Visa),CS,22,17,18,10,6,10,83,PRODUCED,"CB004 1 Dec 2026; most goes to issuing bank (interchange); Visa network fee ~0.14%; FY2026 $45.9B rev, $23.5B net income"
 I020,Why Hermès Bags Are So Hard to Buy,CS,23,17,17,8,8,10,83,NUANCE,antitrust suit dismissed 2025; scarcity = capacity per Hermès
-I041,How LEGO Nearly Went Broke,RF,22,19,19,7,8,9,84,PRODUCED,"CB003 30 Nov 2026; 2003 record loss; refocus; 2025 records"
+I041,How LEGO Nearly Went Broke,RF,22,19,19,7,8,9,84,PRODUCED,CB003 30 Nov 2026; 2003 record loss; refocus; 2025 records
 I078,How SpaceX Made Rockets Reusable — and Cheap,FE,22,18,19,6,8,9,82,CANDIDATE,
 I004,Why Printer Ink Costs So Much,CS,23,18,18,10,8,8,85,VERIFIED,"PRODUCED #006 (3 Dec 2026). HP FY2026 (24 Nov 2026): Printing $16.546B rev, $3.078B op profit (18.6%) vs Personal Systems $43.982B, $1.927B (4.4%); Supplies $10.806B; Lores quotes Jan 2024"
 I005,Why Airlines Sell More Seats Than They Have,CS,22,18,19,10,7,8,84,PRODUCED,"PRODUCED #009 (6 Dec 2026). DOT Q3 2026 via VFTW 21 Nov 2026: Delta 49,231 volunteers / 0 involuntary; Frontier 841 / 2,514 (69% of bumps, ~4% of pax); AA 60% of 24,596 bumps in 2025; AA no-invol mandate from 30 Sep 2026"
@@ -16,7 +16,7 @@ I054,The Concorde: A Plane That Made No Money,RF,22,16,19,8,8,8,81,CANDIDATE,
 I058,How Emirates Built an Airline Empire in the Desert,BS,21,16,19,9,7,9,81,VERIFIED,8-hour reach; record profit FY25/26; subsidy claims contested
 I103,How Netflix Really Makes Money,CS,22,20,17,11,6,9,85,VERIFIED,"PRODUCED #007 (4 Dec 2026). vidIQ: ""how netflix makes money"" ~68K/mo, competition 17 (28 Nov 2026); Q3 2026 letter: 2026 ads ~$2.7B of $51.1B"
 I019,How Rolex Turned Scarcity Into Strategy,CS,22,17,17,8,7,9,80,NUANCE,all figures are estimates; private company
-I026,How Starbucks Uses Its App Like a Bank,CS,22,16,16,11,6,9,80,CANDIDATE,stored-value card balances in 10-K
+I026,How Starbucks Uses Its App Like a Bank,CS,22,16,16,11,6,9,80,VERIFIED,"PRODUCED #013 (10 Dec 2026). FY2026 10-K: stored value cards + Stars deferred revenue $1,678.7m (27 Sep 2026); $15,130.7m loaded/earned; breakage $222.2m"
 I029,How Ticketmaster Became So Powerful,HM,22,18,16,8,8,8,80,CANDIDATE,DOJ suit 2024; contested — careful
 I031,ASML: The Machine Every Chipmaker Needs,HM,22,17,17,8,7,9,80,VERIFIED,only EUV maker; €32.7B 2025 sales
 I038,How Nokia Lost the Phone Wars,RF,22,18,17,6,8,9,80,NUANCE,"not bankrupt; Symbian/ecosystem, not 'ignored iPhone'"

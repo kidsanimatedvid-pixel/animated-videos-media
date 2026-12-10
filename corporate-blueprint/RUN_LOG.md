@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-10 (Thu) · CB013 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Thursday allows one paid call, but the balance is below 30, so free calls only: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
+- Analytics: channel 667 lifetime views (+67 since 9 Dec ~14:10 UTC), 4 subs, 11 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB012 stay open until credits return (22 Dec).
+- Slot check (social_post_list): CB012 holds Thu 10 Dec 19:00 (YouTube publishAt); Fri 11 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 10 Dec (no paid call):
+  1. Starbucks holds customers' money (I026): 23/17/18/9/7/10 = **84**. Fresh: FY2026 10-K filed 12 Nov 2026 and results 29 Oct 2026; familiar consumer object (the 6 Dec review's winning pattern). Premise VERIFIED from the 10-K. **Chosen.**
+  2. Hermès bags hard to buy (calendar day 13): 23/17/17/7/8/10 = 82 (fresh: Q3 2026 results, Oct 2026; crowded topic); premise NUANCE and contested, not verified → passed over for the third day, moved back to the backlog (13b).
+  3. Disney parks make more than films: 21/18/19/8/7/9 = 82 (fresh: Q4 FY26 supplemental, Nov 2026), CANDIDATE, not fact-checked.
+  4. IKEA's one-way path: 22/17/19/6/6/8 = 78 (NUANCE; the "60% unplanned" figure is unpublished)
+  5. WeWork long leases / short memberships: 22/17/16/6/8/9 = 78 (no fresh evidence)
+- Premise VERIFIED from the FY2026 10-K (PDF from Starbucks' investor CDN, read with pdftotext): stored value cards + loyalty deferred revenue $1,678.7m at 27 Sep 2026; $15,130.7m deferred from card activations, reloads and Stars earned; breakage $198.2m + $24.0m; US cards don't expire. Cross-check: results release 29 Oct 2026; CrowdfundedWealth 16 Nov 2026. Dropped: "bank" and "interest-free" claims (not in the filing), Rewards member counts.
+- Script: 9 lines, 105 words; first cut was 36.0 s, so a dated arithmetic line ("about $600,000 a day") was added → 39.9 s VO. Contact sheet: empty S2 opening (cards appeared only on their word) → 35% pre-roll; NEVER COLLECTED label over the cup lid → coins and label moved. Strip: motion every 1–3 s, end card present. Whisper base.en heard "The Starbucks" for "So Starbucks"; small.en heard "So" in both dry and final audio, so no re-mix. Final QC **86** (hook 18, story 18, animation 19, sound 8, originality 8, accuracy 10, technical 5). Length 40.6 s (E2 38–44 s met). Loudness −14.6 LUFS, TP −1.8 dBFS.
+- Title options: (1) How Starbucks Makes $222M From Cards Nobody Spends ✔ (2) Starbucks Owes Its Customers $1.68 Billion (In Coffee) (3) How Starbucks Really Makes Money: You Pay First (4) Why Starbucks Wants You to Preload Your Card (rejected: motive is our interpretation) (5) How Starbucks Uses Your Gift Card Money (rejected: implies a claim about how the cash is used).
+- Delivered: videos/2026-12-10/cb-013-starbucks-card-float.mp4 (commit 06281a1); vidIQ upload 9033bb86-9297-4cbb-be92-52353cc2e403; post 9a6f62fa-d8ed-4264-b49a-d5083b920f4a published with publishAt Fri 11 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=I4scm9tZpjI (private until then).
+
 ## 2026-12-09 (Wed) · CB012 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Free calls only (Wednesday, and balance < 30): balance, user_channels, social_post_list, social_account_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
 - Analytics: channel 600 lifetime views (+64 since 8 Dec ~12:10 UTC), 4 subs, 10 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB011 stay open until credits return (22 Dec).
