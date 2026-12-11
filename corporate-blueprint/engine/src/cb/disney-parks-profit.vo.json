@@ -1,0 +1,556 @@
+{
+ "slug": "disney-parks-profit",
+ "total": 38.84,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Disney is famous for its movies. But its parks make twice the profit.",
+   "start": 0.25,
+   "end": 4.164,
+   "words": [
+    {
+     "w": "Disney",
+     "s": 0.25,
+     "e": 0.47
+    },
+    {
+     "w": "is",
+     "s": 0.47,
+     "e": 0.71
+    },
+    {
+     "w": "famous",
+     "s": 0.71,
+     "e": 1.01
+    },
+    {
+     "w": "for",
+     "s": 1.01,
+     "e": 1.29
+    },
+    {
+     "w": "its",
+     "s": 1.29,
+     "e": 1.43
+    },
+    {
+     "w": "movies.",
+     "s": 1.43,
+     "e": 1.75
+    },
+    {
+     "w": "But",
+     "s": 2.13,
+     "e": 2.33
+    },
+    {
+     "w": "its",
+     "s": 2.33,
+     "e": 2.47
+    },
+    {
+     "w": "parks",
+     "s": 2.47,
+     "e": 2.89
+    },
+    {
+     "w": "make",
+     "s": 2.89,
+     "e": 3.17
+    },
+    {
+     "w": "twice",
+     "s": 3.17,
+     "e": 3.41
+    },
+    {
+     "w": "the",
+     "s": 3.41,
+     "e": 3.65
+    },
+    {
+     "w": "profit.",
+     "s": 3.65,
+     "e": 4.01
+    }
+   ],
+   "heard": "Disney is famous for its movies, but its parks make twice the profit.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "In fiscal 2026, films, TV and streaming earned $5.4 billion in operating income.",
+   "start": 4.564,
+   "end": 11.528,
+   "words": [
+    {
+     "w": "In",
+     "s": 4.564,
+     "e": 4.867
+    },
+    {
+     "w": "fiscal",
+     "s": 4.867,
+     "e": 5.473
+    },
+    {
+     "w": "2026,",
+     "s": 5.473,
+     "e": 5.927
+    },
+    {
+     "w": "films,",
+     "s": 5.927,
+     "e": 6.457
+    },
+    {
+     "w": "TV",
+     "s": 6.457,
+     "e": 6.76
+    },
+    {
+     "w": "and",
+     "s": 6.76,
+     "e": 7.139
+    },
+    {
+     "w": "streaming",
+     "s": 7.139,
+     "e": 7.972
+    },
+    {
+     "w": "earned",
+     "s": 7.972,
+     "e": 8.578
+    },
+    {
+     "w": "$5.4",
+     "s": 8.578,
+     "e": 8.881
+    },
+    {
+     "w": "billion",
+     "s": 8.881,
+     "e": 9.562
+    },
+    {
+     "w": "in",
+     "s": 9.562,
+     "e": 9.865
+    },
+    {
+     "w": "operating",
+     "s": 9.865,
+     "e": 10.698
+    },
+    {
+     "w": "income.",
+     "s": 10.698,
+     "e": 11.304
+    }
+   ],
+   "heard": "In fiscal 2026, films, TV and streaming earned $5 .4 billion in operating income.",
+   "matched": false
+  },
+  {
+   "id": "L3",
+   "text": "Parks, cruises and merchandise earned $11.2 billion.",
+   "start": 11.828,
+   "end": 15.825,
+   "words": [
+    {
+     "w": "Parks,",
+     "s": 11.828,
+     "e": 12.245
+    },
+    {
+     "w": "cruises",
+     "s": 12.245,
+     "e": 12.782
+    },
+    {
+     "w": "and",
+     "s": 12.782,
+     "e": 13.08
+    },
+    {
+     "w": "merchandise",
+     "s": 13.08,
+     "e": 13.856
+    },
+    {
+     "w": "earned",
+     "s": 13.856,
+     "e": 14.333
+    },
+    {
+     "w": "$11.2",
+     "s": 14.333,
+     "e": 14.631
+    },
+    {
+     "w": "billion.",
+     "s": 14.631,
+     "e": 15.168
+    }
+   ],
+   "heard": "Parks, Cruises, and Merchandise earned $11 .2 billion.",
+   "matched": false
+  },
+  {
+   "id": "L4",
+   "text": "Why? A hit film creates a character once.",
+   "start": 16.225,
+   "end": 18.534,
+   "words": [
+    {
+     "w": "Why?",
+     "s": 16.225,
+     "e": 16.445
+    },
+    {
+     "w": "A",
+     "s": 16.445,
+     "e": 16.685
+    },
+    {
+     "w": "hit",
+     "s": 16.685,
+     "e": 16.825
+    },
+    {
+     "w": "film",
+     "s": 16.825,
+     "e": 17.085
+    },
+    {
+     "w": "creates",
+     "s": 17.085,
+     "e": 17.425
+    },
+    {
+     "w": "a",
+     "s": 17.425,
+     "e": 17.565
+    },
+    {
+     "w": "character",
+     "s": 17.565,
+     "e": 17.905
+    },
+    {
+     "w": "once.",
+     "s": 17.905,
+     "e": 18.225
+    }
+   ],
+   "heard": "why a hit film creates a character once.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "The parks sell that character again and again: tickets, hotel rooms, cruises and toys.",
+   "start": 18.834,
+   "end": 23.903,
+   "words": [
+    {
+     "w": "The",
+     "s": 18.834,
+     "e": 18.914
+    },
+    {
+     "w": "parks",
+     "s": 18.914,
+     "e": 19.154
+    },
+    {
+     "w": "sell",
+     "s": 19.154,
+     "e": 19.434
+    },
+    {
+     "w": "that",
+     "s": 19.434,
+     "e": 19.594
+    },
+    {
+     "w": "character",
+     "s": 19.594,
+     "e": 19.974
+    },
+    {
+     "w": "again",
+     "s": 19.974,
+     "e": 20.354
+    },
+    {
+     "w": "and",
+     "s": 20.354,
+     "e": 20.534
+    },
+    {
+     "w": "again:",
+     "s": 20.534,
+     "e": 20.834
+    },
+    {
+     "w": "tickets,",
+     "s": 21.234,
+     "e": 21.694
+    },
+    {
+     "w": "hotel",
+     "s": 21.914,
+     "e": 22.114
+    },
+    {
+     "w": "rooms,",
+     "s": 22.114,
+     "e": 22.594
+    },
+    {
+     "w": "cruises",
+     "s": 22.734,
+     "e": 23.134
+    },
+    {
+     "w": "and",
+     "s": 23.314,
+     "e": 23.334
+    },
+    {
+     "w": "toys.",
+     "s": 23.334,
+     "e": 23.594
+    }
+   ],
+   "heard": "The parks sell that character again and again. Tickets, hotel rooms, cruises, and toys.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Guests hit an all-time record, up 5%.",
+   "start": 24.253,
+   "end": 26.937,
+   "words": [
+    {
+     "w": "Guests",
+     "s": 24.253,
+     "e": 24.733
+    },
+    {
+     "w": "hit",
+     "s": 24.733,
+     "e": 25.033
+    },
+    {
+     "w": "an",
+     "s": 25.033,
+     "e": 25.273
+    },
+    {
+     "w": "all-time",
+     "s": 25.273,
+     "e": 25.813
+    },
+    {
+     "w": "record,",
+     "s": 25.813,
+     "e": 26.293
+    },
+    {
+     "w": "up",
+     "s": 26.293,
+     "e": 26.533
+    },
+    {
+     "w": "5%.",
+     "s": 26.533,
+     "e": 26.713
+    }
+   ],
+   "heard": "Guests hit an all -time record, up 5%.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "Next year, Disney plans about $9 billion of capital spending, aimed at growing its parks business.",
+   "start": 27.237,
+   "end": 33.167,
+   "words": [
+    {
+     "w": "Next",
+     "s": 27.237,
+     "e": 27.397
+    },
+    {
+     "w": "year,",
+     "s": 27.397,
+     "e": 27.717
+    },
+    {
+     "w": "Disney",
+     "s": 27.797,
+     "e": 28.037
+    },
+    {
+     "w": "plans",
+     "s": 28.037,
+     "e": 28.457
+    },
+    {
+     "w": "about",
+     "s": 28.457,
+     "e": 28.717
+    },
+    {
+     "w": "$9",
+     "s": 28.717,
+     "e": 29.137
+    },
+    {
+     "w": "billion",
+     "s": 29.137,
+     "e": 29.497
+    },
+    {
+     "w": "of",
+     "s": 29.497,
+     "e": 30.097
+    },
+    {
+     "w": "capital",
+     "s": 30.097,
+     "e": 30.457
+    },
+    {
+     "w": "spending,",
+     "s": 30.457,
+     "e": 30.957
+    },
+    {
+     "w": "aimed",
+     "s": 30.957,
+     "e": 31.577
+    },
+    {
+     "w": "at",
+     "s": 31.577,
+     "e": 31.757
+    },
+    {
+     "w": "growing",
+     "s": 31.757,
+     "e": 32.017
+    },
+    {
+     "w": "its",
+     "s": 32.017,
+     "e": 32.197
+    },
+    {
+     "w": "parks",
+     "s": 32.197,
+     "e": 32.477
+    },
+    {
+     "w": "business.",
+     "s": 32.477,
+     "e": 32.897
+    }
+   ],
+   "heard": "Next year, Disney plans about $9 billion of capital spending aimed at growing its parks business.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "So the movie works like an ad. The park is where most of the profit is.",
+   "start": 33.617,
+   "end": 37.637,
+   "words": [
+    {
+     "w": "So",
+     "s": 33.617,
+     "e": 33.737
+    },
+    {
+     "w": "the",
+     "s": 33.737,
+     "e": 33.857
+    },
+    {
+     "w": "movie",
+     "s": 33.857,
+     "e": 34.077
+    },
+    {
+     "w": "works",
+     "s": 34.077,
+     "e": 34.397
+    },
+    {
+     "w": "like",
+     "s": 34.397,
+     "e": 34.637
+    },
+    {
+     "w": "an",
+     "s": 34.637,
+     "e": 34.777
+    },
+    {
+     "w": "ad.",
+     "s": 34.777,
+     "e": 35.097
+    },
+    {
+     "w": "The",
+     "s": 35.477,
+     "e": 35.577
+    },
+    {
+     "w": "park",
+     "s": 35.577,
+     "e": 35.897
+    },
+    {
+     "w": "is",
+     "s": 35.897,
+     "e": 36.137
+    },
+    {
+     "w": "where",
+     "s": 36.137,
+     "e": 36.277
+    },
+    {
+     "w": "most",
+     "s": 36.277,
+     "e": 36.557
+    },
+    {
+     "w": "of",
+     "s": 36.557,
+     "e": 36.697
+    },
+    {
+     "w": "the",
+     "s": 36.697,
+     "e": 36.777
+    },
+    {
+     "w": "profit",
+     "s": 36.777,
+     "e": 37.117
+    },
+    {
+     "w": "is.",
+     "s": 37.117,
+     "e": 37.397
+    }
+   ],
+   "heard": "So the movie works like an ad. The park is where most of the profit is.",
+   "matched": true
+  }
+ ]
+}

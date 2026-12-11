@@ -196,6 +196,19 @@ Primary: Starbucks Corporation Form 10-K for the fiscal year ended 27 Sep 2026 (
 | "Every top-up is a small loan to Starbucks"; till, wait, leftover card balances | interpretation / illustrative, labelled on screen | — |
 Not used: "Starbucks is a bank" / interest-free claims (not stated in the 10-K); Rewards member counts (not in the text read); any claim on what Starbucks does with the cash.
 
+## disney-parks-profit (CB014, researched 11 Dec 2026)
+Primary: The Walt Disney Company, Q4 and full-year fiscal 2026 earnings release, Exhibit 99.1 to Form 8-K, dated 17 Nov 2026 — https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000065/fy2026_q4xerxex991.htm (fiscal year ended 3 Oct 2026, a 53-week year). Second source: BlogMickey, 17 Nov 2026 — https://blogmickey.com/2026/11/disney-experiences-posts-record-q4-full-year-40-billion-in-revenue/ (Experiences revenue $39.6B, operating income a record $11.19B; matches). CEO commentary, 17 Nov 2026: https://thewaltdisneycompany.com/news/disney-q4-earnings-2026/ (guest record, qualitative).
+| Claim (on screen / VO) | Evidence | Where |
+|---|---|---|
+| Films, TV and streaming earned $5.4B in operating income, fiscal 2026 | Entertainment segment operating income 5,443 ($m), FY2026 (FY2025: 4,674) | Ex. 99.1 full-year segment table |
+| Parks, cruises and merchandise earned $11.2B | Experiences segment operating income 11,191 ($m), FY2026 (FY2025: 9,995); revenue 39,566. Experiences = parks and resorts, cruise line, vacation club and consumer products (merchandise licensing) | Ex. 99.1; BlogMickey |
+| "Its parks make twice the profit" / 2.1× | our arithmetic: 11,191 / 5,443 = 2.06 | — |
+| Guests hit an all-time record, up 5% | "Disney Experiences set an all-time global guests record, up 5% for the full fiscal year (4% excluding the 53rd week)" — 53-week caveat shown on screen | Ex. 99.1 |
+| Next year about $9B of capital spending, aimed at growing the parks business | FY2027 outlook: "capital expenditures of approximately $9 billion as we continue to execute against our strategy to turbocharge growth at Disney Experiences" | Ex. 99.1 outlook |
+| 57% of Disney's segment operating income | our arithmetic: 11,191 / 19,728 (total segment operating income FY2026) = 56.7%; labelled "our calculation" | Ex. 99.1 |
+| A hit film creates a character once; the parks sell it again and again; "the movie works like an ad" | interpretation, labelled on screen; the character shown is an original illustration, not a Disney character | — |
+Not used: BlogMickey's "45% of segment operating income" (that is the Q4 share, not the full year); Experiences capex sub-figures ($7.1B vs $8.7B are different measures); SVOD operating income split (seen only in a machine summary); any claim that films lose money.
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.

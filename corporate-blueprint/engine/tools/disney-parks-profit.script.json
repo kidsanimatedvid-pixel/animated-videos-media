@@ -1,0 +1,16 @@
+{
+ "slug": "disney-parks-profit",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {"id": "L1", "text": "Disney is famous for its movies. But its parks make twice the profit.", "spoken": "Disney is famous for its movies. But its parks, make twice the profit.", "pauseAfter": 0.4},
+  {"id": "L2", "text": "In fiscal 2026, films, TV and streaming earned $5.4 billion in operating income.", "spoken": "In fiscal twenty twenty-six, films, TV, and streaming earned five point four billion dollars in operating income.", "pauseAfter": 0.3},
+  {"id": "L3", "text": "Parks, cruises and merchandise earned $11.2 billion.", "spoken": "Parks, cruises, and merchandise earned eleven point two billion dollars.", "pauseAfter": 0.4},
+  {"id": "L4", "text": "Why? A hit film creates a character once.", "spoken": "Why? A hit film creates a character, once.", "pauseAfter": 0.3},
+  {"id": "L5", "text": "The parks sell that character again and again: tickets, hotel rooms, cruises and toys.", "spoken": "The parks sell that character again and again. Tickets, hotel rooms, cruises, and toys.", "pauseAfter": 0.35},
+  {"id": "L6", "text": "Guests hit an all-time record, up 5%.", "spoken": "Guests hit an all-time record, up five percent.", "pauseAfter": 0.3},
+  {"id": "L7", "text": "Next year, Disney plans about $9 billion of capital spending, aimed at growing its parks business.", "spoken": "Next year, Disney plans about nine billion dollars of capital spending, aimed at growing its parks business.", "pauseAfter": 0.45},
+  {"id": "L8", "text": "So the movie works like an ad. The park is where most of the profit is."}
+ ]
+}
