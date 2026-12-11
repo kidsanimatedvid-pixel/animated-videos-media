@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-11 (Fri) · CB014 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Friday has no paid allowance and the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Balance still 25.
+- Analytics: channel 705 lifetime views (+38 since 10 Dec ~12:20 UTC), 4 subs, 12 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB013 stay open until credits return (22 Dec).
+- Slot check (social_post_list): CB013 holds Fri 11 Dec 19:00 (YouTube publishAt); Sat 12 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 11 Dec (no paid call):
+  1. How Disney really makes money: parks vs. movies (I013): 23/18/19/9/7/9 = **85**. Fresh: FY2026 results 17 Nov 2026 (8-K Ex. 99.1); familiar consumer brand (the 6 Dec review's winning pattern). Premise VERIFIED (Experiences OI $11,191m vs Entertainment $5,443m). **Chosen.**
+  2. Hermès bags hard to buy: 23/17/17/7/8/10 = 82 (NUANCE, contested; not verified)
+  3. Nintendo survived every crisis: 21/18/18/7/8/9 = 81 (VERIFIED; no fresh hook)
+  4. IKEA's one-way path (calendar day 14): 22/17/19/6/6/8 = 78 (NUANCE; search 11 Dec again found only the unpublished "60% unplanned" claim via RetailWire/The Hustle) → passed over, kept as 14b
+  5. WeWork long leases / short memberships: 22/17/16/6/8/9 = 78 (no fresh evidence)
+- Research: primary Disney 8-K Ex. 99.1 (17 Nov 2026) + BlogMickey (17 Nov 2026). Dropped: BlogMickey's 45% (Q4 share), capex sub-figures, SVOD split (machine summary only).
+- Produced CB014, 39.5 s (E2 length test), QC **87** (evidence in VIDEO_HISTORY). Contact sheet fixes before render: right-bar icons moved inside the bar (they collided with "$11.2B"), S1 labels widened, sprite shown as a dashed outline until "character", loop label moved below the nodes.
+- Title options: (1) How Disney Really Makes Money: Parks Earn 2× the Movies ✔ (2) Why Disney's Parks Make Twice What Its Movies Do (3) How Disney Makes Money: $11.2B From Parks vs $5.4B Films (4) Disney's Real Money Machine Isn't the Movies (5) How Disney Really Makes Money (It's Not the Movies) — 4 and 5 rejected as overstated (films still earn $5.4B).
+- Delivered: videos/2026-12-11/cb-014-disney-parks-profit.mp4 (commit 353f1d0); vidIQ upload c109d62a-…; post cb6d9bfa-f946-4c36-b783-1ed428d1dd30 published to YouTube with publishAt Sat 12 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=bD-skF9BDkc (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-10 (Thu) · CB013 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Thursday allows one paid call, but the balance is below 30, so free calls only: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
 - Analytics: channel 667 lifetime views (+67 since 9 Dec ~14:10 UTC), 4 subs, 11 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB012 stay open until credits return (22 Dec).
