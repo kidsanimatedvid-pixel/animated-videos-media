@@ -1,5 +1,22 @@
 # Daily run log (newest first)
 
+## 2026-12-12 (Sat) · CB015 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Saturday has no paid allowance and the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Balance still 25.
+- Analytics: channel 717 lifetime views (+12 since 11 Dec ~14:20 UTC), 4 subs, 13 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB014 stay open until credits return (22 Dec).
+- Slot check (social_post_list): CB014 holds Sat 12 Dec 19:00 (YouTube publishAt); Sun 13 Dec is free.
+- Posting window: E2 (length) ended with CB014; E3 (posting time) is still "pending" in EXPERIMENTS.md and is for tomorrow's weekly review to start, so CB015 stays in the 18:00–21:00 Jerusalem window (one variable at a time).
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 12 Dec (no paid call):
+  1. How AMC really makes money: popcorn vs tickets (I009): 23/18/19/8/7/9 = **84**. Fresh: AMC 10-K FY2025 (23 Feb 2026) and 10-Q Q2 2026 (23 Jul 2026); AMC Q3 2026 record-revenue release (5 Nov 2026) in the news; familiar everyday object (the 6 Dec review's winning pattern). Premise VERIFIED from the 10-K. **Chosen.**
+  2. Chick-fil-A closed on Sundays but out-sells rivals per store: 23/18/17/8/7/8 = 81 (NUANCE: FDD averages exclude malls/licensed units; private company)
+  3. Nintendo survived every crisis: 21/18/18/7/8/9 = 81 (VERIFIED; no fresh hook)
+  4. Amazon: AWS made ~63% of Q3 2026 operating income: 22/19/15/7/6/10 = 79 (CANDIDATE; fresh Q3 2026 results, not yet fact-checked)
+  5. WeWork long leases / short memberships (calendar day 15): 22/17/16/6/8/9 = 78 (no fresh evidence; private since 2024) → moved down
+- Research: AMC 10-K FY2025 PDF from investor.amctheatres.com read with pdftotext (U.S. Markets: admissions $1,992.0m, F&B $1,335.5m, film exhibition costs 51.2%, F&B costs 18.1%; consolidated net loss $632.4m); 10-Q Q2 2026 confirms the pattern (51.0% / 18.7%); Sherwood News 27 Aug 2023 (81% F&B cost margin, H1 2023). Dropped: industry-wide "studios take up to 60%" and "80% of profit from concessions" (secondary, not AMC-specific).
+- Script: 8 lines, ~105 words. Kokoro read "A M C" as "I MC"; plain "AMC" is heard correctly. Contact sheet fixes: S1 ring over labels, duplicate ticket stub in S2, S3 note piece over the source line, S5 cost slices rising into the kicker, static cinema screen in S7.
+- QC v1 = 84 (accuracy 9: VO said "snacks" for all food and beverage). Fix: L6 → "food and drinks", re-voiced and re-rendered; S3 note given a slow float. Final QC **85** (hook 18, story 18, animation 19, sound 8, originality 7, accuracy 10, technical 5). Length 41.4 s. Whisper small.en on the final mix = script word for word. −13.8 LUFS, TP −1.7 dBFS.
+- Title options: (1) How AMC Really Makes Money: It Keeps More From Popcorn ✔ (2) How AMC Really Makes Money: The Popcorn Beats the Tickets (3) How Movie Theaters Really Make Money (It's the Popcorn) (rejected: generalises one chain to all theatres) (4) How AMC Makes Money: 51¢ of Each Ticket Goes to Film (5) Why AMC Needs You to Buy Popcorn (rejected: motive is our interpretation).
+- Delivered: videos/2026-12-12/cb-015-amc-popcorn-profit.mp4 (commit 0bb8a49); vidIQ upload 44639795-618f-4b53-88df-a83d719dd6dc; post b0a89bfd-5b3f-483d-8644-82b2b3c555af published to YouTube with publishAt Sun 13 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=_VUGraRby_4 (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-11 (Fri) · CB014 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Friday has no paid allowance and the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Balance still 25.
 - Analytics: channel 705 lifetime views (+38 since 10 Dec ~12:20 UTC), 4 subs, 12 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB013 stay open until credits return (22 Dec).

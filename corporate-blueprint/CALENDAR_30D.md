@@ -21,7 +21,8 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 14 | Short | Secrets | How Disney really makes money: parks earn 2× the movies (PRODUCED 11 Dec, scheduled 12 Dec 19:00) — swapped in for IKEA | VERIFIED | small film reel vs big Ferris wheel |
 | 14b | Short | Psychology | IKEA's one-way path (passed over 11 Dec: the '60% unplanned' figure is unpublished; needs a citable source) | NUANCE | maze from above (shortcuts shown) |
 | 15 | **Long-form #1** | Rise & fall | The Blockbuster story you were told is wrong (see LONGFORM_001.md) | NUANCE | |
-| 15 | Short | Rise & fall | WeWork: long leases, short memberships (moved from day 12) | VERIFIED | mismatch clock |
+| 15 | Short | Secrets | How AMC really makes money: the counter keeps more than the tickets (PRODUCED 12 Dec, scheduled 13 Dec 19:00) — swapped in for WeWork | VERIFIED | ticket vs popping bucket |
+| 15b | Short | Rise & fall | WeWork: long leases, short memberships (passed over 12 Dec: no fresh evidence; back to the backlog) | VERIFIED | mismatch clock |
 | 16 | Short | Rise & fall | How Nokia lost the phone war (not bankrupt) | NUANCE | 2010 share bar flips |
 | 17 | Short | Secrets | The business behind duty-free | NUANCE | airport concession split |
 | 18 | Short | Strategies | Emirates built an empire in the desert (moved from day 13) | VERIFIED | 8-hour circle on a globe |
