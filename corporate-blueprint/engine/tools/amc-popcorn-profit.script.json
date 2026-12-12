@@ -1,0 +1,54 @@
+{
+ "slug": "amc-popcorn-profit",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "AMC sold $2 billion of U.S. movie tickets in 2025. It kept more from the popcorn counter.",
+   "spoken": "AMC sold two billion dollars of U.S. movie tickets in twenty twenty-five. It kept more, from the popcorn counter.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "Every ticket comes with a bill: the studio's share of the box office.",
+   "spoken": "Every ticket comes with a bill. The studio's share of the box office.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "About 51 cents of every U.S. ticket dollar went out as film costs.",
+   "spoken": "About fifty-one cents of every U.S. ticket dollar went out as film costs.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "The counter works the other way. Food and drinks cost AMC about 18 cents per dollar sold.",
+   "spoken": "The counter works the other way. Food and drinks cost AMC about eighteen cents, per dollar sold.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "So $2 billion in tickets left under $1 billion.",
+   "spoken": "So two billion dollars in tickets left under one billion.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "$1.3 billion in food and drinks left about $1.1 billion.",
+   "spoken": "One point three billion in food and drinks, left about one point one billion.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "Rent and staff still come after that, and AMC lost money overall.",
+   "spoken": "Rent and staff still come after that, and AMC lost money overall.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L8",
+   "text": "But the movie gets you in. The popcorn is what the theater gets to keep."
+  }
+ ]
+}

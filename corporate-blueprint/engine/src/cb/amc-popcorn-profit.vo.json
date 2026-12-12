@@ -1,0 +1,616 @@
+{
+ "slug": "amc-popcorn-profit",
+ "total": 40.75,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "AMC sold $2 billion of U.S. movie tickets in 2025. It kept more from the popcorn counter.",
+   "start": 0.25,
+   "end": 7.573,
+   "words": [
+    {
+     "w": "AMC",
+     "s": 0.25,
+     "e": 0.597
+    },
+    {
+     "w": "sold",
+     "s": 0.597,
+     "e": 1.014
+    },
+    {
+     "w": "$2",
+     "s": 1.014,
+     "e": 1.222
+    },
+    {
+     "w": "billion",
+     "s": 1.222,
+     "e": 1.846
+    },
+    {
+     "w": "of",
+     "s": 1.846,
+     "e": 2.124
+    },
+    {
+     "w": "U.S.",
+     "s": 2.124,
+     "e": 2.402
+    },
+    {
+     "w": "movie",
+     "s": 2.402,
+     "e": 2.888
+    },
+    {
+     "w": "tickets",
+     "s": 2.888,
+     "e": 3.512
+    },
+    {
+     "w": "in",
+     "s": 3.512,
+     "e": 3.79
+    },
+    {
+     "w": "2025.",
+     "s": 3.79,
+     "e": 4.206
+    },
+    {
+     "w": "It",
+     "s": 4.206,
+     "e": 4.484
+    },
+    {
+     "w": "kept",
+     "s": 4.484,
+     "e": 4.901
+    },
+    {
+     "w": "more",
+     "s": 4.901,
+     "e": 5.317
+    },
+    {
+     "w": "from",
+     "s": 5.317,
+     "e": 5.734
+    },
+    {
+     "w": "the",
+     "s": 5.734,
+     "e": 6.081
+    },
+    {
+     "w": "popcorn",
+     "s": 6.081,
+     "e": 6.705
+    },
+    {
+     "w": "counter.",
+     "s": 6.705,
+     "e": 7.33
+    }
+   ],
+   "heard": "AMC sold $2 billion of U .S. movie tickets in 2025. It kept more from the popcorn counter.",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "Every ticket comes with a bill: the studio's share of the box office.",
+   "start": 7.973,
+   "end": 11.805,
+   "words": [
+    {
+     "w": "Every",
+     "s": 7.973,
+     "e": 8.193
+    },
+    {
+     "w": "ticket",
+     "s": 8.193,
+     "e": 8.533
+    },
+    {
+     "w": "comes",
+     "s": 8.533,
+     "e": 8.873
+    },
+    {
+     "w": "with",
+     "s": 8.873,
+     "e": 9.093
+    },
+    {
+     "w": "a",
+     "s": 9.093,
+     "e": 9.193
+    },
+    {
+     "w": "bill:",
+     "s": 9.193,
+     "e": 9.453
+    },
+    {
+     "w": "the",
+     "s": 9.853,
+     "e": 9.893
+    },
+    {
+     "w": "studio's",
+     "s": 9.893,
+     "e": 10.373
+    },
+    {
+     "w": "share",
+     "s": 10.373,
+     "e": 10.613
+    },
+    {
+     "w": "of",
+     "s": 10.613,
+     "e": 10.773
+    },
+    {
+     "w": "the",
+     "s": 10.773,
+     "e": 10.853
+    },
+    {
+     "w": "box",
+     "s": 10.853,
+     "e": 11.113
+    },
+    {
+     "w": "office.",
+     "s": 11.113,
+     "e": 11.533
+    }
+   ],
+   "heard": "Every ticket comes with a bill. The studio's share of the box office.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "About 51 cents of every U.S. ticket dollar went out as film costs.",
+   "start": 12.105,
+   "end": 16.602,
+   "words": [
+    {
+     "w": "About",
+     "s": 12.105,
+     "e": 12.487
+    },
+    {
+     "w": "51",
+     "s": 12.487,
+     "e": 12.705
+    },
+    {
+     "w": "cents",
+     "s": 12.705,
+     "e": 13.087
+    },
+    {
+     "w": "of",
+     "s": 13.087,
+     "e": 13.305
+    },
+    {
+     "w": "every",
+     "s": 13.305,
+     "e": 13.687
+    },
+    {
+     "w": "U.S.",
+     "s": 13.687,
+     "e": 13.905
+    },
+    {
+     "w": "ticket",
+     "s": 13.905,
+     "e": 14.342
+    },
+    {
+     "w": "dollar",
+     "s": 14.342,
+     "e": 14.778
+    },
+    {
+     "w": "went",
+     "s": 14.778,
+     "e": 15.105
+    },
+    {
+     "w": "out",
+     "s": 15.105,
+     "e": 15.378
+    },
+    {
+     "w": "as",
+     "s": 15.378,
+     "e": 15.596
+    },
+    {
+     "w": "film",
+     "s": 15.596,
+     "e": 15.923
+    },
+    {
+     "w": "costs.",
+     "s": 15.923,
+     "e": 16.305
+    }
+   ],
+   "heard": "About 51 cents of every U .S. Ticket dollar went out as film costs.",
+   "matched": false
+  },
+  {
+   "id": "L4",
+   "text": "The counter works the other way. Food and drinks cost AMC about 18 cents per dollar sold.",
+   "start": 17.002,
+   "end": 22.65,
+   "words": [
+    {
+     "w": "The",
+     "s": 17.002,
+     "e": 17.082
+    },
+    {
+     "w": "counter",
+     "s": 17.082,
+     "e": 17.342
+    },
+    {
+     "w": "works",
+     "s": 17.342,
+     "e": 17.662
+    },
+    {
+     "w": "the",
+     "s": 17.662,
+     "e": 17.842
+    },
+    {
+     "w": "other",
+     "s": 17.842,
+     "e": 18.042
+    },
+    {
+     "w": "way.",
+     "s": 18.042,
+     "e": 18.342
+    },
+    {
+     "w": "Food",
+     "s": 18.862,
+     "e": 19.042
+    },
+    {
+     "w": "and",
+     "s": 19.042,
+     "e": 19.202
+    },
+    {
+     "w": "drinks",
+     "s": 19.202,
+     "e": 19.462
+    },
+    {
+     "w": "cost",
+     "s": 19.462,
+     "e": 19.762
+    },
+    {
+     "w": "AMC",
+     "s": 19.762,
+     "e": 20.542
+    },
+    {
+     "w": "about",
+     "s": 20.542,
+     "e": 20.742
+    },
+    {
+     "w": "18",
+     "s": 20.742,
+     "e": 21.122
+    },
+    {
+     "w": "cents",
+     "s": 21.122,
+     "e": 21.502
+    },
+    {
+     "w": "per",
+     "s": 21.502,
+     "e": 21.742
+    },
+    {
+     "w": "dollar",
+     "s": 21.742,
+     "e": 22.062
+    },
+    {
+     "w": "sold.",
+     "s": 22.062,
+     "e": 22.402
+    }
+   ],
+   "heard": "The counter works the other way. Food and drinks cost AMC about 18 cents per dollar sold.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "So $2 billion in tickets left under $1 billion.",
+   "start": 23.0,
+   "end": 26.27,
+   "words": [
+    {
+     "w": "So",
+     "s": 23.0,
+     "e": 23.12
+    },
+    {
+     "w": "$2",
+     "s": 23.12,
+     "e": 23.4
+    },
+    {
+     "w": "billion",
+     "s": 23.4,
+     "e": 23.72
+    },
+    {
+     "w": "in",
+     "s": 23.72,
+     "e": 24.32
+    },
+    {
+     "w": "tickets",
+     "s": 24.32,
+     "e": 24.66
+    },
+    {
+     "w": "left",
+     "s": 24.66,
+     "e": 25.16
+    },
+    {
+     "w": "under",
+     "s": 25.16,
+     "e": 25.46
+    },
+    {
+     "w": "$1",
+     "s": 25.46,
+     "e": 25.78
+    },
+    {
+     "w": "billion.",
+     "s": 25.78,
+     "e": 26.02
+    }
+   ],
+   "heard": "So $2 billion in tickets left under $1 billion.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "$1.3 billion in food and drinks left about $1.1 billion.",
+   "start": 26.57,
+   "end": 30.916,
+   "words": [
+    {
+     "w": "$1.3",
+     "s": 26.57,
+     "e": 26.837
+    },
+    {
+     "w": "billion",
+     "s": 26.837,
+     "e": 27.438
+    },
+    {
+     "w": "in",
+     "s": 27.438,
+     "e": 27.705
+    },
+    {
+     "w": "food",
+     "s": 27.705,
+     "e": 28.105
+    },
+    {
+     "w": "and",
+     "s": 28.105,
+     "e": 28.439
+    },
+    {
+     "w": "drinks",
+     "s": 28.439,
+     "e": 28.973
+    },
+    {
+     "w": "left",
+     "s": 28.973,
+     "e": 29.374
+    },
+    {
+     "w": "about",
+     "s": 29.374,
+     "e": 29.841
+    },
+    {
+     "w": "$1.1",
+     "s": 29.841,
+     "e": 30.109
+    },
+    {
+     "w": "billion.",
+     "s": 30.109,
+     "e": 30.71
+    }
+   ],
+   "heard": "1 .3 billion in food and drinks left about 1 .1 billion.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "Rent and staff still come after that, and AMC lost money overall.",
+   "start": 31.316,
+   "end": 35.269,
+   "words": [
+    {
+     "w": "Rent",
+     "s": 31.316,
+     "e": 31.496
+    },
+    {
+     "w": "and",
+     "s": 31.496,
+     "e": 31.676
+    },
+    {
+     "w": "staff",
+     "s": 31.676,
+     "e": 31.956
+    },
+    {
+     "w": "still",
+     "s": 31.956,
+     "e": 32.256
+    },
+    {
+     "w": "come",
+     "s": 32.256,
+     "e": 32.476
+    },
+    {
+     "w": "after",
+     "s": 32.476,
+     "e": 32.736
+    },
+    {
+     "w": "that,",
+     "s": 32.736,
+     "e": 32.996
+    },
+    {
+     "w": "and",
+     "s": 33.296,
+     "e": 33.436
+    },
+    {
+     "w": "AMC",
+     "s": 33.436,
+     "e": 34.056
+    },
+    {
+     "w": "lost",
+     "s": 34.056,
+     "e": 34.356
+    },
+    {
+     "w": "money",
+     "s": 34.356,
+     "e": 34.696
+    },
+    {
+     "w": "overall.",
+     "s": 34.696,
+     "e": 35.016
+    }
+   ],
+   "heard": "Rent and staff still come after that, and AMC lost money overall.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "But the movie gets you in. The popcorn is what the theater gets to keep.",
+   "start": 35.719,
+   "end": 39.553,
+   "words": [
+    {
+     "w": "But",
+     "s": 35.719,
+     "e": 35.819
+    },
+    {
+     "w": "the",
+     "s": 35.819,
+     "e": 35.899
+    },
+    {
+     "w": "movie",
+     "s": 35.899,
+     "e": 36.119
+    },
+    {
+     "w": "gets",
+     "s": 36.119,
+     "e": 36.379
+    },
+    {
+     "w": "you",
+     "s": 36.379,
+     "e": 36.579
+    },
+    {
+     "w": "in.",
+     "s": 36.579,
+     "e": 36.819
+    },
+    {
+     "w": "The",
+     "s": 37.219,
+     "e": 37.279
+    },
+    {
+     "w": "popcorn",
+     "s": 37.279,
+     "e": 37.679
+    },
+    {
+     "w": "is",
+     "s": 37.679,
+     "e": 37.999
+    },
+    {
+     "w": "what",
+     "s": 37.999,
+     "e": 38.159
+    },
+    {
+     "w": "the",
+     "s": 38.159,
+     "e": 38.299
+    },
+    {
+     "w": "theater",
+     "s": 38.299,
+     "e": 38.639
+    },
+    {
+     "w": "gets",
+     "s": 38.639,
+     "e": 38.939
+    },
+    {
+     "w": "to",
+     "s": 38.939,
+     "e": 39.139
+    },
+    {
+     "w": "keep.",
+     "s": 39.139,
+     "e": 39.339
+    }
+   ],
+   "heard": "but the movie gets you in. The popcorn is what the theater gets to keep.",
+   "matched": true
+  }
+ ]
+}
