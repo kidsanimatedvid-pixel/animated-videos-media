@@ -1,0 +1,60 @@
+{
+ "slug": "apple-google-default",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "When you search on an iPhone, Google pays Apple.",
+   "spoken": "When you search on an iPhone, Google pays Apple.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L2",
+   "text": "In 2022, a U.S. court found, that came to about $20 billion.",
+   "spoken": "In twenty twenty-two, a U.S. court found, that came to about twenty billion dollars.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "The reason is one setting: Safari comes with Google as its default search engine.",
+   "spoken": "The reason is one setting. Safari comes with Google as its default search engine.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L4",
+   "text": "Few people change it. Google gets almost 95% of searches on iPhones.",
+   "spoken": "Few people change it. Google gets almost ninety-five percent of searches on iPhones.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L5",
+   "text": "Those searches show ads, and Google shares part of that ad money with Apple.",
+   "spoken": "Those searches show ads, and Google shares part of that ad money with Apple.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L6",
+   "text": "In 2020, the payment already equalled 17.5% of Apple's operating profit.",
+   "spoken": "In twenty twenty, the payment already equalled seventeen and a half percent of Apple's operating profit.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L7",
+   "text": "In 2024, a judge ruled Google illegally kept its search monopoly, partly through deals like this.",
+   "spoken": "In twenty twenty-four, a judge ruled Google illegally kept its search monopoly, partly through deals like this.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L8",
+   "text": "But the payments may go on, as long as they aren't exclusive.",
+   "spoken": "But the payments may go on, as long as they aren't exclusive.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L9",
+   "text": "Apple earns billions from search, without ever building a search engine."
+  }
+ ]
+}

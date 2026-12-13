@@ -1,0 +1,651 @@
+{
+ "slug": "apple-google-default",
+ "total": 43.58,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "When you search on an iPhone, Google pays Apple.",
+   "start": 0.25,
+   "end": 2.911,
+   "words": [
+    {
+     "w": "When",
+     "s": 0.25,
+     "e": 0.35
+    },
+    {
+     "w": "you",
+     "s": 0.35,
+     "e": 0.45
+    },
+    {
+     "w": "search",
+     "s": 0.45,
+     "e": 0.71
+    },
+    {
+     "w": "on",
+     "s": 0.71,
+     "e": 0.89
+    },
+    {
+     "w": "an",
+     "s": 0.89,
+     "e": 1.03
+    },
+    {
+     "w": "iPhone,",
+     "s": 1.03,
+     "e": 1.43
+    },
+    {
+     "w": "Google",
+     "s": 1.81,
+     "e": 1.99
+    },
+    {
+     "w": "pays",
+     "s": 1.99,
+     "e": 2.35
+    },
+    {
+     "w": "Apple.",
+     "s": 2.35,
+     "e": 2.75
+    }
+   ],
+   "heard": "When you search on an iPhone, Google pays Apple.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "In 2022, a U.S. court found, that came to about $20 billion.",
+   "start": 3.211,
+   "end": 7.931,
+   "words": [
+    {
+     "w": "In",
+     "s": 3.211,
+     "e": 3.451
+    },
+    {
+     "w": "2022,",
+     "s": 3.451,
+     "e": 3.811
+    },
+    {
+     "w": "a",
+     "s": 3.811,
+     "e": 3.991
+    },
+    {
+     "w": "U.S.",
+     "s": 3.991,
+     "e": 4.231
+    },
+    {
+     "w": "court",
+     "s": 4.231,
+     "e": 4.651
+    },
+    {
+     "w": "found,",
+     "s": 4.651,
+     "e": 5.071
+    },
+    {
+     "w": "that",
+     "s": 5.071,
+     "e": 5.431
+    },
+    {
+     "w": "came",
+     "s": 5.431,
+     "e": 5.791
+    },
+    {
+     "w": "to",
+     "s": 5.791,
+     "e": 6.031
+    },
+    {
+     "w": "about",
+     "s": 6.031,
+     "e": 6.451
+    },
+    {
+     "w": "$20",
+     "s": 6.451,
+     "e": 6.691
+    },
+    {
+     "w": "billion.",
+     "s": 6.691,
+     "e": 7.231
+    }
+   ],
+   "heard": "In 2022, a U .S. court found that came to about $20 billion.",
+   "matched": false
+  },
+  {
+   "id": "L3",
+   "text": "The reason is one setting: Safari comes with Google as its default search engine.",
+   "start": 8.181,
+   "end": 12.976,
+   "words": [
+    {
+     "w": "The",
+     "s": 8.181,
+     "e": 8.261
+    },
+    {
+     "w": "reason",
+     "s": 8.261,
+     "e": 8.581
+    },
+    {
+     "w": "is",
+     "s": 8.581,
+     "e": 8.821
+    },
+    {
+     "w": "one",
+     "s": 8.821,
+     "e": 9.061
+    },
+    {
+     "w": "setting:",
+     "s": 9.061,
+     "e": 9.421
+    },
+    {
+     "w": "Safari",
+     "s": 9.901,
+     "e": 10.221
+    },
+    {
+     "w": "comes",
+     "s": 10.221,
+     "e": 10.621
+    },
+    {
+     "w": "with",
+     "s": 10.621,
+     "e": 10.861
+    },
+    {
+     "w": "Google",
+     "s": 10.861,
+     "e": 11.161
+    },
+    {
+     "w": "as",
+     "s": 11.161,
+     "e": 11.441
+    },
+    {
+     "w": "its",
+     "s": 11.441,
+     "e": 11.581
+    },
+    {
+     "w": "default",
+     "s": 11.581,
+     "e": 11.981
+    },
+    {
+     "w": "search",
+     "s": 11.981,
+     "e": 12.341
+    },
+    {
+     "w": "engine.",
+     "s": 12.341,
+     "e": 12.741
+    }
+   ],
+   "heard": "The reason is one setting. Safari comes with Google as its default search engine.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Few people change it. Google gets almost 95% of searches on iPhones.",
+   "start": 13.226,
+   "end": 18.326,
+   "words": [
+    {
+     "w": "Few",
+     "s": 13.226,
+     "e": 13.528
+    },
+    {
+     "w": "people",
+     "s": 13.528,
+     "e": 14.01
+    },
+    {
+     "w": "change",
+     "s": 14.01,
+     "e": 14.492
+    },
+    {
+     "w": "it.",
+     "s": 14.492,
+     "e": 14.733
+    },
+    {
+     "w": "Google",
+     "s": 14.733,
+     "e": 15.215
+    },
+    {
+     "w": "gets",
+     "s": 15.215,
+     "e": 15.576
+    },
+    {
+     "w": "almost",
+     "s": 15.576,
+     "e": 16.058
+    },
+    {
+     "w": "95%",
+     "s": 16.058,
+     "e": 16.299
+    },
+    {
+     "w": "of",
+     "s": 16.299,
+     "e": 16.54
+    },
+    {
+     "w": "searches",
+     "s": 16.54,
+     "e": 17.143
+    },
+    {
+     "w": "on",
+     "s": 17.143,
+     "e": 17.384
+    },
+    {
+     "w": "iPhones.",
+     "s": 17.384,
+     "e": 17.926
+    }
+   ],
+   "heard": "Few people change it. Google gets almost 95 % of searches on iPhones.",
+   "matched": false
+  },
+  {
+   "id": "L5",
+   "text": "Those searches show ads, and Google shares part of that ad money with Apple.",
+   "start": 18.576,
+   "end": 22.563,
+   "words": [
+    {
+     "w": "Those",
+     "s": 18.576,
+     "e": 18.696
+    },
+    {
+     "w": "searches",
+     "s": 18.696,
+     "e": 19.056
+    },
+    {
+     "w": "show",
+     "s": 19.056,
+     "e": 19.356
+    },
+    {
+     "w": "ads,",
+     "s": 19.356,
+     "e": 19.756
+    },
+    {
+     "w": "and",
+     "s": 20.116,
+     "e": 20.196
+    },
+    {
+     "w": "Google",
+     "s": 20.196,
+     "e": 20.476
+    },
+    {
+     "w": "shares",
+     "s": 20.476,
+     "e": 20.816
+    },
+    {
+     "w": "part",
+     "s": 20.816,
+     "e": 21.116
+    },
+    {
+     "w": "of",
+     "s": 21.116,
+     "e": 21.276
+    },
+    {
+     "w": "that",
+     "s": 21.276,
+     "e": 21.396
+    },
+    {
+     "w": "ad",
+     "s": 21.396,
+     "e": 21.676
+    },
+    {
+     "w": "money",
+     "s": 21.676,
+     "e": 21.896
+    },
+    {
+     "w": "with",
+     "s": 21.896,
+     "e": 22.116
+    },
+    {
+     "w": "Apple.",
+     "s": 22.116,
+     "e": 22.396
+    }
+   ],
+   "heard": "Those searches show ads, and Google shares part of that ad money with Apple.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "In 2020, the payment already equalled 17.5% of Apple's operating profit.",
+   "start": 22.813,
+   "end": 28.149,
+   "words": [
+    {
+     "w": "In",
+     "s": 22.813,
+     "e": 23.068
+    },
+    {
+     "w": "2020,",
+     "s": 23.068,
+     "e": 23.449
+    },
+    {
+     "w": "the",
+     "s": 23.449,
+     "e": 23.767
+    },
+    {
+     "w": "payment",
+     "s": 23.767,
+     "e": 24.339
+    },
+    {
+     "w": "already",
+     "s": 24.339,
+     "e": 24.91
+    },
+    {
+     "w": "equalled",
+     "s": 24.91,
+     "e": 25.546
+    },
+    {
+     "w": "17.5%",
+     "s": 25.546,
+     "e": 25.864
+    },
+    {
+     "w": "of",
+     "s": 25.864,
+     "e": 26.118
+    },
+    {
+     "w": "Apple's",
+     "s": 26.118,
+     "e": 26.626
+    },
+    {
+     "w": "operating",
+     "s": 26.626,
+     "e": 27.325
+    },
+    {
+     "w": "profit.",
+     "s": 27.325,
+     "e": 27.833
+    }
+   ],
+   "heard": "In 2020, the payment already equalled 17 .5 % of Apple's operating profit.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "In 2024, a judge ruled Google illegally kept its search monopoly, partly through deals like this.",
+   "start": 28.449,
+   "end": 34.805,
+   "words": [
+    {
+     "w": "In",
+     "s": 28.449,
+     "e": 28.529
+    },
+    {
+     "w": "2024,",
+     "s": 28.529,
+     "e": 29.249
+    },
+    {
+     "w": "a",
+     "s": 29.709,
+     "e": 29.829
+    },
+    {
+     "w": "judge",
+     "s": 29.829,
+     "e": 30.089
+    },
+    {
+     "w": "ruled",
+     "s": 30.089,
+     "e": 30.449
+    },
+    {
+     "w": "Google",
+     "s": 30.449,
+     "e": 30.849
+    },
+    {
+     "w": "illegally",
+     "s": 30.849,
+     "e": 31.249
+    },
+    {
+     "w": "kept",
+     "s": 31.249,
+     "e": 31.749
+    },
+    {
+     "w": "its",
+     "s": 31.749,
+     "e": 31.909
+    },
+    {
+     "w": "search",
+     "s": 31.909,
+     "e": 32.209
+    },
+    {
+     "w": "monopoly,",
+     "s": 32.209,
+     "e": 32.789
+    },
+    {
+     "w": "partly",
+     "s": 33.289,
+     "e": 33.529
+    },
+    {
+     "w": "through",
+     "s": 33.529,
+     "e": 33.829
+    },
+    {
+     "w": "deals",
+     "s": 33.829,
+     "e": 34.129
+    },
+    {
+     "w": "like",
+     "s": 34.129,
+     "e": 34.389
+    },
+    {
+     "w": "this.",
+     "s": 34.389,
+     "e": 34.609
+    }
+   ],
+   "heard": "In 2024, a judge ruled Google illegally kept its search monopoly, partly through deals like this.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "But the payments may go on, as long as they aren't exclusive.",
+   "start": 35.055,
+   "end": 38.155,
+   "words": [
+    {
+     "w": "But",
+     "s": 35.055,
+     "e": 35.156
+    },
+    {
+     "w": "the",
+     "s": 35.156,
+     "e": 35.235
+    },
+    {
+     "w": "payments",
+     "s": 35.235,
+     "e": 35.515
+    },
+    {
+     "w": "may",
+     "s": 35.515,
+     "e": 35.796
+    },
+    {
+     "w": "go",
+     "s": 35.796,
+     "e": 36.015
+    },
+    {
+     "w": "on,",
+     "s": 36.015,
+     "e": 36.335
+    },
+    {
+     "w": "as",
+     "s": 36.335,
+     "e": 36.656
+    },
+    {
+     "w": "long",
+     "s": 36.656,
+     "e": 36.875
+    },
+    {
+     "w": "as",
+     "s": 36.875,
+     "e": 37.055
+    },
+    {
+     "w": "they",
+     "s": 37.055,
+     "e": 37.215
+    },
+    {
+     "w": "aren't",
+     "s": 37.215,
+     "e": 37.495
+    },
+    {
+     "w": "exclusive.",
+     "s": 37.495,
+     "e": 37.775
+    }
+   ],
+   "heard": "but the payments may go on as long as they aren't exclusive.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "Apple earns billions from search, without ever building a search engine.",
+   "start": 38.505,
+   "end": 42.382,
+   "words": [
+    {
+     "w": "Apple",
+     "s": 38.505,
+     "e": 38.765
+    },
+    {
+     "w": "earns",
+     "s": 38.765,
+     "e": 39.065
+    },
+    {
+     "w": "billions",
+     "s": 39.065,
+     "e": 39.445
+    },
+    {
+     "w": "from",
+     "s": 39.445,
+     "e": 39.805
+    },
+    {
+     "w": "search,",
+     "s": 39.805,
+     "e": 40.145
+    },
+    {
+     "w": "without",
+     "s": 40.145,
+     "e": 40.745
+    },
+    {
+     "w": "ever",
+     "s": 40.745,
+     "e": 41.025
+    },
+    {
+     "w": "building",
+     "s": 41.025,
+     "e": 41.365
+    },
+    {
+     "w": "a",
+     "s": 41.365,
+     "e": 41.545
+    },
+    {
+     "w": "search",
+     "s": 41.545,
+     "e": 41.785
+    },
+    {
+     "w": "engine.",
+     "s": 41.785,
+     "e": 42.145
+    }
+   ],
+   "heard": "Apple earns billions from search without ever building a search engine.",
+   "matched": true
+  }
+ ]
+}
