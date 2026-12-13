@@ -23,12 +23,15 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 15 | **Long-form #1** | Rise & fall | The Blockbuster story you were told is wrong (see LONGFORM_001.md) | NUANCE | |
 | 15 | Short | Secrets | How AMC really makes money: the counter keeps more than the tickets (PRODUCED 12 Dec, scheduled 13 Dec 19:00) — swapped in for WeWork | VERIFIED | ticket vs popping bucket |
 | 15b | Short | Rise & fall | WeWork: long leases, short memberships (passed over 12 Dec: no fresh evidence; back to the backlog) | VERIFIED | mismatch clock |
-| 16 | Short | Rise & fall | How Nokia lost the phone war (not bankrupt) | NUANCE | 2010 share bar flips |
-| 17 | Short | Secrets | The business behind duty-free | NUANCE | airport concession split |
+| 16 | Short | Secrets | How Apple makes money from Google: the $20B default (PRODUCED 13 Dec, scheduled 14 Dec 19:00) — swapped in for Nokia | VERIFIED | phone search → coins to Apple |
+| 17 | Short | Rise & fall | Nintendo survived every crisis (moved from day 20: consumer brand, fresh Nov 2026 results) | VERIFIED | playing card to Switch |
 | 18 | Short | Strategies | Emirates built an empire in the desert (moved from day 13) | VERIFIED | 8-hour circle on a globe |
-| 19 | Short | Strategies | Rolex and the economics of scarcity (estimates labelled) | NUANCE | an empty display case |
-| 20 | Short | Rise & fall | Nintendo survived every crisis | VERIFIED | playing card to Switch |
-| 21 | Short | Monopolies | BlackRock: whose money is it? | NUANCE | $15.5T owned by clients |
+| 19 | Short | Secrets | How Costco's Kirkland brand got so big (I087; fact-check the sales figure first) | CANDIDATE | one label on every aisle |
+| 20 | Short | Secrets | How Amazon really makes money: AWS profit (I016; fact-check Q3 2026 segment table first) | CANDIDATE | the shop vs. the server room |
+| 21 | Short | Rise & fall | How Nokia lost the phone war (not bankrupt) (moved from day 16) | NUANCE | 2010 share bar flips |
+| 21b | Short | Secrets | The business behind duty-free (moved from day 17) | NUANCE | airport concession split |
+| 21c | Short | Strategies | Rolex and the economics of scarcity (moved from day 19) | NUANCE | an empty display case |
+| 21d | Short | Monopolies | BlackRock: whose money is it? (moved from day 21) | NUANCE | $15.5T owned by clients |
 | 22 | **Long-form #2** | Secrets | chosen from the best-performing Short of days 1–14 | | |
 | 22 | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 6 on 3 Dec: chips two days running, B2B) | VERIFIED | one machine, one supplier |
 | 23 | Short | Monopolies | EssilorLuxottica and your glasses | CANDIDATE | |
@@ -46,3 +49,5 @@ The weekly review re-orders the second half based on what wins.
 **Weekly review 29 Nov 2026:** no Corporate Blueprint video is public yet (CB001 is held until the audience default is set), so there is no performance data. One change, for search demand (CHANNEL_STRATEGY §9): Netflix moves into day 7, printer ink moves to day 22, and Disney parks goes back to the backlog. Day 1 still waits for the rebrand to go live. CB001 and CB002 form a ready buffer.
 
 **Weekly review 6 Dec 2026:** familiar consumer brands with a price or everyday-object hook lead by far (Costco 88 engaged views; McDonald's 20; abstract B2B/history topics 1–10). Days 10–14 now front-load consumer brands (Red Bull, Coca-Cola, Zara, Hermès, IKEA); WeWork and Emirates move to days 15 and 18. Shorts 9–14 also run experiment E2 (length 38–44 s).
+
+**Weekly review 13 Dec 2026:** no new per-video numbers (vidIQ balance 25 < 30, so no paid calls until the 22 Dec reset); the last per-video data (7 Dec) still favours familiar consumer brands. Days 16–20 stay with consumer brands: Apple–Google (16, produced today), Nintendo (17), Emirates (18), Costco Kirkland (19) and Amazon AWS (20), both CANDIDATE and to be fact-checked before their slot. Nokia, duty-free, Rolex and BlackRock move to 21–21d. Shorts 16–21 run experiment E4 (hook form).
