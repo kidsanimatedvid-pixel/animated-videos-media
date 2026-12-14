@@ -238,6 +238,23 @@ Primary: United States v. Google LLC, No. 20-cv-3010 (APM), Memorandum Opinion, 
 | Apple earns billions from search without ever building a search engine | Apple "has decided not to do so thus far" (build its own GSE) | Mem. Op. p. 103 / FOF ¶302 |
 Not used: "36% of Safari search revenue" (press reports of trial testimony; the rate is redacted in the opinion); "$20 billion a year" as an annual run-rate (only 2022 is in the record); Microsoft's 90% revenue-share offer (true, ¶323, but a second story); any statement on the appeal's outcome (oral argument status after May 2026 could not be read: Justia and Law360 refused the fetch).
 
+## amazon-aws-profit (CB017, researched 14 Dec 2026)
+Primary: Amazon.com, Inc., "Amazon.com Announces Third Quarter Results", 29 Oct 2026 — https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report (read in full) and the Business Wire copy with segment tables at https://www.streetinsider.com/dr/news.php?id=27257584 (dateline 29 Oct 2026 4:01 PM; tables read via fetch summary, every figure used matches the aboutamazon.com text). Second sources: Cord Cutters News (L. Bouma, 29 Oct 2026) https://cordcuttersnews.com/amazon-posts-201-9-billion-in-q3-sales-aws-revenue-climbs-39/ ; Constellation Research (L. Dignan, 29 Oct 2026) https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow
+| Claim (on screen / VO) | Evidence | Where |
+|---|---|---|
+| Q3 2026 = three months to 30 Sept 2026 ("last quarter", "Jul–Sep 2026") | "period ended September 30, 2026" | Cord Cutters; release |
+| Operating income $28.1B | "Operating income increased to $28.1 billion in the third quarter" ($28,076m) | aboutamazon.com; table; Cord Cutters |
+| AWS operating income $17.8B | "AWS segment operating income was $17.8 billion" ($17,773m) | aboutamazon.com; table; Cord Cutters; Constellation |
+| 63% of Amazon's profit (operating income) came from AWS | 17,773 / 28,076 = 63.3% | our calculation (labelled on screen) |
+| Store = North America + International segments: $156B sales | $112,852m + $43,108m = $155,960m ("North America segment sales … $112.9 billion"; "International segment sales … $43.1 billion") | aboutamazon.com; table; our sum |
+| Store kept about $10B operating profit | $8,723m + $1,580m = $10,303m | aboutamazon.com ("$8.7 billion", "$1.6 billion"); our sum |
+| Under 7 cents per dollar (6.6¢) | 10,303 / 155,960 = 6.6% | our calculation |
+| AWS rents computing power and storage to other companies | Jassy: "Our core compute and storage revenue grew at their fastest rates in several years"; new AWS agreements with Meta, NVIDIA, OpenAI, Salesforce and others | Constellation; Cord Cutters |
+| AWS sales $46B, less than a quarter of the $201.9B total (22.8%) | "AWS segment sales increased 39% year-over-year to $46.0 billion" ($45,984m); "Net sales increased 12% to $201.9 billion" ($201,944m) | aboutamazon.com; table; our calculation |
+| About 39 cents per dollar | 17,773 / 45,984 = 38.7% | our calculation |
+| Payoff: boxes bring most of the money (77% of sales), servers most of the profit (63%) | as above, Q3 2026 only (on screen) | our calculation |
+Not used: advertising revenue (Q3 $19.6B appears only in the fetch summary of the table, not verified verbatim; it sits inside the store segments); nine-month and trailing-12-month AWS figures (summary only); any claim that the store "loses money" (it made $10.3B); customer names on screen (generic APP/SHOP/STUDIO/LAB drawn instead).
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.

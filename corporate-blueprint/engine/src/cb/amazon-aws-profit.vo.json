@@ -1,0 +1,651 @@
+{
+ "slug": "amazon-aws-profit",
+ "total": 43.13,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "63%. That's how much of Amazon's profit last quarter came from a business most shoppers never see.",
+   "start": 0.25,
+   "end": 6.57,
+   "words": [
+    {
+     "w": "63%.",
+     "s": 0.25,
+     "e": 0.472
+    },
+    {
+     "w": "That's",
+     "s": 0.472,
+     "e": 0.86
+    },
+    {
+     "w": "how",
+     "s": 0.86,
+     "e": 1.138
+    },
+    {
+     "w": "much",
+     "s": 1.138,
+     "e": 1.471
+    },
+    {
+     "w": "of",
+     "s": 1.471,
+     "e": 1.693
+    },
+    {
+     "w": "Amazon's",
+     "s": 1.693,
+     "e": 2.192
+    },
+    {
+     "w": "profit",
+     "s": 2.192,
+     "e": 2.636
+    },
+    {
+     "w": "last",
+     "s": 2.636,
+     "e": 2.969
+    },
+    {
+     "w": "quarter",
+     "s": 2.969,
+     "e": 3.469
+    },
+    {
+     "w": "came",
+     "s": 3.469,
+     "e": 3.802
+    },
+    {
+     "w": "from",
+     "s": 3.802,
+     "e": 4.135
+    },
+    {
+     "w": "a",
+     "s": 4.135,
+     "e": 4.301
+    },
+    {
+     "w": "business",
+     "s": 4.301,
+     "e": 4.856
+    },
+    {
+     "w": "most",
+     "s": 4.856,
+     "e": 5.189
+    },
+    {
+     "w": "shoppers",
+     "s": 5.189,
+     "e": 5.744
+    },
+    {
+     "w": "never",
+     "s": 5.744,
+     "e": 6.133
+    },
+    {
+     "w": "see.",
+     "s": 6.133,
+     "e": 6.41
+    }
+   ],
+   "heard": "63 % that's how much of Amazon's profit last quarter came from a business most shoppers never see",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "Not the store. The store brought in most of the sales: $156 billion in three months.",
+   "start": 6.87,
+   "end": 12.748,
+   "words": [
+    {
+     "w": "Not",
+     "s": 6.87,
+     "e": 6.99
+    },
+    {
+     "w": "the",
+     "s": 6.99,
+     "e": 7.15
+    },
+    {
+     "w": "store.",
+     "s": 7.15,
+     "e": 7.51
+    },
+    {
+     "w": "The",
+     "s": 7.65,
+     "e": 7.73
+    },
+    {
+     "w": "store",
+     "s": 7.73,
+     "e": 8.01
+    },
+    {
+     "w": "brought",
+     "s": 8.01,
+     "e": 8.29
+    },
+    {
+     "w": "in",
+     "s": 8.29,
+     "e": 8.43
+    },
+    {
+     "w": "most",
+     "s": 8.43,
+     "e": 8.65
+    },
+    {
+     "w": "of",
+     "s": 8.65,
+     "e": 8.81
+    },
+    {
+     "w": "the",
+     "s": 8.81,
+     "e": 8.89
+    },
+    {
+     "w": "sales:",
+     "s": 8.89,
+     "e": 9.25
+    },
+    {
+     "w": "$156",
+     "s": 9.73,
+     "e": 10.95
+    },
+    {
+     "w": "billion",
+     "s": 10.95,
+     "e": 11.29
+    },
+    {
+     "w": "in",
+     "s": 11.29,
+     "e": 11.97
+    },
+    {
+     "w": "three",
+     "s": 11.97,
+     "e": 12.21
+    },
+    {
+     "w": "months.",
+     "s": 12.21,
+     "e": 12.45
+    }
+   ],
+   "heard": "Not the store, the store brought in most of the sales, $156 billion in three months.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "But it kept about $10 billion as operating profit. Under 7 cents on each dollar.",
+   "start": 12.998,
+   "end": 17.987,
+   "words": [
+    {
+     "w": "But",
+     "s": 12.998,
+     "e": 13.098
+    },
+    {
+     "w": "it",
+     "s": 13.098,
+     "e": 13.178
+    },
+    {
+     "w": "kept",
+     "s": 13.178,
+     "e": 13.338
+    },
+    {
+     "w": "about",
+     "s": 13.338,
+     "e": 13.638
+    },
+    {
+     "w": "$10",
+     "s": 13.638,
+     "e": 13.998
+    },
+    {
+     "w": "billion",
+     "s": 13.998,
+     "e": 14.378
+    },
+    {
+     "w": "as",
+     "s": 14.378,
+     "e": 14.638
+    },
+    {
+     "w": "operating",
+     "s": 14.638,
+     "e": 15.078
+    },
+    {
+     "w": "profit.",
+     "s": 15.078,
+     "e": 15.758
+    },
+    {
+     "w": "Under",
+     "s": 15.758,
+     "e": 16.278
+    },
+    {
+     "w": "7",
+     "s": 16.278,
+     "e": 16.618
+    },
+    {
+     "w": "cents",
+     "s": 16.618,
+     "e": 16.778
+    },
+    {
+     "w": "on",
+     "s": 16.778,
+     "e": 17.218
+    },
+    {
+     "w": "each",
+     "s": 17.218,
+     "e": 17.438
+    },
+    {
+     "w": "dollar.",
+     "s": 17.438,
+     "e": 17.798
+    }
+   ],
+   "heard": "but it kept about $10 billion as operating profit under $0 .07 on each dollar.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "The rest came from AWS, Amazon Web Services.",
+   "start": 18.287,
+   "end": 21.708,
+   "words": [
+    {
+     "w": "The",
+     "s": 18.287,
+     "e": 18.367
+    },
+    {
+     "w": "rest",
+     "s": 18.367,
+     "e": 18.587
+    },
+    {
+     "w": "came",
+     "s": 18.587,
+     "e": 18.867
+    },
+    {
+     "w": "from",
+     "s": 18.867,
+     "e": 19.087
+    },
+    {
+     "w": "AWS,",
+     "s": 19.087,
+     "e": 19.847
+    },
+    {
+     "w": "Amazon",
+     "s": 20.227,
+     "e": 20.667
+    },
+    {
+     "w": "Web",
+     "s": 20.667,
+     "e": 21.067
+    },
+    {
+     "w": "Services.",
+     "s": 21.067,
+     "e": 21.427
+    }
+   ],
+   "heard": "The rest came from AWS, Amazon Web Services.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "It rents computing power and storage to other companies.",
+   "start": 21.908,
+   "end": 25.036,
+   "words": [
+    {
+     "w": "It",
+     "s": 21.908,
+     "e": 21.988
+    },
+    {
+     "w": "rents",
+     "s": 21.988,
+     "e": 22.348
+    },
+    {
+     "w": "computing",
+     "s": 22.348,
+     "e": 22.708
+    },
+    {
+     "w": "power",
+     "s": 22.708,
+     "e": 23.128
+    },
+    {
+     "w": "and",
+     "s": 23.128,
+     "e": 23.368
+    },
+    {
+     "w": "storage",
+     "s": 23.368,
+     "e": 23.788
+    },
+    {
+     "w": "to",
+     "s": 23.788,
+     "e": 24.108
+    },
+    {
+     "w": "other",
+     "s": 24.108,
+     "e": 24.308
+    },
+    {
+     "w": "companies.",
+     "s": 24.308,
+     "e": 24.728
+    }
+   ],
+   "heard": "It rents computing power and storage to other companies.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Its sales were $46 billion, less than a quarter of Amazon's total.",
+   "start": 25.286,
+   "end": 29.99,
+   "words": [
+    {
+     "w": "Its",
+     "s": 25.286,
+     "e": 25.386
+    },
+    {
+     "w": "sales",
+     "s": 25.386,
+     "e": 25.786
+    },
+    {
+     "w": "were",
+     "s": 25.786,
+     "e": 26.026
+    },
+    {
+     "w": "$46",
+     "s": 26.026,
+     "e": 26.646
+    },
+    {
+     "w": "billion,",
+     "s": 26.646,
+     "e": 27.086
+    },
+    {
+     "w": "less",
+     "s": 27.866,
+     "e": 28.066
+    },
+    {
+     "w": "than",
+     "s": 28.066,
+     "e": 28.286
+    },
+    {
+     "w": "a",
+     "s": 28.286,
+     "e": 28.366
+    },
+    {
+     "w": "quarter",
+     "s": 28.366,
+     "e": 28.626
+    },
+    {
+     "w": "of",
+     "s": 28.626,
+     "e": 28.846
+    },
+    {
+     "w": "Amazon's",
+     "s": 28.846,
+     "e": 29.546
+    },
+    {
+     "w": "total.",
+     "s": 29.546,
+     "e": 29.766
+    }
+   ],
+   "heard": "Its sales were $46 billion, less than a quarter of Amazon's total.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Yet it made $17.8 billion in operating profit. About 39 cents on each dollar.",
+   "start": 30.24,
+   "end": 36.082,
+   "words": [
+    {
+     "w": "Yet",
+     "s": 30.24,
+     "e": 30.563
+    },
+    {
+     "w": "it",
+     "s": 30.563,
+     "e": 30.821
+    },
+    {
+     "w": "made",
+     "s": 30.821,
+     "e": 31.208
+    },
+    {
+     "w": "$17.8",
+     "s": 31.208,
+     "e": 31.531
+    },
+    {
+     "w": "billion",
+     "s": 31.531,
+     "e": 32.112
+    },
+    {
+     "w": "in",
+     "s": 32.112,
+     "e": 32.37
+    },
+    {
+     "w": "operating",
+     "s": 32.37,
+     "e": 33.08
+    },
+    {
+     "w": "profit.",
+     "s": 33.08,
+     "e": 33.596
+    },
+    {
+     "w": "About",
+     "s": 33.596,
+     "e": 34.048
+    },
+    {
+     "w": "39",
+     "s": 34.048,
+     "e": 34.306
+    },
+    {
+     "w": "cents",
+     "s": 34.306,
+     "e": 34.758
+    },
+    {
+     "w": "on",
+     "s": 34.758,
+     "e": 35.016
+    },
+    {
+     "w": "each",
+     "s": 35.016,
+     "e": 35.404
+    },
+    {
+     "w": "dollar.",
+     "s": 35.404,
+     "e": 35.92
+    }
+   ],
+   "heard": "Yet it made $17 .8 billion in operating profit, about $0 .39 on each dollar.",
+   "matched": false
+  },
+  {
+   "id": "L8",
+   "text": "The boxes at your door bring in most of the money. The servers you never see bring in most of the profit.",
+   "start": 36.432,
+   "end": 41.925,
+   "words": [
+    {
+     "w": "The",
+     "s": 36.432,
+     "e": 36.532
+    },
+    {
+     "w": "boxes",
+     "s": 36.532,
+     "e": 36.872
+    },
+    {
+     "w": "at",
+     "s": 36.872,
+     "e": 37.132
+    },
+    {
+     "w": "your",
+     "s": 37.132,
+     "e": 37.292
+    },
+    {
+     "w": "door",
+     "s": 37.292,
+     "e": 37.612
+    },
+    {
+     "w": "bring",
+     "s": 37.612,
+     "e": 37.952
+    },
+    {
+     "w": "in",
+     "s": 37.952,
+     "e": 38.112
+    },
+    {
+     "w": "most",
+     "s": 38.112,
+     "e": 38.332
+    },
+    {
+     "w": "of",
+     "s": 38.332,
+     "e": 38.532
+    },
+    {
+     "w": "the",
+     "s": 38.532,
+     "e": 38.572
+    },
+    {
+     "w": "money.",
+     "s": 38.572,
+     "e": 38.792
+    },
+    {
+     "w": "The",
+     "s": 39.372,
+     "e": 39.432
+    },
+    {
+     "w": "servers",
+     "s": 39.432,
+     "e": 39.772
+    },
+    {
+     "w": "you",
+     "s": 39.772,
+     "e": 40.032
+    },
+    {
+     "w": "never",
+     "s": 40.032,
+     "e": 40.232
+    },
+    {
+     "w": "see",
+     "s": 40.232,
+     "e": 40.492
+    },
+    {
+     "w": "bring",
+     "s": 40.492,
+     "e": 40.752
+    },
+    {
+     "w": "in",
+     "s": 40.752,
+     "e": 40.932
+    },
+    {
+     "w": "most",
+     "s": 40.932,
+     "e": 41.172
+    },
+    {
+     "w": "of",
+     "s": 41.172,
+     "e": 41.352
+    },
+    {
+     "w": "the",
+     "s": 41.352,
+     "e": 41.412
+    },
+    {
+     "w": "profit.",
+     "s": 41.412,
+     "e": 41.752
+    }
+   ],
+   "heard": "The boxes at your door bring in most of the money. The servers you never see bring in most of the profit.",
+   "matched": true
+  }
+ ]
+}

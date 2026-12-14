@@ -1,0 +1,54 @@
+{
+ "slug": "amazon-aws-profit",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "63%. That's how much of Amazon's profit last quarter came from a business most shoppers never see.",
+   "spoken": "Sixty-three percent. That's how much of Amazon's profit last quarter came from a business most shoppers never see.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L2",
+   "text": "Not the store. The store brought in most of the sales: $156 billion in three months.",
+   "spoken": "Not the store. The store brought in most of the sales: a hundred and fifty-six billion dollars in three months.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L3",
+   "text": "But it kept about $10 billion as operating profit. Under 7 cents on each dollar.",
+   "spoken": "But it kept about ten billion as operating profit. Under seven cents on each dollar.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L4",
+   "text": "The rest came from AWS, Amazon Web Services.",
+   "spoken": "The rest came from AWS, Amazon Web Services.",
+   "pauseAfter": 0.2
+  },
+  {
+   "id": "L5",
+   "text": "It rents computing power and storage to other companies.",
+   "spoken": "It rents computing power and storage to other companies.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L6",
+   "text": "Its sales were $46 billion, less than a quarter of Amazon's total.",
+   "spoken": "Its sales were forty-six billion dollars, less than a quarter of Amazon's total.",
+   "pauseAfter": 0.25
+  },
+  {
+   "id": "L7",
+   "text": "Yet it made $17.8 billion in operating profit. About 39 cents on each dollar.",
+   "spoken": "Yet it made seventeen point eight billion in operating profit. About thirty-nine cents on each dollar.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "The boxes at your door bring in most of the money. The servers you never see bring in most of the profit."
+  }
+ ]
+}
