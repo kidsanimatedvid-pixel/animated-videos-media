@@ -1,5 +1,23 @@
 # Daily run log (newest first)
 
+## 2026-12-14 (Mon) · CB017 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Monday allows one paid call, but the balance is below 30, so free calls only: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
+- Analytics: channel 759 lifetime views (+23 since 13 Dec ~12:20 UTC), 4 subs, 15 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB016 stay open until the 22 Dec reset.
+- Slot check (social_post_list): CB016 holds Mon 14 Dec 19:00 (YouTube publishAt); Tue 15 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 14 Dec (no paid call):
+  1. How Amazon really makes money: AWS (I016, calendar day 20): 23/20/17/7/6/10 = **83**. Fresh: Q3 2026 release 29 Oct 2026 (AWS OI $17.8B of $28.1B); "how amazon makes money" search phrase; familiar object (the parcel at the door). Premise VERIFIED (release + Cord Cutters + Constellation). **Chosen.**
+  2. Hermès bags hard to buy (I020): 23/17/17/7/8/10 = 82 (NUANCE, contested; not verified)
+  3. Nintendo survived every crisis (I042, calendar day 17): 21/18/18/7/8/9 = 81 (VERIFIED; fresh Nov 2026 results: Switch 2 26.35M, operating profit +49.1%; but several crises = no single mechanism for a 40 s Short) → moved to day 20
+  4. Emirates built an empire in the desert (I058, day 18): 21/16/19/9/6/9 = 80 (fresh H1 2026-27 results 5 Nov 2026, profit hit by the regional conflict; the angle needs care)
+  5. Costco's Kirkland brand (I087, day 19): 22/18/17/7/7/9 = 80 (CANDIDATE; the 14 Dec search found no citable Kirkland sales figure)
+- E4 arm B (number-first hook) for CB017: line 1 starts "Sixty-three percent."
+- Research: Amazon Q3 2026 release (aboutamazon.com, read in full; Business Wire copy on StreetInsider for the segment table); Cord Cutters News and Constellation Research (both 29 Oct 2026) confirm every segment figure. Our calculations: 63.3%, 6.6¢, 22.8%, 38.7¢. Dropped: advertising revenue, nine-month and TTM AWS figures (seen only in a machine summary of the table).
+- Script: 8 lines, ~100 words. Kokoro: "A W S" heard "a WS" → plain "AWS" fine; "earned" heard "earns" → "made". Pauses gave 42.2 s of VO. Contact sheet fixes: conveyor parcels past x=940, costs piece colliding with 6.6¢, $46.0B over the quarter label, cents row past the margin, sparse client scene and empty right half in S8.
+- Final-mix Whisper heard "the rents" for "It rents": the scene-cut whoosh sat in the 0.2 s pause before "It". Removed that whoosh, moved the rest 0.4 s earlier, audio-only re-render (~3 min) and remux; final mix then word for word. −14.6 LUFS, TP −1.7 dBFS.
+- Final QC **85** (hook 18, story 18, animation 19, sound 8, originality 7, accuracy 10, technical 5). Length 43.7 s.
+- Title options: (1) How Amazon Really Makes Money: 63% of Profit From AWS ✔ (2) How Amazon Makes Money: The Part Shoppers Never See (3) Why Amazon's Profit Comes From Servers, Not Boxes (4) Amazon's Store Keeps 7¢ a Dollar. AWS Keeps 39¢ (5) How Amazon Really Makes Money (It's Not the Store) (rejected: the store still made $10.3B).
+- Delivered: videos/2026-12-14/cb-017-amazon-aws-profit.mp4 (commit 4afc6f3); vidIQ upload 73f3eb48-c65e-476c-80b6-10a2ffa0375c; post e4192dbd-7367-4535-8268-362430621753 published to YouTube with publishAt Tue 15 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=t0MaO6eDJJ8 (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-13 (Sun) · CB016 · weekly review + production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Sunday allows up to 20 credits, but the balance is below 30, so free calls only: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
 - Analytics: channel 736 lifetime views (+19 since 12 Dec ~14:20 UTC), 4 subs, 14 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB015 stay open until the 22 Dec reset.

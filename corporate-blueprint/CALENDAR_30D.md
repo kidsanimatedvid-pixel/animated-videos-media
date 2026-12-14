@@ -24,10 +24,10 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 15 | Short | Secrets | How AMC really makes money: the counter keeps more than the tickets (PRODUCED 12 Dec, scheduled 13 Dec 19:00) — swapped in for WeWork | VERIFIED | ticket vs popping bucket |
 | 15b | Short | Rise & fall | WeWork: long leases, short memberships (passed over 12 Dec: no fresh evidence; back to the backlog) | VERIFIED | mismatch clock |
 | 16 | Short | Secrets | How Apple makes money from Google: the $20B default (PRODUCED 13 Dec, scheduled 14 Dec 19:00) — swapped in for Nokia | VERIFIED | phone search → coins to Apple |
-| 17 | Short | Rise & fall | Nintendo survived every crisis (moved from day 20: consumer brand, fresh Nov 2026 results) | VERIFIED | playing card to Switch |
+| 17 | Short | Secrets | How Amazon really makes money: AWS earns 63% of the profit (PRODUCED 14 Dec, scheduled 15 Dec 19:00) — swapped in for Nintendo | VERIFIED | parcel vs server rack |
 | 18 | Short | Strategies | Emirates built an empire in the desert (moved from day 13) | VERIFIED | 8-hour circle on a globe |
 | 19 | Short | Secrets | How Costco's Kirkland brand got so big (I087; fact-check the sales figure first) | CANDIDATE | one label on every aisle |
-| 20 | Short | Secrets | How Amazon really makes money: AWS profit (I016; fact-check Q3 2026 segment table first) | CANDIDATE | the shop vs. the server room |
+| 20 | Short | Rise & fall | Nintendo survived every crisis (moved from day 17 on 14 Dec: needs one mechanism, e.g. the cash cushion through the Wii U years, fact-checked) | VERIFIED | playing card to Switch |
 | 21 | Short | Rise & fall | How Nokia lost the phone war (not bankrupt) (moved from day 16) | NUANCE | 2010 share bar flips |
 | 21b | Short | Secrets | The business behind duty-free (moved from day 17) | NUANCE | airport concession split |
 | 21c | Short | Strategies | Rolex and the economics of scarcity (moved from day 19) | NUANCE | an empty display case |
