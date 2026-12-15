@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-15 (Tue) · CB018 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Tuesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Balance still 25.
+- Analytics: channel 793 lifetime views (+34 since 14 Dec ~12:20 UTC), 4 subs, 16 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB017 stay open until the 22 Dec reset.
+- Slot check (social_post_list): CB017 holds Tue 15 Dec 19:00 (YouTube publishAt); Wed 16 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 15 Dec (no paid call):
+  1. How Ferrari really makes money (I071): 23/18/19/8/7/9 = **84**. Fresh: Q3 2026 results 3 Nov 2026; clean contradiction (fewer cars, more profit). Premise VERIFIED from Ferrari's own documents. **Chosen.**
+  2. Hermès bags hard to buy (I020): 23/17/17/8/8/10 = 83 (NUANCE, contested; no new check)
+  3. Costco's Kirkland brand (I087, day 19): 23/19/17/8/6/9 = 82 (fresh: $100B in FY2026 per the CEO on the 10 Dec call; one source so far) → stays on day 19
+  4. Emirates built an empire in the desert (I058, calendar day 18): 21/16/19/9/6/9 = 80 (VERIFIED; no new check; conflict-hit year needs care) → backlog
+  5. How Ryanair profits from cheap tickets (I069): 21/15/17/9/7/8 = 77 (fresh: H1 profit down 15%, Nov 2026 results; weaker US interest)
+- E4 arm A (object + contradiction hook) for CB018.
+- QC v1: final-mix Whisper missed four words (masked by whooshes and a shimmer) and line 8's captions ran ~1 s late. Fixes: SFX moved or cut, music ducked further, line 8 reworded, caption times corrected; third render clean.
+- Final QC **85** (hook 18, story 18, animation 19, sound 8, originality 8, accuracy 9, technical 5). Length 43.1 s.
+- Title options: (1) How Ferrari Really Makes Money: Fewer Cars, More Profit ✔ (2) Why Ferrari Ships Fewer Cars and Earns More (3) How Ferrari Makes €440K From Every Car (rejected: revenue per car incl. parts, not profit) (4) Why Ferrari Keeps You Waiting Until 2028 (rejected: the order book is not one buyer's wait) (5) How Ferrari Makes Money From Paint and Stitching.
+- Delivered: videos/2026-12-15/cb-018-ferrari-fewer-cars.mp4 (commit 9948102); vidIQ upload 3a02bc9b-f040-4362-a72e-3c191236a872; post fe47675f-73dc-4611-b93a-421f9b47f43b published to YouTube with publishAt Wed 16 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=o13GD_q8gUQ (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-14 (Mon) · CB017 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Monday allows one paid call, but the balance is below 30, so free calls only: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Balance still 25.
 - Analytics: channel 759 lifetime views (+23 since 13 Dec ~12:20 UTC), 4 subs, 15 videos. No per-video rows (no paid call allowed); 24 h/72 h/7 d rows for CB007–CB016 stay open until the 22 Dec reset.

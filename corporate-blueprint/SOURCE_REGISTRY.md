@@ -255,6 +255,21 @@ Primary: Amazon.com, Inc., "Amazon.com Announces Third Quarter Results", 29 Oct 
 | Payoff: boxes bring most of the money (77% of sales), servers most of the profit (63%) | as above, Q3 2026 only (on screen) | our calculation |
 Not used: advertising revenue (Q3 $19.6B appears only in the fetch summary of the table, not verified verbatim; it sits inside the store segments); nine-month and trailing-12-month AWS figures (summary only); any claim that the store "loses money" (it made $10.3B); customer names on screen (generic APP/SHOP/STUDIO/LAB drawn instead).
 
+## ferrari-fewer-cars (CB018, researched 15 Dec 2026)
+Primary: Ferrari N.V. FY2025 results, 10 Feb 2026 (PDF read in full) https://cdn.ferrari.com/cms/network/media/pdf/2026_02_10%20-%20Ferrari%20FY%202025%20Results%20Press%20Release.pdf ; Ferrari Annual Report 2025 (ESEF, searched for exact quotes) https://filings.xbrl.org/549300RIVY5EX8RCON76/2025-12-31/ESEF/NL/0/race-2025-12-31-1-en/reports/race-2025-12-31-1-en.xhtml ; Q3 2026 results, 3 Nov 2026 (PDF) https://euroborsa.it/public/euroborsa/Comunicati_Stampa/Ferrari/Ferrari_3_novembre_2026.pdf (copy: https://finviz.com/news/413995/…). Second sources: ClubAlfa 11 Feb 2026; Reuters via TimesLIVE 3 Nov 2026 and 29 Jan 2026; RTÉ 29 Jan 2026; Nasdaq call transcript and finsee.ai, 3 Nov 2026.
+| Claim (on screen / VO) | Evidence | Where |
+|---|---|---|
+| 2025 shipments 13,640 vs 13,752 (−112) | "Shipments (units) 13,640 13,752 (112) units" | FY2025 release; ClubAlfa |
+| Operating profit €1.89B → €2.11B, +12% | "Operating profit (EBIT) 2,110 1,888 222 12%" (revenue +7%, net profit +5% also rose) | FY2025 release |
+| Toyota + Lexus sell that many in about half a day (≈11.4 h) | "Toyota and Lexus brand vehicle sales rose 3.7% in 2025 to 10.5 million"; 13,640 / (10.5M / 8,760 h) | RTÉ; Reuters/TimesLIVE; our calculation (average pace) |
+| Keeps volumes low compared to demand | "our strategy of maintaining low volumes compared to demand" | Annual Report 2025 |
+| Order book reaches into 2028 | "Our order book now reaches into 2028" (Vigna) | Q3 2026 release; Reuters/TimesLIVE |
+| €417K → €440K per car shipped | cars and spare parts €5,728m / 13,752 = €416.5K; €6,005m / 13,640 = €440.2K. The line includes personalizations, spare parts and a few special cars outside the shipment count | our calculation (labelled on screen) |
+| Every client's car is personalized; paint, stitching, carbon fiber | "100% of our clients' cars are uniquely personalized"; Atelier: "special paints … carbon fiber elements … personalized stitching" | Annual Report 2025 |
+| Extras passed 21% of car and parts revenue (Jul–Sep 2026) | "Personalizations surpassed 21% of total revenues from cars and spare parts" (CFO Picca Piccon) | Q3 2026 call (Nasdaq; finsee.ai) |
+| Rarer models helped | "The increase was mostly attributable to the enriched product mix and a positive contribution from racing and lifestyle activities" | FY2025 release |
+Caveat given in the description: Ferrari says 2025 deliveries were "deliberately designed to be substantially flat to ease the significant model change-over". Not used: Enzo Ferrari's "one car less" quote (no primary source checked); the logo, badge and real car shapes.
+
 ## Research notes, 28 Nov 2026 (topic premises and competitor scan)
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.
