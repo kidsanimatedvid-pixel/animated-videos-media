@@ -1,0 +1,571 @@
+{
+ "slug": "ferrari-fewer-cars",
+ "total": 42.54,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In 2025, Ferrari shipped fewer cars and made more money.",
+   "start": 0.25,
+   "end": 4.06,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.25,
+     "e": 0.33
+    },
+    {
+     "w": "2025,",
+     "s": 0.33,
+     "e": 1.09
+    },
+    {
+     "w": "Ferrari",
+     "s": 1.41,
+     "e": 1.67
+    },
+    {
+     "w": "shipped",
+     "s": 1.67,
+     "e": 2.07
+    },
+    {
+     "w": "fewer",
+     "s": 2.07,
+     "e": 2.33
+    },
+    {
+     "w": "cars",
+     "s": 2.33,
+     "e": 2.79
+    },
+    {
+     "w": "and",
+     "s": 2.79,
+     "e": 3.23
+    },
+    {
+     "w": "made",
+     "s": 3.23,
+     "e": 3.41
+    },
+    {
+     "w": "more",
+     "s": 3.41,
+     "e": 3.65
+    },
+    {
+     "w": "money.",
+     "s": 3.65,
+     "e": 3.91
+    }
+   ],
+   "heard": "In 2025, Ferrari shipped fewer cars and made more money.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Just 13,640. Toyota and Lexus sell that many in about half a day.",
+   "start": 4.41,
+   "end": 10.047,
+   "words": [
+    {
+     "w": "Just",
+     "s": 4.41,
+     "e": 4.57
+    },
+    {
+     "w": "13,640.",
+     "s": 4.57,
+     "e": 6.69
+    },
+    {
+     "w": "Toyota",
+     "s": 7.11,
+     "e": 7.59
+    },
+    {
+     "w": "and",
+     "s": 7.59,
+     "e": 7.83
+    },
+    {
+     "w": "Lexus",
+     "s": 7.83,
+     "e": 8.25
+    },
+    {
+     "w": "sell",
+     "s": 8.25,
+     "e": 8.49
+    },
+    {
+     "w": "that",
+     "s": 8.49,
+     "e": 8.67
+    },
+    {
+     "w": "many",
+     "s": 8.67,
+     "e": 8.97
+    },
+    {
+     "w": "in",
+     "s": 8.97,
+     "e": 9.13
+    },
+    {
+     "w": "about",
+     "s": 9.13,
+     "e": 9.35
+    },
+    {
+     "w": "half",
+     "s": 9.35,
+     "e": 9.61
+    },
+    {
+     "w": "a",
+     "s": 9.61,
+     "e": 9.73
+    },
+    {
+     "w": "day.",
+     "s": 9.73,
+     "e": 9.91
+    }
+   ],
+   "heard": "Just 13,640. Toyota and Lexus sell that many in about half a day.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "That's the strategy: Ferrari keeps its volumes low compared to demand.",
+   "start": 10.397,
+   "end": 14.541,
+   "words": [
+    {
+     "w": "That's",
+     "s": 10.397,
+     "e": 10.617
+    },
+    {
+     "w": "the",
+     "s": 10.617,
+     "e": 10.717
+    },
+    {
+     "w": "strategy:",
+     "s": 10.717,
+     "e": 11.237
+    },
+    {
+     "w": "Ferrari",
+     "s": 11.557,
+     "e": 11.917
+    },
+    {
+     "w": "keeps",
+     "s": 11.917,
+     "e": 12.297
+    },
+    {
+     "w": "its",
+     "s": 12.297,
+     "e": 12.437
+    },
+    {
+     "w": "volumes",
+     "s": 12.437,
+     "e": 12.857
+    },
+    {
+     "w": "low",
+     "s": 12.857,
+     "e": 13.277
+    },
+    {
+     "w": "compared",
+     "s": 13.277,
+     "e": 13.677
+    },
+    {
+     "w": "to",
+     "s": 13.677,
+     "e": 13.957
+    },
+    {
+     "w": "demand.",
+     "s": 13.957,
+     "e": 14.257
+    }
+   ],
+   "heard": "That's the strategy. Ferrari keeps its volumes low compared to demand.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Its order book already reaches into 2028.",
+   "start": 14.841,
+   "end": 17.625,
+   "words": [
+    {
+     "w": "Its",
+     "s": 14.842,
+     "e": 14.962
+    },
+    {
+     "w": "order",
+     "s": 14.962,
+     "e": 15.182
+    },
+    {
+     "w": "book",
+     "s": 15.182,
+     "e": 15.502
+    },
+    {
+     "w": "already",
+     "s": 15.502,
+     "e": 15.842
+    },
+    {
+     "w": "reaches",
+     "s": 15.842,
+     "e": 16.322
+    },
+    {
+     "w": "into",
+     "s": 16.322,
+     "e": 16.642
+    },
+    {
+     "w": "2028.",
+     "s": 16.642,
+     "e": 17.442
+    }
+   ],
+   "heard": "its order book already reaches into 2028.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "So how does it grow? It earns more on each car.",
+   "start": 17.975,
+   "end": 20.489,
+   "words": [
+    {
+     "w": "So",
+     "s": 17.975,
+     "e": 18.115
+    },
+    {
+     "w": "how",
+     "s": 18.115,
+     "e": 18.275
+    },
+    {
+     "w": "does",
+     "s": 18.275,
+     "e": 18.415
+    },
+    {
+     "w": "it",
+     "s": 18.415,
+     "e": 18.515
+    },
+    {
+     "w": "grow?",
+     "s": 18.515,
+     "e": 18.755
+    },
+    {
+     "w": "It",
+     "s": 19.075,
+     "e": 19.155
+    },
+    {
+     "w": "earns",
+     "s": 19.155,
+     "e": 19.395
+    },
+    {
+     "w": "more",
+     "s": 19.395,
+     "e": 19.675
+    },
+    {
+     "w": "on",
+     "s": 19.675,
+     "e": 19.815
+    },
+    {
+     "w": "each",
+     "s": 19.815,
+     "e": 19.975
+    },
+    {
+     "w": "car.",
+     "s": 19.975,
+     "e": 20.275
+    }
+   ],
+   "heard": "So how does it grow? It earns more on each car.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Every client's car is personalized: special paint, stitching, carbon fiber.",
+   "start": 20.789,
+   "end": 25.397,
+   "words": [
+    {
+     "w": "Every",
+     "s": 20.789,
+     "e": 20.989
+    },
+    {
+     "w": "client's",
+     "s": 20.989,
+     "e": 21.529
+    },
+    {
+     "w": "car",
+     "s": 21.529,
+     "e": 21.709
+    },
+    {
+     "w": "is",
+     "s": 21.709,
+     "e": 21.869
+    },
+    {
+     "w": "personalized:",
+     "s": 21.869,
+     "e": 22.489
+    },
+    {
+     "w": "special",
+     "s": 22.969,
+     "e": 23.329
+    },
+    {
+     "w": "paint,",
+     "s": 23.329,
+     "e": 23.729
+    },
+    {
+     "w": "stitching,",
+     "s": 23.729,
+     "e": 24.229
+    },
+    {
+     "w": "carbon",
+     "s": 24.229,
+     "e": 24.729
+    },
+    {
+     "w": "fiber.",
+     "s": 24.729,
+     "e": 25.149
+    }
+   ],
+   "heard": "Every client's car is personalized. Special paint stitching carbon fiber.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Last quarter, those extras passed 21% of its car and parts revenue.",
+   "start": 25.697,
+   "end": 30.26,
+   "words": [
+    {
+     "w": "Last",
+     "s": 25.697,
+     "e": 25.897
+    },
+    {
+     "w": "quarter,",
+     "s": 25.897,
+     "e": 26.317
+    },
+    {
+     "w": "those",
+     "s": 26.457,
+     "e": 26.597
+    },
+    {
+     "w": "extras",
+     "s": 26.597,
+     "e": 26.997
+    },
+    {
+     "w": "passed",
+     "s": 26.997,
+     "e": 27.377
+    },
+    {
+     "w": "21%",
+     "s": 27.377,
+     "e": 28.317
+    },
+    {
+     "w": "of",
+     "s": 28.317,
+     "e": 28.477
+    },
+    {
+     "w": "its",
+     "s": 28.477,
+     "e": 28.617
+    },
+    {
+     "w": "car",
+     "s": 28.617,
+     "e": 28.997
+    },
+    {
+     "w": "and",
+     "s": 28.997,
+     "e": 29.377
+    },
+    {
+     "w": "parts",
+     "s": 29.377,
+     "e": 29.657
+    },
+    {
+     "w": "revenue.",
+     "s": 29.657,
+     "e": 30.037
+    }
+   ],
+   "heard": "Last quarter, those extras passed 21% of its car and parts revenue.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Rarer models helped too: 2025 operating profit rose 12%, to \u20ac2.1 billion.",
+   "start": 30.56,
+   "end": 37.592,
+   "words": [
+    {
+     "w": "Rarer",
+     "s": 30.56,
+     "e": 30.86
+    },
+    {
+     "w": "models",
+     "s": 30.88,
+     "e": 31.1
+    },
+    {
+     "w": "helped",
+     "s": 31.12,
+     "e": 31.44
+    },
+    {
+     "w": "too:",
+     "s": 31.46,
+     "e": 31.93
+    },
+    {
+     "w": "2025",
+     "s": 32.24,
+     "e": 32.78
+    },
+    {
+     "w": "operating",
+     "s": 32.8,
+     "e": 33.62
+    },
+    {
+     "w": "profit",
+     "s": 33.64,
+     "e": 34.14
+    },
+    {
+     "w": "rose",
+     "s": 34.16,
+     "e": 34.46
+    },
+    {
+     "w": "12%,",
+     "s": 34.48,
+     "e": 35.13
+    },
+    {
+     "w": "to",
+     "s": 35.3,
+     "e": 35.66
+    },
+    {
+     "w": "\u20ac2.1",
+     "s": 35.68,
+     "e": 36.48
+    },
+    {
+     "w": "billion.",
+     "s": 36.5,
+     "e": 37.48
+    }
+   ],
+   "heard": "Rarer models helped too. 2025 operating profit rose 12% to 2.1 billion euros.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "Ferrari isn't selling more cars. It's selling more car.",
+   "start": 37.992,
+   "end": 41.341,
+   "words": [
+    {
+     "w": "Ferrari",
+     "s": 37.992,
+     "e": 38.312
+    },
+    {
+     "w": "isn't",
+     "s": 38.312,
+     "e": 38.812
+    },
+    {
+     "w": "selling",
+     "s": 38.812,
+     "e": 38.992
+    },
+    {
+     "w": "more",
+     "s": 38.992,
+     "e": 39.292
+    },
+    {
+     "w": "cars.",
+     "s": 39.292,
+     "e": 39.712
+    },
+    {
+     "w": "It's",
+     "s": 40.092,
+     "e": 40.272
+    },
+    {
+     "w": "selling",
+     "s": 40.272,
+     "e": 40.532
+    },
+    {
+     "w": "more",
+     "s": 40.532,
+     "e": 40.812
+    },
+    {
+     "w": "car.",
+     "s": 40.812,
+     "e": 41.172
+    }
+   ],
+   "heard": "Ferrari isn't selling more cars, it's selling more car.",
+   "matched": true
+  }
+ ]
+}

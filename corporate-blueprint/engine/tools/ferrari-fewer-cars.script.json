@@ -1,0 +1,17 @@
+{
+ "slug": "ferrari-fewer-cars",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {"id": "L1", "text": "In 2025, Ferrari shipped fewer cars and made more money.", "spoken": "In twenty twenty-five, Ferrari shipped fewer cars, and made more money.", "pauseAfter": 0.35},
+  {"id": "L2", "text": "Just 13,640. Toyota and Lexus sell that many in about half a day.", "spoken": "Just thirteen thousand, six hundred and forty. Toyota and Lexus sell that many in about half a day.", "pauseAfter": 0.35},
+  {"id": "L3", "text": "That's the strategy: Ferrari keeps its volumes low compared to demand.", "spoken": "That's the strategy. Ferrari keeps its volumes low, compared to demand.", "pauseAfter": 0.3},
+  {"id": "L4", "text": "Its order book already reaches into 2028.", "spoken": "Its order book already reaches into twenty twenty-eight.", "pauseAfter": 0.35},
+  {"id": "L5", "text": "So how does it grow? It earns more on each car.", "spoken": "So how does it grow? It earns more on each car.", "pauseAfter": 0.3},
+  {"id": "L6", "text": "Every client's car is personalized: special paint, stitching, carbon fiber.", "spoken": "Every client's car is personalized. Special paint, stitching, carbon fiber.", "pauseAfter": 0.3},
+  {"id": "L7", "text": "Last quarter, those extras passed 21% of its car and parts revenue.", "spoken": "Last quarter, those extras passed twenty-one percent of its car and parts revenue.", "pauseAfter": 0.3},
+  {"id": "L8", "text": "Rarer models helped too: 2025 operating profit rose 12%, to €2.1 billion.", "spoken": "Rarer models helped too. Twenty twenty-five operating profit rose twelve percent, to two point one billion euros.", "pauseAfter": 0.4},
+  {"id": "L9", "text": "Ferrari isn't selling more cars. It's selling more car.", "spoken": "Ferrari isn't selling more cars. It's selling more car."}
+ ]
+}

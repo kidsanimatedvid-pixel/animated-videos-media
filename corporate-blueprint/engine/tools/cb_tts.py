@@ -19,7 +19,10 @@ for ln in sc['lines']:
     s = s[max(0, idx[0] - int(0.03 * SR)): idx[-1] + int(0.06 * SR)]
     tmp = f'/tmp/claude-0/{ln["id"]}.wav'; sf.write(tmp, s, SR)
     segs, _ = whisper.transcribe(load16(tmp), language='en', word_timestamps=True)
-    ww = [w for sg in segs for w in sg.words]
+    ww = []
+    for w in (w for sg in segs for w in sg.words):  # merge sub-tokens (",640", "%", ".1") into the word they belong to
+        if ww and not w.word.startswith(' '): ww[-1] = ww[-1]._replace(end=w.end, word=ww[-1].word + w.word) if hasattr(ww[-1], '_replace') else type(ww[-1])(start=ww[-1].start, end=w.end, word=ww[-1].word + w.word, probability=w.probability)
+        else: ww.append(w)
     words = ln['text'].split(); dur = len(s) / SR
     if len(ww) == len(words):
         wt = [{'w': w, 's': round(t + x.start, 3), 'e': round(t + x.end, 3)} for w, x in zip(words, ww)]
