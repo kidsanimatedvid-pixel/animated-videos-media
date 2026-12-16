@@ -1,0 +1,631 @@
+{
+ "slug": "costco-kirkland",
+ "total": 40.52,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$100 billion. That's what one store brand sold in a year.",
+   "start": 0.25,
+   "end": 4.215,
+   "words": [
+    {
+     "w": "$100",
+     "s": 0.25,
+     "e": 0.69
+    },
+    {
+     "w": "billion.",
+     "s": 0.69,
+     "e": 1.05
+    },
+    {
+     "w": "That's",
+     "s": 1.85,
+     "e": 2.23
+    },
+    {
+     "w": "what",
+     "s": 2.23,
+     "e": 2.37
+    },
+    {
+     "w": "one",
+     "s": 2.37,
+     "e": 2.61
+    },
+    {
+     "w": "store",
+     "s": 2.61,
+     "e": 2.83
+    },
+    {
+     "w": "brand",
+     "s": 2.83,
+     "e": 3.17
+    },
+    {
+     "w": "sold",
+     "s": 3.17,
+     "e": 3.53
+    },
+    {
+     "w": "in",
+     "s": 3.53,
+     "e": 3.73
+    },
+    {
+     "w": "a",
+     "s": 3.73,
+     "e": 3.83
+    },
+    {
+     "w": "year.",
+     "s": 3.83,
+     "e": 4.07
+    }
+   ],
+   "heard": "$100 billion, that's what one store brand sold in a year.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "More than Nike and Coca-Cola bring in combined.",
+   "start": 4.565,
+   "end": 7.353,
+   "words": [
+    {
+     "w": "More",
+     "s": 4.565,
+     "e": 4.725
+    },
+    {
+     "w": "than",
+     "s": 4.725,
+     "e": 4.905
+    },
+    {
+     "w": "Nike",
+     "s": 4.905,
+     "e": 5.145
+    },
+    {
+     "w": "and",
+     "s": 5.145,
+     "e": 5.345
+    },
+    {
+     "w": "Coca-Cola",
+     "s": 5.345,
+     "e": 5.985
+    },
+    {
+     "w": "bring",
+     "s": 5.985,
+     "e": 6.245
+    },
+    {
+     "w": "in",
+     "s": 6.245,
+     "e": 6.525
+    },
+    {
+     "w": "combined.",
+     "s": 6.525,
+     "e": 6.745
+    }
+   ],
+   "heard": "more than Nike and Coca-Cola bring in combined.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "It's Kirkland, Costco's own label, created in 1995 to replace dozens of smaller ones.",
+   "start": 7.803,
+   "end": 13.727,
+   "words": [
+    {
+     "w": "It's",
+     "s": 7.803,
+     "e": 7.963
+    },
+    {
+     "w": "Kirkland,",
+     "s": 7.963,
+     "e": 8.463
+    },
+    {
+     "w": "Costco's",
+     "s": 8.623,
+     "e": 9.183
+    },
+    {
+     "w": "own",
+     "s": 9.183,
+     "e": 9.363
+    },
+    {
+     "w": "label,",
+     "s": 9.363,
+     "e": 9.723
+    },
+    {
+     "w": "created",
+     "s": 10.023,
+     "e": 10.343
+    },
+    {
+     "w": "in",
+     "s": 10.343,
+     "e": 10.563
+    },
+    {
+     "w": "1995",
+     "s": 10.563,
+     "e": 11.383
+    },
+    {
+     "w": "to",
+     "s": 11.383,
+     "e": 11.803
+    },
+    {
+     "w": "replace",
+     "s": 11.803,
+     "e": 12.163
+    },
+    {
+     "w": "dozens",
+     "s": 12.163,
+     "e": 12.563
+    },
+    {
+     "w": "of",
+     "s": 12.563,
+     "e": 12.823
+    },
+    {
+     "w": "smaller",
+     "s": 12.823,
+     "e": 13.223
+    },
+    {
+     "w": "ones.",
+     "s": 13.223,
+     "e": 13.503
+    }
+   ],
+   "heard": "It's Kirkland, Costco's own label, created in 1995 to replace dozens of smaller ones.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "It has to match the big brand's quality, and cost at least 15% less.",
+   "start": 14.127,
+   "end": 18.29,
+   "words": [
+    {
+     "w": "It",
+     "s": 14.127,
+     "e": 14.227
+    },
+    {
+     "w": "has",
+     "s": 14.227,
+     "e": 14.347
+    },
+    {
+     "w": "to",
+     "s": 14.347,
+     "e": 14.487
+    },
+    {
+     "w": "match",
+     "s": 14.487,
+     "e": 14.787
+    },
+    {
+     "w": "the",
+     "s": 14.787,
+     "e": 14.927
+    },
+    {
+     "w": "big",
+     "s": 14.927,
+     "e": 15.127
+    },
+    {
+     "w": "brand's",
+     "s": 15.127,
+     "e": 15.567
+    },
+    {
+     "w": "quality,",
+     "s": 15.567,
+     "e": 15.987
+    },
+    {
+     "w": "and",
+     "s": 15.987,
+     "e": 16.447
+    },
+    {
+     "w": "cost",
+     "s": 16.447,
+     "e": 16.707
+    },
+    {
+     "w": "at",
+     "s": 16.707,
+     "e": 16.887
+    },
+    {
+     "w": "least",
+     "s": 16.887,
+     "e": 17.027
+    },
+    {
+     "w": "15%",
+     "s": 17.027,
+     "e": 17.707
+    },
+    {
+     "w": "less.",
+     "s": 17.707,
+     "e": 17.987
+    }
+   ],
+   "heard": "It has to match the big brand's quality and cost at least 15% less.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "And Costco keeps cutting: its olive oil just went from $16.89 to $15.59.",
+   "start": 18.64,
+   "end": 24.408,
+   "words": [
+    {
+     "w": "And",
+     "s": 18.64,
+     "e": 18.74
+    },
+    {
+     "w": "Costco",
+     "s": 18.74,
+     "e": 19.16
+    },
+    {
+     "w": "keeps",
+     "s": 19.16,
+     "e": 19.54
+    },
+    {
+     "w": "cutting:",
+     "s": 19.54,
+     "e": 19.9
+    },
+    {
+     "w": "its",
+     "s": 20.5,
+     "e": 20.64
+    },
+    {
+     "w": "olive",
+     "s": 20.64,
+     "e": 20.98
+    },
+    {
+     "w": "oil",
+     "s": 20.98,
+     "e": 21.28
+    },
+    {
+     "w": "just",
+     "s": 21.28,
+     "e": 21.54
+    },
+    {
+     "w": "went",
+     "s": 21.54,
+     "e": 21.76
+    },
+    {
+     "w": "from",
+     "s": 21.76,
+     "e": 21.98
+    },
+    {
+     "w": "$16.89",
+     "s": 21.98,
+     "e": 22.94
+    },
+    {
+     "w": "to",
+     "s": 22.94,
+     "e": 23.3
+    },
+    {
+     "w": "$15.59.",
+     "s": 23.3,
+     "e": 24.08
+    }
+   ],
+   "heard": "and Costco keeps cutting. Its olive oil just went from 1689 to 1559.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "But the clever part is where Costco puts it: right beside the big brand.",
+   "start": 24.858,
+   "end": 28.847,
+   "words": [
+    {
+     "w": "But",
+     "s": 24.858,
+     "e": 24.958
+    },
+    {
+     "w": "the",
+     "s": 24.958,
+     "e": 25.058
+    },
+    {
+     "w": "clever",
+     "s": 25.058,
+     "e": 25.278
+    },
+    {
+     "w": "part",
+     "s": 25.278,
+     "e": 25.578
+    },
+    {
+     "w": "is",
+     "s": 25.578,
+     "e": 25.818
+    },
+    {
+     "w": "where",
+     "s": 25.818,
+     "e": 26.018
+    },
+    {
+     "w": "Costco",
+     "s": 26.018,
+     "e": 26.418
+    },
+    {
+     "w": "puts",
+     "s": 26.418,
+     "e": 26.798
+    },
+    {
+     "w": "it:",
+     "s": 26.798,
+     "e": 26.998
+    },
+    {
+     "w": "right",
+     "s": 27.298,
+     "e": 27.538
+    },
+    {
+     "w": "beside",
+     "s": 27.538,
+     "e": 27.898
+    },
+    {
+     "w": "the",
+     "s": 27.898,
+     "e": 28.118
+    },
+    {
+     "w": "big",
+     "s": 28.118,
+     "e": 28.278
+    },
+    {
+     "w": "brand.",
+     "s": 28.278,
+     "e": 28.598
+    }
+   ],
+   "heard": "But the clever part is where Costco puts it, right beside the big brand.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Costco's CEO says that makes a supplier think about its price.",
+   "start": 29.247,
+   "end": 32.921,
+   "words": [
+    {
+     "w": "Costco's",
+     "s": 29.247,
+     "e": 29.807
+    },
+    {
+     "w": "CEO",
+     "s": 29.807,
+     "e": 30.167
+    },
+    {
+     "w": "says",
+     "s": 30.167,
+     "e": 30.567
+    },
+    {
+     "w": "that",
+     "s": 30.567,
+     "e": 30.887
+    },
+    {
+     "w": "makes",
+     "s": 30.887,
+     "e": 31.147
+    },
+    {
+     "w": "a",
+     "s": 31.147,
+     "e": 31.267
+    },
+    {
+     "w": "supplier",
+     "s": 31.267,
+     "e": 31.647
+    },
+    {
+     "w": "think",
+     "s": 31.647,
+     "e": 31.967
+    },
+    {
+     "w": "about",
+     "s": 31.967,
+     "e": 32.207
+    },
+    {
+     "w": "its",
+     "s": 32.207,
+     "e": 32.387
+    },
+    {
+     "w": "price.",
+     "s": 32.387,
+     "e": 32.667
+    }
+   ],
+   "heard": "Costco's CEO says that makes a supplier think about its price.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "And more than once, he says, suppliers have cut it.",
+   "start": 33.271,
+   "end": 35.722,
+   "words": [
+    {
+     "w": "And",
+     "s": 33.271,
+     "e": 33.371
+    },
+    {
+     "w": "more",
+     "s": 33.371,
+     "e": 33.511
+    },
+    {
+     "w": "than",
+     "s": 33.511,
+     "e": 33.671
+    },
+    {
+     "w": "once,",
+     "s": 33.671,
+     "e": 33.951
+    },
+    {
+     "w": "he",
+     "s": 34.031,
+     "e": 34.091
+    },
+    {
+     "w": "says,",
+     "s": 34.091,
+     "e": 34.371
+    },
+    {
+     "w": "suppliers",
+     "s": 34.571,
+     "e": 35.031
+    },
+    {
+     "w": "have",
+     "s": 35.031,
+     "e": 35.291
+    },
+    {
+     "w": "cut",
+     "s": 35.291,
+     "e": 35.531
+    },
+    {
+     "w": "it.",
+     "s": 35.531,
+     "e": 35.691
+    }
+   ],
+   "heard": "And more than once, he says, suppliers have cut it.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "So Kirkland can save you money even when you don't buy it.",
+   "start": 36.222,
+   "end": 39.325,
+   "words": [
+    {
+     "w": "So",
+     "s": 36.222,
+     "e": 36.362
+    },
+    {
+     "w": "Kirkland",
+     "s": 36.362,
+     "e": 36.842
+    },
+    {
+     "w": "can",
+     "s": 36.842,
+     "e": 37.022
+    },
+    {
+     "w": "save",
+     "s": 37.022,
+     "e": 37.322
+    },
+    {
+     "w": "you",
+     "s": 37.322,
+     "e": 37.502
+    },
+    {
+     "w": "money",
+     "s": 37.502,
+     "e": 37.802
+    },
+    {
+     "w": "even",
+     "s": 37.802,
+     "e": 38.322
+    },
+    {
+     "w": "when",
+     "s": 38.322,
+     "e": 38.522
+    },
+    {
+     "w": "you",
+     "s": 38.522,
+     "e": 38.642
+    },
+    {
+     "w": "don't",
+     "s": 38.642,
+     "e": 38.862
+    },
+    {
+     "w": "buy",
+     "s": 38.862,
+     "e": 39.102
+    },
+    {
+     "w": "it.",
+     "s": 39.102,
+     "e": 39.302
+    }
+   ],
+   "heard": "so Kirkland can save you money even when you don't buy it.",
+   "matched": true
+  }
+ ]
+}

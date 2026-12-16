@@ -1,0 +1,61 @@
+{
+ "slug": "costco-kirkland",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$100 billion. That's what one store brand sold in a year.",
+   "spoken": "One hundred billion dollars. That's what one store brand sold in a year.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "More than Nike and Coca-Cola bring in combined.",
+   "spoken": "More than Nike and Coca-Cola bring in, combined.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L3",
+   "text": "It's Kirkland, Costco's own label, created in 1995 to replace dozens of smaller ones.",
+   "spoken": "It's Kirkland. Costco's own label, created in nineteen ninety-five to replace dozens of smaller ones.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "It has to match the big brand's quality, and cost at least 15% less.",
+   "spoken": "It has to match the big brand's quality, and cost at least fifteen percent less.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "And Costco keeps cutting: its olive oil just went from $16.89 to $15.59.",
+   "spoken": "And Costco keeps cutting. Its olive oil just went from sixteen eighty-nine, to fifteen fifty-nine.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L6",
+   "text": "But the clever part is where Costco puts it: right beside the big brand.",
+   "spoken": "But the clever part is where Costco puts it. Right beside the big brand.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "Costco's CEO says that makes a supplier think about its price.",
+   "spoken": "Costco's CEO says that makes a supplier think about its price.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "And more than once, he says, suppliers have cut it.",
+   "spoken": "And more than once, he says, suppliers have cut it.",
+   "pauseAfter": 0.5
+  },
+  {
+   "id": "L9",
+   "text": "So Kirkland can save you money even when you don't buy it.",
+   "spoken": "So Kirkland can save you money, even when you don't buy it."
+  }
+ ]
+}
