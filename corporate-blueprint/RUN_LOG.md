@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-16 (Wed) · CB019 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Wednesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent.
+- Analytics: channel 811 lifetime views (+18 since 15 Dec ~12:20 UTC), 4 subs, 17 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB018 stay open until the 22 Dec reset.
+- Slot check (social_post_list): CB018 holds Wed 16 Dec 19:00 (YouTube publishAt); Thu 17 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 16 Dec (no paid call):
+  1. Costco's Kirkland brand (I087, calendar day 19): 23/19/17/9/7/9 = **84**. Fresh: $100B and the supplier-pricing answer, 10 Dec 2026 call; Costco is also the channel's best performer so far. Premise now VERIFIED (transcript text). **Chosen.**
+  2. Hermès bags hard to buy (I020): 23/17/17/7/8/10 = 82 (NUANCE; the antitrust appeal is before the Ninth Circuit)
+  3. Nintendo survived every crisis (I042): 21/18/18/7/8/9 = 81 (VERIFIED; no single mechanism yet; no new check)
+  4. EssilorLuxottica and your glasses (I030): 23/16/16/10/7/9 = 81 (CANDIDATE, not fact-checked)
+  5. How Ryanair profits from cheap tickets (I069): 21/15/17/9/7/8 = 77 (CANDIDATE; no new check)
+- E4 arm B (number-first hook) for CB019.
+- Render v1: ~3.5 s static beat on the $16.89 tag and a falling slip crossing the caption; fixed (second real price cut added) and re-rendered. Final mix word for word.
+- Final QC **85** (hook 18, story 18, animation 19, sound 8, originality 8, accuracy 9, technical 5). Length 41.2 s.
+- Title options: (1) Why Costco Puts Its $100B Kirkland Brand Next to Rivals ✔ (2) Why Costco's Kirkland Outsells Nike and Coke Combined (rejected: retail sales vs company revenue) (3) How Costco's $100B Kirkland Brand Keeps Prices Down (4) How Costco's Kirkland Makes Big Brands Cut Prices (rejected: overstates; "more than once", no names) (5) Why Kirkland Saves You Money Even If You Don't Buy It.
+- Delivered: videos/2026-12-16/cb-019-costco-kirkland.mp4 (commit c25db34); vidIQ upload 6c1654fd-3bf9-49e8-a47b-a0da3bffef99; post 26e57a02-65e7-47d8-a591-35ad7de3cda3 published to YouTube with publishAt Thu 17 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=cmboLMT1s_o (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-15 (Tue) · CB018 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Tuesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Balance still 25.
 - Analytics: channel 793 lifetime views (+34 since 14 Dec ~12:20 UTC), 4 subs, 16 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB017 stay open until the 22 Dec reset.
