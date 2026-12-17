@@ -1,0 +1,691 @@
+{
+ "slug": "nintendo-cash-cushion",
+ "total": 42.02,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Nintendo's business lost money three years in a row. And in the worst one, it spent more.",
+   "start": 0.25,
+   "end": 5.008,
+   "words": [
+    {
+     "w": "Nintendo's",
+     "s": 0.25,
+     "e": 0.83
+    },
+    {
+     "w": "business",
+     "s": 0.83,
+     "e": 1.15
+    },
+    {
+     "w": "lost",
+     "s": 1.15,
+     "e": 1.51
+    },
+    {
+     "w": "money",
+     "s": 1.51,
+     "e": 1.77
+    },
+    {
+     "w": "three",
+     "s": 1.77,
+     "e": 2.03
+    },
+    {
+     "w": "years",
+     "s": 2.03,
+     "e": 2.33
+    },
+    {
+     "w": "in",
+     "s": 2.33,
+     "e": 2.49
+    },
+    {
+     "w": "a",
+     "s": 2.49,
+     "e": 2.59
+    },
+    {
+     "w": "row.",
+     "s": 2.59,
+     "e": 2.83
+    },
+    {
+     "w": "And",
+     "s": 3.25,
+     "e": 3.39
+    },
+    {
+     "w": "in",
+     "s": 3.39,
+     "e": 3.47
+    },
+    {
+     "w": "the",
+     "s": 3.47,
+     "e": 3.57
+    },
+    {
+     "w": "worst",
+     "s": 3.57,
+     "e": 3.81
+    },
+    {
+     "w": "one,",
+     "s": 3.81,
+     "e": 4.07
+    },
+    {
+     "w": "it",
+     "s": 4.19,
+     "e": 4.27
+    },
+    {
+     "w": "spent",
+     "s": 4.27,
+     "e": 4.51
+    },
+    {
+     "w": "more.",
+     "s": 4.51,
+     "e": 4.83
+    }
+   ],
+   "heard": "Nintendo's business lost money three years in a row, and in the worst one, it spent more.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "The Wii U was forecast to sell nine million that year. In the end, under three.",
+   "start": 5.458,
+   "end": 9.848,
+   "words": [
+    {
+     "w": "The",
+     "s": 5.458,
+     "e": 5.558
+    },
+    {
+     "w": "Wii",
+     "s": 5.558,
+     "e": 5.718
+    },
+    {
+     "w": "U",
+     "s": 5.718,
+     "e": 5.898
+    },
+    {
+     "w": "was",
+     "s": 5.898,
+     "e": 6.058
+    },
+    {
+     "w": "forecast",
+     "s": 6.058,
+     "e": 6.358
+    },
+    {
+     "w": "to",
+     "s": 6.358,
+     "e": 6.678
+    },
+    {
+     "w": "sell",
+     "s": 6.678,
+     "e": 6.858
+    },
+    {
+     "w": "nine",
+     "s": 6.858,
+     "e": 7.198
+    },
+    {
+     "w": "million",
+     "s": 7.198,
+     "e": 7.498
+    },
+    {
+     "w": "that",
+     "s": 7.498,
+     "e": 7.798
+    },
+    {
+     "w": "year.",
+     "s": 7.798,
+     "e": 8.058
+    },
+    {
+     "w": "In",
+     "s": 8.338,
+     "e": 8.598
+    },
+    {
+     "w": "the",
+     "s": 8.598,
+     "e": 8.738
+    },
+    {
+     "w": "end,",
+     "s": 8.738,
+     "e": 9.058
+    },
+    {
+     "w": "under",
+     "s": 9.058,
+     "e": 9.338
+    },
+    {
+     "w": "three.",
+     "s": 9.338,
+     "e": 9.698
+    }
+   ],
+   "heard": "The Wii U was forecast to sell 9 million that year, in the end under 3.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "Its president cut his own pay in half, and doubted that people who fear layoffs can make great games.",
+   "start": 10.248,
+   "end": 15.764,
+   "words": [
+    {
+     "w": "Its",
+     "s": 10.248,
+     "e": 10.368
+    },
+    {
+     "w": "president",
+     "s": 10.368,
+     "e": 10.808
+    },
+    {
+     "w": "cut",
+     "s": 10.808,
+     "e": 11.088
+    },
+    {
+     "w": "his",
+     "s": 11.088,
+     "e": 11.248
+    },
+    {
+     "w": "own",
+     "s": 11.248,
+     "e": 11.428
+    },
+    {
+     "w": "pay",
+     "s": 11.428,
+     "e": 11.708
+    },
+    {
+     "w": "in",
+     "s": 11.708,
+     "e": 11.808
+    },
+    {
+     "w": "half,",
+     "s": 11.808,
+     "e": 12.128
+    },
+    {
+     "w": "and",
+     "s": 12.128,
+     "e": 12.568
+    },
+    {
+     "w": "doubted",
+     "s": 12.568,
+     "e": 12.968
+    },
+    {
+     "w": "that",
+     "s": 12.968,
+     "e": 13.128
+    },
+    {
+     "w": "people",
+     "s": 13.128,
+     "e": 13.428
+    },
+    {
+     "w": "who",
+     "s": 13.428,
+     "e": 13.628
+    },
+    {
+     "w": "fear",
+     "s": 13.628,
+     "e": 13.908
+    },
+    {
+     "w": "layoffs",
+     "s": 13.908,
+     "e": 14.368
+    },
+    {
+     "w": "can",
+     "s": 14.368,
+     "e": 14.568
+    },
+    {
+     "w": "make",
+     "s": 14.568,
+     "e": 14.748
+    },
+    {
+     "w": "great",
+     "s": 14.748,
+     "e": 15.068
+    },
+    {
+     "w": "games.",
+     "s": 15.068,
+     "e": 15.528
+    }
+   ],
+   "heard": "Its president cut his own pay in half and doubted that people who fear layoffs can make great games.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "What bought time was a cushion: nearly $8 billion, and almost no loans.",
+   "start": 16.164,
+   "end": 20.668,
+   "words": [
+    {
+     "w": "What",
+     "s": 16.164,
+     "e": 16.264
+    },
+    {
+     "w": "bought",
+     "s": 16.264,
+     "e": 16.444
+    },
+    {
+     "w": "time",
+     "s": 16.444,
+     "e": 16.744
+    },
+    {
+     "w": "was",
+     "s": 16.744,
+     "e": 16.964
+    },
+    {
+     "w": "a",
+     "s": 16.964,
+     "e": 17.044
+    },
+    {
+     "w": "cushion:",
+     "s": 17.044,
+     "e": 17.304
+    },
+    {
+     "w": "nearly",
+     "s": 17.844,
+     "e": 18.064
+    },
+    {
+     "w": "$8",
+     "s": 18.064,
+     "e": 18.404
+    },
+    {
+     "w": "billion,",
+     "s": 18.404,
+     "e": 18.764
+    },
+    {
+     "w": "and",
+     "s": 18.764,
+     "e": 19.404
+    },
+    {
+     "w": "almost",
+     "s": 19.404,
+     "e": 19.704
+    },
+    {
+     "w": "no",
+     "s": 19.704,
+     "e": 19.984
+    },
+    {
+     "w": "loans.",
+     "s": 19.984,
+     "e": 20.304
+    }
+   ],
+   "heard": "What bought time was a cushion, nearly $8 billion and almost no loans.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Enough to cover that year's loss seventeen times.",
+   "start": 21.018,
+   "end": 23.852,
+   "words": [
+    {
+     "w": "Enough",
+     "s": 21.018,
+     "e": 21.198
+    },
+    {
+     "w": "to",
+     "s": 21.198,
+     "e": 21.398
+    },
+    {
+     "w": "cover",
+     "s": 21.398,
+     "e": 21.658
+    },
+    {
+     "w": "that",
+     "s": 21.658,
+     "e": 21.898
+    },
+    {
+     "w": "year's",
+     "s": 21.898,
+     "e": 22.238
+    },
+    {
+     "w": "loss",
+     "s": 22.238,
+     "e": 22.518
+    },
+    {
+     "w": "seventeen",
+     "s": 22.518,
+     "e": 23.038
+    },
+    {
+     "w": "times.",
+     "s": 23.038,
+     "e": 23.538
+    }
+   ],
+   "heard": "enough to cover that year's loss 17 times.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "When asked why Nintendo held so much, he said this business has very high risks.",
+   "start": 24.252,
+   "end": 29.047,
+   "words": [
+    {
+     "w": "When",
+     "s": 24.252,
+     "e": 24.352
+    },
+    {
+     "w": "asked",
+     "s": 24.352,
+     "e": 24.612
+    },
+    {
+     "w": "why",
+     "s": 24.612,
+     "e": 24.792
+    },
+    {
+     "w": "Nintendo",
+     "s": 24.792,
+     "e": 25.232
+    },
+    {
+     "w": "held",
+     "s": 25.232,
+     "e": 25.632
+    },
+    {
+     "w": "so",
+     "s": 25.632,
+     "e": 25.912
+    },
+    {
+     "w": "much,",
+     "s": 25.912,
+     "e": 26.212
+    },
+    {
+     "w": "he",
+     "s": 26.272,
+     "e": 26.352
+    },
+    {
+     "w": "said",
+     "s": 26.352,
+     "e": 26.612
+    },
+    {
+     "w": "this",
+     "s": 26.992,
+     "e": 27.172
+    },
+    {
+     "w": "business",
+     "s": 27.172,
+     "e": 27.572
+    },
+    {
+     "w": "has",
+     "s": 27.572,
+     "e": 27.812
+    },
+    {
+     "w": "very",
+     "s": 27.812,
+     "e": 28.112
+    },
+    {
+     "w": "high",
+     "s": 28.112,
+     "e": 28.412
+    },
+    {
+     "w": "risks.",
+     "s": 28.412,
+     "e": 28.812
+    }
+   ],
+   "heard": "When asked why Nintendo held so much, he said, this business has very high risks.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "So even that year, research spending rose by a third.",
+   "start": 29.447,
+   "end": 32.436,
+   "words": [
+    {
+     "w": "So",
+     "s": 29.446,
+     "e": 29.566
+    },
+    {
+     "w": "even",
+     "s": 29.566,
+     "e": 29.766
+    },
+    {
+     "w": "that",
+     "s": 29.766,
+     "e": 30.026
+    },
+    {
+     "w": "year,",
+     "s": 30.026,
+     "e": 30.286
+    },
+    {
+     "w": "research",
+     "s": 30.486,
+     "e": 30.726
+    },
+    {
+     "w": "spending",
+     "s": 30.726,
+     "e": 31.166
+    },
+    {
+     "w": "rose",
+     "s": 31.166,
+     "e": 31.586
+    },
+    {
+     "w": "by",
+     "s": 31.586,
+     "e": 31.846
+    },
+    {
+     "w": "a",
+     "s": 31.846,
+     "e": 31.966
+    },
+    {
+     "w": "third.",
+     "s": 31.966,
+     "e": 32.187
+    }
+   ],
+   "heard": "So even that year, research spending rose by a third.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Three years later came the Switch, Nintendo's best-selling console ever.",
+   "start": 32.836,
+   "end": 37.031,
+   "words": [
+    {
+     "w": "Three",
+     "s": 32.836,
+     "e": 32.996
+    },
+    {
+     "w": "years",
+     "s": 32.996,
+     "e": 33.256
+    },
+    {
+     "w": "later",
+     "s": 33.256,
+     "e": 33.536
+    },
+    {
+     "w": "came",
+     "s": 33.536,
+     "e": 33.796
+    },
+    {
+     "w": "the",
+     "s": 33.796,
+     "e": 33.956
+    },
+    {
+     "w": "Switch,",
+     "s": 33.956,
+     "e": 34.236
+    },
+    {
+     "w": "Nintendo's",
+     "s": 34.776,
+     "e": 35.416
+    },
+    {
+     "w": "best-selling",
+     "s": 35.416,
+     "e": 35.976
+    },
+    {
+     "w": "console",
+     "s": 35.976,
+     "e": 36.496
+    },
+    {
+     "w": "ever.",
+     "s": 36.496,
+     "e": 36.856
+    }
+   ],
+   "heard": "Three years later came the Switch, Nintendo's best-selling console ever.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "The cash didn't guarantee a hit. It paid for another try.",
+   "start": 37.481,
+   "end": 40.816,
+   "words": [
+    {
+     "w": "The",
+     "s": 37.481,
+     "e": 37.561
+    },
+    {
+     "w": "cash",
+     "s": 37.561,
+     "e": 37.861
+    },
+    {
+     "w": "didn't",
+     "s": 37.861,
+     "e": 38.281
+    },
+    {
+     "w": "guarantee",
+     "s": 38.281,
+     "e": 38.581
+    },
+    {
+     "w": "a",
+     "s": 38.581,
+     "e": 38.841
+    },
+    {
+     "w": "hit.",
+     "s": 38.841,
+     "e": 39.101
+    },
+    {
+     "w": "It",
+     "s": 39.481,
+     "e": 39.541
+    },
+    {
+     "w": "paid",
+     "s": 39.541,
+     "e": 39.801
+    },
+    {
+     "w": "for",
+     "s": 39.801,
+     "e": 40.001
+    },
+    {
+     "w": "another",
+     "s": 40.001,
+     "e": 40.241
+    },
+    {
+     "w": "try.",
+     "s": 40.241,
+     "e": 40.581
+    }
+   ],
+   "heard": "The cash didn't guarantee a hit. It paid for another try.",
+   "matched": true
+  }
+ ]
+}

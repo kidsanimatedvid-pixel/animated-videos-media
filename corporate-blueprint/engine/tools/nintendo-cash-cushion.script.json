@@ -1,0 +1,61 @@
+{
+ "slug": "nintendo-cash-cushion",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Nintendo's business lost money three years in a row. And in the worst one, it spent more.",
+   "spoken": "Nintendo's business lost money three years in a row. And in the worst one, it spent more.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L2",
+   "text": "The Wii U was forecast to sell nine million that year. In the end, under three.",
+   "spoken": "The Wii U was forecast to sell nine million that year. In the end, under three.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "Its president cut his own pay in half, and doubted that people who fear layoffs can make great games.",
+   "spoken": "Its president cut his own pay in half, and doubted that people who fear layoffs can make great games.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "What bought time was a cushion: nearly $8 billion, and almost no loans.",
+   "spoken": "What bought time was a cushion. Nearly eight billion dollars, and almost no loans.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Enough to cover that year's loss seventeen times.",
+   "spoken": "Enough to cover that year's loss seventeen times.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L6",
+   "text": "When asked why Nintendo held so much, he said this business has very high risks.",
+   "spoken": "When asked why Nintendo held so much, he said: this business has very high risks.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "So even that year, research spending rose by a third.",
+   "spoken": "So even that year, research spending rose by a third.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "Three years later came the Switch, Nintendo's best-selling console ever.",
+   "spoken": "Three years later came the Switch. Nintendo's best-selling console ever.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L9",
+   "text": "The cash didn't guarantee a hit. It paid for another try.",
+   "spoken": "The cash didn't guarantee a hit. It paid for another try."
+  }
+ ]
+}
