@@ -28,7 +28,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 18 | Short | Strategies | How Ferrari really makes money: fewer cars, more profit (PRODUCED 15 Dec, scheduled 16 Dec 19:00) — swapped in for Emirates | VERIFIED | −112 cars vs. +12% profit |
 | 18b | Short | Strategies | Emirates built an empire in the desert (passed over 15 Dec; back to the backlog) | VERIFIED | 8-hour circle on a globe |
 | 19 | Short | Secrets | Why Costco puts its $100B Kirkland brand next to rivals (PRODUCED 16 Dec, scheduled 17 Dec 19:00; E4 arm B) | VERIFIED | $100B cart, one label |
-| 20 | Short | Rise & fall | Nintendo survived every crisis (moved from day 17 on 14 Dec: needs one mechanism, e.g. the cash cushion through the Wii U years, fact-checked) | VERIFIED | playing card to Switch |
+| 20 | Short | Rise & fall | How Nintendo survived the Wii U: a $7.7B cash cushion (PRODUCED 17 Dec, scheduled 18 Dec 19:00; E4 arm A) | VERIFIED | three leaking loss bars |
 | 21 | Short | Rise & fall | How Nokia lost the phone war (not bankrupt) (moved from day 16) | NUANCE | 2010 share bar flips |
 | 21b | Short | Secrets | The business behind duty-free (moved from day 17) | NUANCE | airport concession split |
 | 21c | Short | Strategies | Rolex and the economics of scarcity (moved from day 19) | NUANCE | an empty display case |

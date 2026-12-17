@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-17 (Thu) · CB020 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Thursday allows one paid call, but the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent.
+- Analytics: channel 844 lifetime views (+33 since 16 Dec ~12:20 UTC), 4 subs, 18 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB019 stay open until the 22 Dec reset.
+- Slot check (social_post_list + VIDEO_HISTORY): CB019 holds Thu 17 Dec 19:00; Fri 18 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 17 Dec (no paid call):
+  1. How Nintendo survived the Wii U (I042, calendar day 20): 22/18/19/8/9/8 = **84**. One mechanism found (cash cushion), all from Nintendo's own filings; fresh unit sales (Switch 157.20M, Nov 2026 results). **Chosen.**
+  2. Hermès bags hard to buy (I020): 23/17/17/7/8/10 = 82 (NUANCE, contested; no new check)
+  3. EssilorLuxottica and your glasses (I030): 23/16/16/10/7/9 = 81 (CANDIDATE, not fact-checked)
+  4. How Walmart really makes money: ads and memberships (new idea): 21/19/15/8/6/10 = 79 (fresh: Q3 FY2027 results, 19 Nov 2026; share of profit not checked)
+  5. Why gift cards are free money (I027): 20/17/15/8/6/8 = 74 (seasonal, but overlaps CB013 Starbucks)
+- E4 arm A (object + contradiction hook) for CB020.
+- Render v1: first ~2 s looked static; larger falling coins and a pulse on 'lost' added, re-rendered. Final mix word for word.
+- Final QC **87** (hook 18, story 19, animation 20, sound 9, originality 8, accuracy 8, technical 5). Length 42.6 s.
+- Title options: (1) How Nintendo Survived the Wii U: A $7.7B Cash Cushion ✔ (2) How Nintendo Survived Three Years of Losses (3) Why Nintendo Spent More in Its Worst Year (4) How the Wii U Almost Killed Nintendo (rejected: false, it had 17 years of such losses in hand) (5) Why Nintendo Sits on Billions in Cash.
+- Delivered: videos/2026-12-17/cb-020-nintendo-cash-cushion.mp4 (commit 29520a4); vidIQ upload 3932e5d0-778c-43d7-bfa1-66b21c876a82; post af3ef1a9-8802-41c7-992d-1b94c2864c95 published to YouTube with publishAt Fri 18 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=5X9jaM_FKyk (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-16 (Wed) · CB019 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Wednesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent.
 - Analytics: channel 811 lifetime views (+18 since 15 Dec ~12:20 UTC), 4 subs, 17 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB018 stay open until the 22 Dec reset.
