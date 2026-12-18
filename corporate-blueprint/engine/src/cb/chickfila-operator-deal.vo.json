@@ -1,0 +1,651 @@
+{
+ "slug": "chickfila-operator-deal",
+ "total": 41.17,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$7.5 million. That's what an average Chick-fil-A sells in a year, closed every Sunday.",
+   "start": 0.25,
+   "end": 5.84,
+   "words": [
+    {
+     "w": "$7.5",
+     "s": 0.25,
+     "e": 0.481
+    },
+    {
+     "w": "million.",
+     "s": 0.481,
+     "e": 1.002
+    },
+    {
+     "w": "That's",
+     "s": 1.002,
+     "e": 1.407
+    },
+    {
+     "w": "what",
+     "s": 1.407,
+     "e": 1.754
+    },
+    {
+     "w": "an",
+     "s": 1.754,
+     "e": 1.985
+    },
+    {
+     "w": "average",
+     "s": 1.985,
+     "e": 2.506
+    },
+    {
+     "w": "Chick-fil-A",
+     "s": 2.506,
+     "e": 3.142
+    },
+    {
+     "w": "sells",
+     "s": 3.142,
+     "e": 3.547
+    },
+    {
+     "w": "in",
+     "s": 3.547,
+     "e": 3.779
+    },
+    {
+     "w": "a",
+     "s": 3.779,
+     "e": 3.952
+    },
+    {
+     "w": "year,",
+     "s": 3.952,
+     "e": 4.299
+    },
+    {
+     "w": "closed",
+     "s": 4.299,
+     "e": 4.762
+    },
+    {
+     "w": "every",
+     "s": 4.762,
+     "e": 5.167
+    },
+    {
+     "w": "Sunday.",
+     "s": 5.167,
+     "e": 5.63
+    }
+   ],
+   "heard": "seven and a half million dollars. That's what an average Chick-fil-A cells in a year closed every Sunday.",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "An average McDonald's sells about $4 million.",
+   "start": 6.24,
+   "end": 9.023,
+   "words": [
+    {
+     "w": "An",
+     "s": 6.24,
+     "e": 6.34
+    },
+    {
+     "w": "average",
+     "s": 6.34,
+     "e": 6.66
+    },
+    {
+     "w": "McDonald's",
+     "s": 6.66,
+     "e": 7.5
+    },
+    {
+     "w": "sells",
+     "s": 7.5,
+     "e": 7.72
+    },
+    {
+     "w": "about",
+     "s": 7.72,
+     "e": 8.08
+    },
+    {
+     "w": "$4",
+     "s": 8.08,
+     "e": 8.48
+    },
+    {
+     "w": "million.",
+     "s": 8.48,
+     "e": 8.8
+    }
+   ],
+   "heard": "an average McDonald's sells about four million.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "But a Chick-fil-A operator doesn't own the restaurant.",
+   "start": 9.473,
+   "end": 12.037,
+   "words": [
+    {
+     "w": "But",
+     "s": 9.473,
+     "e": 9.573
+    },
+    {
+     "w": "a",
+     "s": 9.573,
+     "e": 9.673
+    },
+    {
+     "w": "Chick-fil-A",
+     "s": 9.673,
+     "e": 10.233
+    },
+    {
+     "w": "operator",
+     "s": 10.233,
+     "e": 10.693
+    },
+    {
+     "w": "doesn't",
+     "s": 10.693,
+     "e": 11.153
+    },
+    {
+     "w": "own",
+     "s": 11.153,
+     "e": 11.293
+    },
+    {
+     "w": "the",
+     "s": 11.293,
+     "e": 11.433
+    },
+    {
+     "w": "restaurant.",
+     "s": 11.433,
+     "e": 11.733
+    }
+   ],
+   "heard": "but a Chick-fil-A operator doesn't own the restaurant.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "They pay just $10,000 to start. The company keeps the building and the kitchen, and charges rent for both.",
+   "start": 12.437,
+   "end": 18.919,
+   "words": [
+    {
+     "w": "They",
+     "s": 12.437,
+     "e": 12.537
+    },
+    {
+     "w": "pay",
+     "s": 12.537,
+     "e": 12.697
+    },
+    {
+     "w": "just",
+     "s": 12.697,
+     "e": 12.977
+    },
+    {
+     "w": "$10,000",
+     "s": 12.977,
+     "e": 13.757
+    },
+    {
+     "w": "to",
+     "s": 13.757,
+     "e": 14.277
+    },
+    {
+     "w": "start.",
+     "s": 14.277,
+     "e": 14.597
+    },
+    {
+     "w": "The",
+     "s": 15.157,
+     "e": 15.277
+    },
+    {
+     "w": "company",
+     "s": 15.277,
+     "e": 15.557
+    },
+    {
+     "w": "keeps",
+     "s": 15.557,
+     "e": 15.897
+    },
+    {
+     "w": "the",
+     "s": 15.897,
+     "e": 16.097
+    },
+    {
+     "w": "building",
+     "s": 16.097,
+     "e": 16.397
+    },
+    {
+     "w": "and",
+     "s": 16.397,
+     "e": 16.637
+    },
+    {
+     "w": "the",
+     "s": 16.637,
+     "e": 16.737
+    },
+    {
+     "w": "kitchen,",
+     "s": 16.737,
+     "e": 17.077
+    },
+    {
+     "w": "and",
+     "s": 17.077,
+     "e": 17.477
+    },
+    {
+     "w": "charges",
+     "s": 17.477,
+     "e": 17.897
+    },
+    {
+     "w": "rent",
+     "s": 17.897,
+     "e": 18.277
+    },
+    {
+     "w": "for",
+     "s": 18.277,
+     "e": 18.437
+    },
+    {
+     "w": "both.",
+     "s": 18.437,
+     "e": 18.677
+    }
+   ],
+   "heard": "They pay just $10,000 to start. The company keeps the building and the kitchen and charges rent for both.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Then it takes 15% of sales, and half of the profit that's left.",
+   "start": 19.319,
+   "end": 23.05,
+   "words": [
+    {
+     "w": "Then",
+     "s": 19.319,
+     "e": 19.419
+    },
+    {
+     "w": "it",
+     "s": 19.419,
+     "e": 19.519
+    },
+    {
+     "w": "takes",
+     "s": 19.519,
+     "e": 19.759
+    },
+    {
+     "w": "15%",
+     "s": 19.759,
+     "e": 20.439
+    },
+    {
+     "w": "of",
+     "s": 20.439,
+     "e": 20.599
+    },
+    {
+     "w": "sales,",
+     "s": 20.599,
+     "e": 20.979
+    },
+    {
+     "w": "and",
+     "s": 20.979,
+     "e": 21.439
+    },
+    {
+     "w": "half",
+     "s": 21.439,
+     "e": 21.679
+    },
+    {
+     "w": "of",
+     "s": 21.679,
+     "e": 21.799
+    },
+    {
+     "w": "the",
+     "s": 21.799,
+     "e": 21.899
+    },
+    {
+     "w": "profit",
+     "s": 21.899,
+     "e": 22.219
+    },
+    {
+     "w": "that's",
+     "s": 22.219,
+     "e": 22.599
+    },
+    {
+     "w": "left.",
+     "s": 22.599,
+     "e": 22.799
+    }
+   ],
+   "heard": "then it takes 15% of sales and half of the profit that's left.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "The contract runs out every December. It can be renewed, but never sold.",
+   "start": 23.5,
+   "end": 27.662,
+   "words": [
+    {
+     "w": "The",
+     "s": 23.5,
+     "e": 23.58
+    },
+    {
+     "w": "contract",
+     "s": 23.58,
+     "e": 23.94
+    },
+    {
+     "w": "runs",
+     "s": 23.94,
+     "e": 24.32
+    },
+    {
+     "w": "out",
+     "s": 24.32,
+     "e": 24.56
+    },
+    {
+     "w": "every",
+     "s": 24.56,
+     "e": 24.88
+    },
+    {
+     "w": "December.",
+     "s": 24.88,
+     "e": 25.34
+    },
+    {
+     "w": "It",
+     "s": 25.8,
+     "e": 25.92
+    },
+    {
+     "w": "can",
+     "s": 25.92,
+     "e": 26.06
+    },
+    {
+     "w": "be",
+     "s": 26.06,
+     "e": 26.16
+    },
+    {
+     "w": "renewed,",
+     "s": 26.16,
+     "e": 26.54
+    },
+    {
+     "w": "but",
+     "s": 26.54,
+     "e": 26.8
+    },
+    {
+     "w": "never",
+     "s": 26.8,
+     "e": 27.02
+    },
+    {
+     "w": "sold.",
+     "s": 27.02,
+     "e": 27.4
+    }
+   ],
+   "heard": "The contract runs out every December. It can be renewed but never sold.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "And the operator has to work there, full time.",
+   "start": 28.062,
+   "end": 30.484,
+   "words": [
+    {
+     "w": "And",
+     "s": 28.062,
+     "e": 28.162
+    },
+    {
+     "w": "the",
+     "s": 28.162,
+     "e": 28.242
+    },
+    {
+     "w": "operator",
+     "s": 28.242,
+     "e": 28.582
+    },
+    {
+     "w": "has",
+     "s": 28.582,
+     "e": 28.842
+    },
+    {
+     "w": "to",
+     "s": 28.842,
+     "e": 29.002
+    },
+    {
+     "w": "work",
+     "s": 29.002,
+     "e": 29.222
+    },
+    {
+     "w": "there,",
+     "s": 29.222,
+     "e": 29.502
+    },
+    {
+     "w": "full",
+     "s": 29.502,
+     "e": 29.862
+    },
+    {
+     "w": "time.",
+     "s": 29.862,
+     "e": 30.242
+    }
+   ],
+   "heard": "and the operator has to work there full time.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Still, tens of thousands apply every year. Fewer than one in a hundred get in.",
+   "start": 30.884,
+   "end": 35.159,
+   "words": [
+    {
+     "w": "Still,",
+     "s": 30.884,
+     "e": 31.144
+    },
+    {
+     "w": "tens",
+     "s": 31.324,
+     "e": 31.444
+    },
+    {
+     "w": "of",
+     "s": 31.444,
+     "e": 31.644
+    },
+    {
+     "w": "thousands",
+     "s": 31.644,
+     "e": 32.004
+    },
+    {
+     "w": "apply",
+     "s": 32.004,
+     "e": 32.424
+    },
+    {
+     "w": "every",
+     "s": 32.424,
+     "e": 32.784
+    },
+    {
+     "w": "year.",
+     "s": 32.784,
+     "e": 33.144
+    },
+    {
+     "w": "Fewer",
+     "s": 33.464,
+     "e": 33.784
+    },
+    {
+     "w": "than",
+     "s": 33.784,
+     "e": 33.884
+    },
+    {
+     "w": "one",
+     "s": 33.884,
+     "e": 34.104
+    },
+    {
+     "w": "in",
+     "s": 34.104,
+     "e": 34.204
+    },
+    {
+     "w": "a",
+     "s": 34.204,
+     "e": 34.304
+    },
+    {
+     "w": "hundred",
+     "s": 34.304,
+     "e": 34.564
+    },
+    {
+     "w": "get",
+     "s": 34.564,
+     "e": 34.864
+    },
+    {
+     "w": "in.",
+     "s": 34.864,
+     "e": 35.044
+    }
+   ],
+   "heard": "Still, tens of thousands apply every year. Fewer than one in a hundred get in.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "So Chick-fil-A doesn't really sell restaurants. It chooses who gets to run them.",
+   "start": 35.659,
+   "end": 39.972,
+   "words": [
+    {
+     "w": "So",
+     "s": 35.659,
+     "e": 35.779
+    },
+    {
+     "w": "Chick-fil-A",
+     "s": 35.779,
+     "e": 36.359
+    },
+    {
+     "w": "doesn't",
+     "s": 36.359,
+     "e": 36.719
+    },
+    {
+     "w": "really",
+     "s": 36.719,
+     "e": 36.899
+    },
+    {
+     "w": "sell",
+     "s": 36.899,
+     "e": 37.239
+    },
+    {
+     "w": "restaurants.",
+     "s": 37.239,
+     "e": 37.839
+    },
+    {
+     "w": "It",
+     "s": 38.179,
+     "e": 38.339
+    },
+    {
+     "w": "chooses",
+     "s": 38.339,
+     "e": 38.739
+    },
+    {
+     "w": "who",
+     "s": 38.739,
+     "e": 38.999
+    },
+    {
+     "w": "gets",
+     "s": 38.999,
+     "e": 39.199
+    },
+    {
+     "w": "to",
+     "s": 39.199,
+     "e": 39.399
+    },
+    {
+     "w": "run",
+     "s": 39.399,
+     "e": 39.619
+    },
+    {
+     "w": "them.",
+     "s": 39.619,
+     "e": 39.799
+    }
+   ],
+   "heard": "So Chick-fil-A doesn't really sell restaurants. It chooses who gets to run them.",
+   "matched": true
+  }
+ ]
+}
