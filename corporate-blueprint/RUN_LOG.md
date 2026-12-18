@@ -1,5 +1,22 @@
 # Daily run log (newest first)
 
+## 2026-12-18 (Fri) · CB021 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Friday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, draft_update, publish, social_post_status). Nothing spent.
+- Analytics: channel 951 lifetime views (+107 since 17 Dec ~14:20 UTC), 4 subs, 19 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB020 stay open until the 22 Dec reset.
+- Slot check (social_post_list + VIDEO_HISTORY): CB020 holds Fri 18 Dec 19:00; Sat 19 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 18 Dec (no paid call):
+  1. How Chick-fil-A really makes money (I072): 23/19/18/9/8/8 = **85**. Fresh: 2026 disclosure figures (Apr 2026), QSR 50 (Aug 2026), Fox News (Sep 2026); familiar US brand, everyday object. Premise VERIFIED. **Chosen.**
+  2. How Nokia lost the phone war (I038, calendar day 21): 22/18/17/6/8/9 = 80 (NUANCE; no fresh evidence) → day 21a
+  3. EssilorLuxottica and your glasses (I030): 22/16/16/10/7/9 = 80 (fresh Q3 2026 revenue €7.49B; market-share premise not fact-checked)
+  4. ASML (I031): 22/17/17/8/7/9 = 80 (VERIFIED; B2B; no new check)
+  5. How Ryanair profits from cheap tickets (I069): 21/15/17/9/7/8 = 77 (fresh: H1 profit down 15%, 2 Nov 2026; weaker US interest)
+- E4 arm B (number-first hook) for CB021: the last video of E4.
+- Stills round 1 fixes: side label under the $7.5M, roof over the labels, crowd past the margin. One render. Final mix word for word.
+- Final QC **87** (hook 18, story 18, animation 21, sound 9, originality 8, accuracy 8, technical 5). Length 41.8 s.
+- Title options: (1) How Chick-fil-A Really Makes Money: The $10,000 Deal ✔ (2) Why a Chick-fil-A Franchise Costs Only $10,000 (3) How Chick-fil-A Takes Half of Every Restaurant's Profit (rejected: loose, the operator keeps a base profit first) (4) Why Chick-fil-A Outsells McDonald's Per Store, Closed Sundays (5) Nobody Can Buy a Chick-fil-A. Here's Why (rejected: licensed units exist).
+- Publishing: the draft's time was cleared by a text edit; it was set again and checked before publishing.
+- Delivered: videos/2026-12-18/cb-021-chickfila-operator-deal.mp4 (commit fa3c853); vidIQ upload f644f61b-77bf-48d8-93ce-dc5ba1d6c077; post 0215426e-f7b6-4a8a-93fc-56e398e7d546 published to YouTube with publishAt Sat 19 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=T84lbzMWLew (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-17 (Thu) · CB020 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Thursday allows one paid call, but the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent.
 - Analytics: channel 844 lifetime views (+33 since 16 Dec ~12:20 UTC), 4 subs, 18 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB019 stay open until the 22 Dec reset.
