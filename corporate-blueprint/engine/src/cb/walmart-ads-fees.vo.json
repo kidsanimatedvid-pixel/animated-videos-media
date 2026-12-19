@@ -1,0 +1,706 @@
+{
+ "slug": "walmart-ads-fees",
+ "total": 41.87,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Walmart rang up $706 billion in sales last year. But about a third of its profit comes from two things you can't put in a cart.",
+   "start": 0.25,
+   "end": 8.57,
+   "words": [
+    {
+     "w": "Walmart",
+     "s": 0.25,
+     "e": 0.51
+    },
+    {
+     "w": "rang",
+     "s": 0.51,
+     "e": 0.93
+    },
+    {
+     "w": "up",
+     "s": 0.93,
+     "e": 1.09
+    },
+    {
+     "w": "$706",
+     "s": 1.09,
+     "e": 2.23
+    },
+    {
+     "w": "billion",
+     "s": 2.23,
+     "e": 2.63
+    },
+    {
+     "w": "in",
+     "s": 2.63,
+     "e": 3.29
+    },
+    {
+     "w": "sales",
+     "s": 3.29,
+     "e": 3.63
+    },
+    {
+     "w": "last",
+     "s": 3.63,
+     "e": 3.95
+    },
+    {
+     "w": "year.",
+     "s": 3.95,
+     "e": 4.31
+    },
+    {
+     "w": "But",
+     "s": 4.75,
+     "e": 4.97
+    },
+    {
+     "w": "about",
+     "s": 4.97,
+     "e": 5.11
+    },
+    {
+     "w": "a",
+     "s": 5.11,
+     "e": 5.25
+    },
+    {
+     "w": "third",
+     "s": 5.25,
+     "e": 5.51
+    },
+    {
+     "w": "of",
+     "s": 5.51,
+     "e": 5.67
+    },
+    {
+     "w": "its",
+     "s": 5.67,
+     "e": 5.77
+    },
+    {
+     "w": "profit",
+     "s": 5.77,
+     "e": 6.17
+    },
+    {
+     "w": "comes",
+     "s": 6.17,
+     "e": 6.45
+    },
+    {
+     "w": "from",
+     "s": 6.45,
+     "e": 6.69
+    },
+    {
+     "w": "two",
+     "s": 6.69,
+     "e": 6.93
+    },
+    {
+     "w": "things",
+     "s": 6.93,
+     "e": 7.31
+    },
+    {
+     "w": "you",
+     "s": 7.31,
+     "e": 7.53
+    },
+    {
+     "w": "can't",
+     "s": 7.53,
+     "e": 7.85
+    },
+    {
+     "w": "put",
+     "s": 7.85,
+     "e": 7.99
+    },
+    {
+     "w": "in",
+     "s": 7.99,
+     "e": 8.13
+    },
+    {
+     "w": "a",
+     "s": 8.13,
+     "e": 8.21
+    },
+    {
+     "w": "cart.",
+     "s": 8.21,
+     "e": 8.43
+    }
+   ],
+   "heard": "Walmart rang up $706 billion in sales last year, but about a third of its profit comes from two things you can't put in a cart.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "On each dollar, it keeps about four cents.",
+   "start": 8.97,
+   "end": 11.278,
+   "words": [
+    {
+     "w": "On",
+     "s": 8.97,
+     "e": 9.09
+    },
+    {
+     "w": "each",
+     "s": 9.09,
+     "e": 9.29
+    },
+    {
+     "w": "dollar,",
+     "s": 9.29,
+     "e": 9.67
+    },
+    {
+     "w": "it",
+     "s": 9.79,
+     "e": 9.89
+    },
+    {
+     "w": "keeps",
+     "s": 9.89,
+     "e": 10.13
+    },
+    {
+     "w": "about",
+     "s": 10.13,
+     "e": 10.39
+    },
+    {
+     "w": "four",
+     "s": 10.39,
+     "e": 10.71
+    },
+    {
+     "w": "cents.",
+     "s": 10.71,
+     "e": 10.99
+    }
+   ],
+   "heard": "On each dollar, it keeps about four cents.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So it sells ads. Search for cereal, and a brand can pay to sit near the top. Tap it, and Walmart gets paid.",
+   "start": 11.678,
+   "end": 17.804,
+   "words": [
+    {
+     "w": "So",
+     "s": 11.678,
+     "e": 11.798
+    },
+    {
+     "w": "it",
+     "s": 11.798,
+     "e": 11.898
+    },
+    {
+     "w": "sells",
+     "s": 11.898,
+     "e": 12.118
+    },
+    {
+     "w": "ads.",
+     "s": 12.118,
+     "e": 12.518
+    },
+    {
+     "w": "Search",
+     "s": 12.918,
+     "e": 13.198
+    },
+    {
+     "w": "for",
+     "s": 13.198,
+     "e": 13.418
+    },
+    {
+     "w": "cereal,",
+     "s": 13.418,
+     "e": 13.818
+    },
+    {
+     "w": "and",
+     "s": 13.818,
+     "e": 14.058
+    },
+    {
+     "w": "a",
+     "s": 14.058,
+     "e": 14.138
+    },
+    {
+     "w": "brand",
+     "s": 14.138,
+     "e": 14.378
+    },
+    {
+     "w": "can",
+     "s": 14.378,
+     "e": 14.578
+    },
+    {
+     "w": "pay",
+     "s": 14.578,
+     "e": 14.758
+    },
+    {
+     "w": "to",
+     "s": 14.758,
+     "e": 14.858
+    },
+    {
+     "w": "sit",
+     "s": 14.858,
+     "e": 14.978
+    },
+    {
+     "w": "near",
+     "s": 14.978,
+     "e": 15.178
+    },
+    {
+     "w": "the",
+     "s": 15.178,
+     "e": 15.318
+    },
+    {
+     "w": "top.",
+     "s": 15.318,
+     "e": 15.658
+    },
+    {
+     "w": "Tap",
+     "s": 15.998,
+     "e": 16.298
+    },
+    {
+     "w": "it,",
+     "s": 16.298,
+     "e": 16.498
+    },
+    {
+     "w": "and",
+     "s": 16.498,
+     "e": 16.618
+    },
+    {
+     "w": "Walmart",
+     "s": 16.618,
+     "e": 16.918
+    },
+    {
+     "w": "gets",
+     "s": 16.918,
+     "e": 17.238
+    },
+    {
+     "w": "paid.",
+     "s": 17.238,
+     "e": 17.598
+    }
+   ],
+   "heard": "So it sells ads, search for cereal and a brand can pay to sit near the top, tap it and Walmart gets paid.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "It even bought a TV maker, Vizio, to sell more ads.",
+   "start": 18.204,
+   "end": 21.411,
+   "words": [
+    {
+     "w": "It",
+     "s": 18.204,
+     "e": 18.304
+    },
+    {
+     "w": "even",
+     "s": 18.304,
+     "e": 18.464
+    },
+    {
+     "w": "bought",
+     "s": 18.464,
+     "e": 18.744
+    },
+    {
+     "w": "a",
+     "s": 18.744,
+     "e": 18.844
+    },
+    {
+     "w": "TV",
+     "s": 18.844,
+     "e": 19.124
+    },
+    {
+     "w": "maker,",
+     "s": 19.124,
+     "e": 19.604
+    },
+    {
+     "w": "Vizio,",
+     "s": 19.784,
+     "e": 20.144
+    },
+    {
+     "w": "to",
+     "s": 20.264,
+     "e": 20.364
+    },
+    {
+     "w": "sell",
+     "s": 20.364,
+     "e": 20.604
+    },
+    {
+     "w": "more",
+     "s": 20.604,
+     "e": 20.824
+    },
+    {
+     "w": "ads.",
+     "s": 20.824,
+     "e": 21.184
+    }
+   ],
+   "heard": "It even bought a TV maker, Vizio, to sell more ads.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "The other is membership: a fee you pay whether you shop or not.",
+   "start": 21.811,
+   "end": 25.111,
+   "words": [
+    {
+     "w": "The",
+     "s": 21.811,
+     "e": 21.911
+    },
+    {
+     "w": "other",
+     "s": 21.911,
+     "e": 22.111
+    },
+    {
+     "w": "is",
+     "s": 22.111,
+     "e": 22.331
+    },
+    {
+     "w": "membership:",
+     "s": 22.331,
+     "e": 22.831
+    },
+    {
+     "w": "a",
+     "s": 23.191,
+     "e": 23.271
+    },
+    {
+     "w": "fee",
+     "s": 23.271,
+     "e": 23.511
+    },
+    {
+     "w": "you",
+     "s": 23.511,
+     "e": 23.651
+    },
+    {
+     "w": "pay",
+     "s": 23.651,
+     "e": 23.831
+    },
+    {
+     "w": "whether",
+     "s": 23.831,
+     "e": 24.051
+    },
+    {
+     "w": "you",
+     "s": 24.051,
+     "e": 24.231
+    },
+    {
+     "w": "shop",
+     "s": 24.231,
+     "e": 24.531
+    },
+    {
+     "w": "or",
+     "s": 24.531,
+     "e": 24.731
+    },
+    {
+     "w": "not.",
+     "s": 24.731,
+     "e": 24.971
+    }
+   ],
+   "heard": "The other is membership, a fee you pay whether you shop or not.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Together, they bring in under $11 billion. That's about 1.5% of sales.",
+   "start": 25.511,
+   "end": 30.578,
+   "words": [
+    {
+     "w": "Together,",
+     "s": 25.511,
+     "e": 25.771
+    },
+    {
+     "w": "they",
+     "s": 25.771,
+     "e": 26.071
+    },
+    {
+     "w": "bring",
+     "s": 26.071,
+     "e": 26.331
+    },
+    {
+     "w": "in",
+     "s": 26.331,
+     "e": 26.471
+    },
+    {
+     "w": "under",
+     "s": 26.471,
+     "e": 26.691
+    },
+    {
+     "w": "$11",
+     "s": 26.691,
+     "e": 27.111
+    },
+    {
+     "w": "billion.",
+     "s": 27.111,
+     "e": 27.431
+    },
+    {
+     "w": "That's",
+     "s": 28.251,
+     "e": 28.651
+    },
+    {
+     "w": "about",
+     "s": 28.651,
+     "e": 28.831
+    },
+    {
+     "w": "1.5%",
+     "s": 28.831,
+     "e": 29.791
+    },
+    {
+     "w": "of",
+     "s": 29.791,
+     "e": 29.931
+    },
+    {
+     "w": "sales.",
+     "s": 29.931,
+     "e": 30.251
+    }
+   ],
+   "heard": "Together they bring in under $11 billion. That's about one and a half percent of sales.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "But ads cost far less to deliver than groceries. So that sliver makes about a third of the profit.",
+   "start": 31.028,
+   "end": 36.513,
+   "words": [
+    {
+     "w": "But",
+     "s": 31.028,
+     "e": 31.128
+    },
+    {
+     "w": "ads",
+     "s": 31.128,
+     "e": 31.308
+    },
+    {
+     "w": "cost",
+     "s": 31.308,
+     "e": 31.648
+    },
+    {
+     "w": "far",
+     "s": 31.648,
+     "e": 32.008
+    },
+    {
+     "w": "less",
+     "s": 32.008,
+     "e": 32.208
+    },
+    {
+     "w": "to",
+     "s": 32.208,
+     "e": 32.388
+    },
+    {
+     "w": "deliver",
+     "s": 32.388,
+     "e": 32.748
+    },
+    {
+     "w": "than",
+     "s": 32.748,
+     "e": 32.988
+    },
+    {
+     "w": "groceries.",
+     "s": 32.988,
+     "e": 33.528
+    },
+    {
+     "w": "So",
+     "s": 34.068,
+     "e": 34.288
+    },
+    {
+     "w": "that",
+     "s": 34.288,
+     "e": 34.488
+    },
+    {
+     "w": "sliver",
+     "s": 34.488,
+     "e": 34.888
+    },
+    {
+     "w": "makes",
+     "s": 34.888,
+     "e": 35.128
+    },
+    {
+     "w": "about",
+     "s": 35.128,
+     "e": 35.348
+    },
+    {
+     "w": "a",
+     "s": 35.348,
+     "e": 35.508
+    },
+    {
+     "w": "third",
+     "s": 35.508,
+     "e": 35.748
+    },
+    {
+     "w": "of",
+     "s": 35.748,
+     "e": 35.928
+    },
+    {
+     "w": "the",
+     "s": 35.928,
+     "e": 36.008
+    },
+    {
+     "w": "profit.",
+     "s": 36.008,
+     "e": 36.348
+    }
+   ],
+   "heard": "but ads cost far less to deliver than groceries, so that sliver makes about a third of the profit.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "The low prices bring the crowd. And advertisers pay to reach it.",
+   "start": 36.963,
+   "end": 40.673,
+   "words": [
+    {
+     "w": "The",
+     "s": 36.963,
+     "e": 37.043
+    },
+    {
+     "w": "low",
+     "s": 37.043,
+     "e": 37.243
+    },
+    {
+     "w": "prices",
+     "s": 37.243,
+     "e": 37.663
+    },
+    {
+     "w": "bring",
+     "s": 37.663,
+     "e": 37.983
+    },
+    {
+     "w": "the",
+     "s": 37.983,
+     "e": 38.143
+    },
+    {
+     "w": "crowd.",
+     "s": 38.143,
+     "e": 38.523
+    },
+    {
+     "w": "And",
+     "s": 38.943,
+     "e": 39.043
+    },
+    {
+     "w": "advertisers",
+     "s": 39.043,
+     "e": 39.523
+    },
+    {
+     "w": "pay",
+     "s": 39.523,
+     "e": 40.023
+    },
+    {
+     "w": "to",
+     "s": 40.023,
+     "e": 40.203
+    },
+    {
+     "w": "reach",
+     "s": 40.203,
+     "e": 40.383
+    },
+    {
+     "w": "it.",
+     "s": 40.383,
+     "e": 40.643
+    }
+   ],
+   "heard": "The low prices bring the crowd, and advertisers pay to reach it.",
+   "matched": true
+  }
+ ]
+}
