@@ -1,5 +1,20 @@
 # Daily run log (newest first)
 
+## 2026-12-19 (Sat) · CB022 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec). Saturday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent.
+- Analytics: channel 1,007 lifetime views (+56 since 18 Dec ~12:25 UTC), 4 subs, 20 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB021 stay open until the 22 Dec reset.
+- Slot check (social_post_list + VIDEO_HISTORY): CB021 holds Sat 19 Dec 19:00; Sun 20 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 19 Dec (no paid call):
+  1. How Walmart really makes money: ads and fees (new, I104): 23/19/18/9/7/10 = **86**. Fresh: Q3 FY27 results 19 Nov 2026 (ads +25%, fees +17%); share-of-profit line found in two company transcripts. Premise VERIFIED. **Chosen.**
+  2. ASML (I031, calendar day 22): 22/17/17/8/7/9 = 80 (fresh: ASML says demand exceeds capacity through 2028, Oct 2026; B2B) → day 22a
+  3. EssilorLuxottica and your glasses (I030): 22/16/16/10/7/9 = 80 (market-share premise still not fact-checked)
+  4. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check today)
+  5. Why gift cards are free money (I027): 21/16/15/8/6/8 = 74 (seasonal, but the sources found date from 2023 and it overlaps CB013)
+- Two full renders: in v1 the cart looked static for the first 4 s; v2 drops the groceries in one by one. Final mix matches the script.
+- Final QC **86** (hook 18, story 17, animation 21, sound 9, originality 8, accuracy 8, technical 5). Length 42.5 s.
+- Title options: (1) How Walmart Really Makes Money: 1/3 of Profit Is Ads & Fees ✔ (2) How Walmart Really Makes Money (Hint: Not the Groceries) (rejected: goods still bring in about two-thirds of the profit) (3) Why Walmart Bought a TV Company (4) Walmart Keeps 4 Cents on the Dollar. Here's the Rest (5) How 1.5% of Walmart's Sales Makes a Third of Its Profit.
+- Delivered: videos/2026-12-19/cb-022-walmart-ads-fees.mp4 (commit 3bc68fb); vidIQ upload 4eecf40f-1dfb-424d-96cf-77511ececef6; post 23f654ef-a3da-4de3-a775-cf9c36cce374 published to YouTube with publishAt Sun 20 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=2Z5ivPvBYg4 (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-18 (Fri) · CB021 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Friday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, draft_update, publish, social_post_status). Nothing spent.
 - Analytics: channel 951 lifetime views (+107 since 17 Dec ~14:20 UTC), 4 subs, 19 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB020 stay open until the 22 Dec reset.

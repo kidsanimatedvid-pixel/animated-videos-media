@@ -35,7 +35,8 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 21c | Short | Strategies | Rolex and the economics of scarcity (moved from day 19) | NUANCE | an empty display case |
 | 21d | Short | Monopolies | BlackRock: whose money is it? (moved from day 21) | NUANCE | $15.5T owned by clients |
 | 22 | **Long-form #2** | Secrets | chosen from the best-performing Short of days 1–14 | | |
-| 22 | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 6 on 3 Dec: chips two days running, B2B) | VERIFIED | one machine, one supplier |
+| 22 | Short | Secrets | How Walmart really makes money: a third of profit is ads and fees (PRODUCED 19 Dec, scheduled 20 Dec 19:00) — swapped in for ASML | VERIFIED | cart that can't hold two things |
+| 22a | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 22: B2B, weaker for this audience so far) | VERIFIED | one machine, one supplier |
 | 23 | Short | Monopolies | EssilorLuxottica and your glasses | CANDIDATE | |
 | 24 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
 | 25 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |

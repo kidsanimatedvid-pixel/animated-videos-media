@@ -318,3 +318,19 @@ Caveats: the 2026 FDD itself was not read (paywalled), only summaries; the 8-nug
 - Premise checks for 25 seed topics (verdicts in CONTENT_IDEAS.csv). Key sources: McDonald's FY2025 10-K; DOT Air Travel Consumer Report Dec 2025; HP FY2025 results; Visa FY2026 (Digital Transactions, 28 Oct 2026); ASML Q4 2025 release; LEGO 2004 and 2025 releases; WeWork (AP/PBS 7 Nov 2023); EU ban on destroying unsold apparel (European Commission, 17 Jul 2026); Emirates FY2025-26 release; Coca-Cola system page and FY2025 10-K; NPR 2014 (milk placement); Snopes (casino clocks).
 - Competitor/market: OutlierKit, CreatorDB and Vidanalyze channel pages (MagnatesMedia, Company Man, Business Casual, Modern MBA, ColdFusion, How Money Works, Economics Explained, fern, Hoog, The Philosophy of Marketing, Crayon Capital, Big Company); vidIQ outliers and channel search, 28 Nov 2026.
 - Policy: YouTube Help "Disclosing use of altered or synthetic content" (support.google.com/youtube/answer/14328491); YouTube blog on AI labels (May 2026); TechCrunch 20 Jul 2026 and Tubefilter 13 Jul 2026 on the inauthentic-content clarification.
+
+## CB022 · walmart-ads-fees · "How Walmart really makes money: ads and fees" (checked 19 Dec 2026)
+Primary: Walmart 2026 Annual Report / Form 10-K, year ended 31 Jan 2026 (stock.walmart.com PDF, pdftotext); Q4 FY2026 call transcript, 19 Feb 2026, and Q1 FY2027 call transcript, 21 May 2026 (FactSet corrected transcripts on stock.walmart.com, pdftotext). Second sources: AdExchanger, 19 Feb 2026 ($6.4B; "fully a third of our profit"); Axios, 21 May 2026 ("roughly one-third of Walmart's earnings"); TechCrunch, 3 Dec 2024 (VIZIO).
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| $706B in sales last year | net sales $706,413M, fiscal 2026 | 10-K, Consolidated Results of Operations |
+| keeps about four cents of each dollar | operating income $29,825M = 4.2% of net sales | same table |
+| note cut 75 / 21 / 4 (no figures shown) | gross profit 24.2%, operating expenses 20.9%, operating income 4.2% of net sales (other income of $6.75B makes the parts add to slightly over 100%) | same table |
+| about a third of its profit | "Together, these profit streams represented approximately one-third of operating income." (CEO, Q1 FY27); "nearly one-third of our operating income this quarter" and "fully a third of our profit in the most recent quarter" (CFO, Q4 FY26); "those two combined comprise roughly a third of our earnings today" (CFO, Q1 FY27) | call transcripts |
+| ads $6.4B | "Our advertising businesses globally were up 46% this year to $6.4 billion" | CFO, 19 Feb 2026; AdExchanger |
+| fees $4.4B | "Membership fee revenue was $4.4 billion, $3.8 billion and $3.1 billion for fiscal 2026, 2025 and 2024" | 10-K, Revenue Recognition |
+| under $11B; about 1.5% of sales | 6.4 + 4.4 = 10.8; 10.8 / 706.4 = 1.53% (part of ad income is booked as a reduction to cost of sales) | own arithmetic |
+| a brand can pay to sit near the top; paid per tap | "All three ad placements are sold on a cost per click basis"; Sponsored Brands go "to the top of relevant search results"; ads picked on relevancy and bids | Walmart Marketplace Learn, updated 1 Oct 2026 |
+| bought VIZIO, $2.3B, Dec 2024, to sell more ads | "accelerate growth at Walmart Connect, the company's advertising business"; fully diluted equity value about $2.3B | Walmart release, 3 Dec 2024; TechCrunch ("popular television maker") |
+| ads cost far less to deliver than groceries | our explanation of "higher-margin areas like advertising and membership fees" | interpretation, flagged in the description |
+Not used: any dollar profit for ads (not disclosed); the Q3 FY27 share (none given on 19 Nov 2026; ads +25%, fees +17% that quarter); Walmart+ price.
