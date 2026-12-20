@@ -334,3 +334,18 @@ Primary: Walmart 2026 Annual Report / Form 10-K, year ended 31 Jan 2026 (stock.w
 | bought VIZIO, $2.3B, Dec 2024, to sell more ads | "accelerate growth at Walmart Connect, the company's advertising business"; fully diluted equity value about $2.3B | Walmart release, 3 Dec 2024; TechCrunch ("popular television maker") |
 | ads cost far less to deliver than groceries | our explanation of "higher-margin areas like advertising and membership fees" | interpretation, flagged in the description |
 Not used: any dollar profit for ads (not disclosed); the Q3 FY27 share (none given on 19 Nov 2026; ads +25%, fees +17% that quarter); Walmart+ price.
+
+## CB023 · planet-fitness-machines · "How Planet Fitness really makes money" (checked 20 Dec 2026)
+Primary: Planet Fitness 2025 Annual Report with Form 10-K, year ended 31 Dec 2025 (PDF, read in the shell): https://s2.q4cdn.com/945805771/files/doc_financials/2026/453972_P40887_PF_2025-AR_PROOF_rev1_MS.pdf ; Q3 2026 results release, 5 Nov 2026: https://finviz.com/news/416588/planet-fitness-inc-announces-third-quarter-2026-results . Second sources: SGB Media, 24 Feb 2026 (equipment $310.1M, 20.8M members, 2,896 clubs): https://sgbonline.com/planet-fitness-q4-profits-climb-on-robust-same-club-growth/ ; The Hustle, 9 Aug 2024 (7.2k members per gym); NPR, 30 Dec 2014 (6,500 members per gym): https://www.npr.org/sections/money/2014/12/30/373996649/why-we-sign-up-for-gym-memberships
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| about 7,200 members in the average club | "approximately 21.5 million members and 2,962 clubs" (30 Sep 2026) = 7,259 | Q3 2026 release; division is ours; The Hustle gives 7.2k |
+| less than three square feet each; 2.8 sq ft; 20 × 20 in | "clubs are typically 20,000 square feet"; 20,000 / 7,259 = 2.76 sq ft; square root = 19.9 in | 10-K, Item 1; our arithmetic, a thought experiment (stated in the description) |
+| $15 a month vs. industry average $69 | "starting at only $15 per month to new members"; "2024 industry average of $69 per month" (Health & Fitness Association) | 10-K, Item 1. Annual fee $49 and the $24.99 Black Card are in the description |
+| some members don't come regularly | "A portion of our member base does not regularly use our clubs and may be more likely to cancel their memberships." | 10-K, risk factors |
+| nine in ten clubs belong to franchise owners | 2,604 of 2,896 (89.9%), 31 Dec 2025 | 10-K |
+| about 7% of the dues | current rate 7.0% (U.S., new franchisees) of monthly dues and annual fees; average 6.7% | 10-K |
+| must buy machines through Planet Fitness, replace every 5–9 years | "obligated to purchase fitness equipment from us or our required vendors for their new clubs and to replace this equipment approximately every five to nine years" | 10-K |
+| $310M, almost a quarter (41 / 35 / 23) | equipment $310.089M (23.4%), corporate clubs $546.097M (41.2%), franchise $467.958M (35.4%) of $1,324.144M | 10-K; SGB Media |
+Caveats: equipment sales cover new clubs as well as replacements (in the description). The bank statement is an example. Not used: the 300-person capacity (media figure, 2014), any share of members who never go (sources conflict and cite nothing), "60% of joins in Q1" (seen only in a machine summary of the call), segment profit.
+Also checked: EssilorLuxottica H1 2026 release (28 Jul 2026, AMF copy): https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/07/FCMKW114841_20260728.pdf

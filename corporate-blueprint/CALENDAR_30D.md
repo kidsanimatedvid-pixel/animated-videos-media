@@ -37,15 +37,17 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 22 | **Long-form #2** | Secrets | chosen from the best-performing Short of days 1–14 | | |
 | 22 | Short | Secrets | How Walmart really makes money: a third of profit is ads and fees (PRODUCED 19 Dec, scheduled 20 Dec 19:00) — swapped in for ASML | VERIFIED | cart that can't hold two things |
 | 22a | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 22: B2B, weaker for this audience so far) | VERIFIED | one machine, one supplier |
-| 23 | Short | Monopolies | EssilorLuxottica and your glasses | CANDIDATE | |
-| 24 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
-| 25 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
-| 26 | Short | Rise & fall | Kodak invented the digital camera | CANDIDATE | |
-| 27 | Short | Secrets | Why gift cards are free money | CANDIDATE | |
+| 23 | Short | Secrets | How Planet Fitness really makes money: dues, royalties and treadmills (PRODUCED 20 Dec, scheduled 21 Dec 19:00; E6 arm B) — swapped in for EssilorLuxottica | VERIFIED | 7,200 members, 2.8 sq ft each |
+| 24 | Short | Monopolies | Why glasses cost so much: EssilorLuxottica (moved from day 23) | NUANCE: "close to 20,000 stores" and EUR 28.5B (2025) are in its H1 2026 release; market share exists only as an analyst estimate (Freakonomics, Jul 2024) | one pair of glasses, one owner per part |
+| 25 | Short | Strategies | How Aldi sells so cheap, or Trader Joe's without sales (pick the one with primary data) | CANDIDATE | the quarter in the cart |
+| 26 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
+| 27 | Short | Secrets | Why gift cards are free money (made 24 Dec, public on Christmas Day) | CANDIDATE; must differ from CB013 | |
 | 28 | Short | Strategies | Ryanair profits on $20 tickets | CANDIDATE | |
 | 29 | **Long-form #3** | from data | | | |
-| 29 | Short | Monopolies | TSMC: the factory behind your phone | CANDIDATE | |
-| 30 | Short | Secrets | Luxury's destroyed goods and the 2026 EU ban | NUANCE | |
+| 29 | Short | Rise & fall | Kodak invented the digital camera | CANDIDATE | |
+| 30 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
+| 30a | Short | Monopolies | TSMC: the factory behind your phone (B2B; back to the backlog) | CANDIDATE | |
+| 30b | Short | Secrets | Luxury's destroyed goods and the 2026 EU ban (back to the backlog) | NUANCE | |
 
 The weekly review re-orders the second half based on what wins.
 
@@ -54,3 +56,5 @@ The weekly review re-orders the second half based on what wins.
 **Weekly review 6 Dec 2026:** familiar consumer brands with a price or everyday-object hook lead by far (Costco 88 engaged views; McDonald's 20; abstract B2B/history topics 1–10). Days 10–14 now front-load consumer brands (Red Bull, Coca-Cola, Zara, Hermès, IKEA); WeWork and Emirates move to days 15 and 18. Shorts 9–14 also run experiment E2 (length 38–44 s).
 
 **Weekly review 13 Dec 2026:** no new per-video numbers (vidIQ balance 25 < 30, so no paid calls until the 22 Dec reset); the last per-video data (7 Dec) still favours familiar consumer brands. Days 16–20 stay with consumer brands: Apple–Google (16, produced today), Nintendo (17), Emirates (18), Costco Kirkland (19) and Amazon AWS (20), both CANDIDATE and to be fact-checked before their slot. Nokia, duty-free, Rolex and BlackRock move to 21–21d. Shorts 16–21 run experiment E4 (hook form).
+
+**Weekly review 20 Dec 2026:** still no new per-video numbers (balance 25 < 30 until the 22 Dec reset). Days 23–30 re-ordered toward familiar consumer brands and the season: Planet Fitness before New Year, gift cards on Christmas Day. TSMC and the luxury-goods ban go back to the backlog. Day 30 is produced on 27 Dec: the next weekly review must write the next 30-day calendar. Pillar balance: 17 of 23 videos are Corporate Secrets (target 30%), 3 Rise and fall (target 25%), none from Hidden monopolies, Psychology or Future empires. The 27 Dec calendar should correct this unless the 22 Dec data clearly favours Corporate Secrets.

@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-20 (Sun) · CB023 · weekly review + production
+- vidIQ: balance 25 credits at the start (resets 22 Dec ~22:00 Jerusalem). Sunday allows up to 20 credits, but the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. A free daily-credits claim tool exists in vidIQ; it was not used because it is not in the task's list (ask the owner).
+- Analytics: channel 1,055 lifetime views (+48 since 19 Dec ~12:20 UTC; +319 in the week), 4 subs, 21 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB021 stay open until the 22 Dec reset.
+- Weekly review: see EXPERIMENTS.md and CALENDAR_30D.md (20 Dec). Pillars can't be ranked: of the 22 videos made before today, 16 are Corporate Secrets, 3 Strategies and 3 Rise and fall, and there is no per-video data since 7 Dec. New experiment E6 (open question).
+- Slot check (social_post_list + VIDEO_HISTORY): CB022 holds Sun 20 Dec 19:00; Mon 21 Dec is free.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 20 Dec (no paid call):
+  1. How Planet Fitness really makes money (I010, was a generic gym idea): 23/19/18/10/8/9 = **87**. Fresh: Q3 2026 results (5 Nov 2026), year-end recap (7 Dec 2026), New Year sign-up season; familiar US brand with a price. Premise VERIFIED in the 10-K. **Chosen.**
+  2. EssilorLuxottica and your glasses (I030, calendar day 23): 23/17/17/9/7/9 = 82 (fresh: H1 2026 release; the registration document could not be read here, and market share is only an analyst estimate) → day 24
+  3. ASML (I031): 22/17/17/8/7/9 = 80 (VERIFIED; B2B; no new check)
+  4. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  5. Why gift cards are free money (I027): 21/17/15/8/6/8 = 75 (seasonal; the sources found date from 2023) → day 27, public on Christmas Day
+- Two full renders: v2 changed only the last scene's kicker and calendar label, so they describe the viewer, not the company's gyms.
+- Final QC **86** (hook 18, story 18, animation 21, sound 9, originality 7, accuracy 8, technical 5). Length 42.9 s.
+- Title options: (1) How Planet Fitness Really Makes Money (Even If You Never Go) ✔ (2) How Planet Fitness Really Makes Money: $310M in Machines (3) Why Planet Fitness Has 7,200 Members Per Gym (4) Planet Fitness Sells Treadmills to Its Own Gyms (5) Why Planet Fitness Only Costs $15 a Month.
+- Delivered: videos/2026-12-20/cb-023-planet-fitness-machines.mp4 (commit a95595a); vidIQ upload fa51aa84-7b2d-49a4-b275-685dd6b388a5; post e22d58f9-8304-4fd8-bd72-10ebbe34eadb published to YouTube with publishAt Mon 21 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=DFpTFYT8VIA (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-19 (Sat) · CB022 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec). Saturday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent.
 - Analytics: channel 1,007 lifetime views (+56 since 18 Dec ~12:25 UTC), 4 subs, 20 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB021 stay open until the 22 Dec reset.
