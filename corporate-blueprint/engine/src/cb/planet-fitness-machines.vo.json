@@ -1,0 +1,661 @@
+{
+ "slug": "planet-fitness-machines",
+ "total": 42.26,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "The average Planet Fitness has about 7,200 members. If they all showed up at once, each would get less than three square feet.",
+   "start": 0.25,
+   "end": 7.681,
+   "words": [
+    {
+     "w": "The",
+     "s": 0.25,
+     "e": 0.33
+    },
+    {
+     "w": "average",
+     "s": 0.33,
+     "e": 0.67
+    },
+    {
+     "w": "Planet",
+     "s": 0.67,
+     "e": 1.11
+    },
+    {
+     "w": "Fitness",
+     "s": 1.11,
+     "e": 1.45
+    },
+    {
+     "w": "has",
+     "s": 1.45,
+     "e": 1.77
+    },
+    {
+     "w": "about",
+     "s": 1.77,
+     "e": 2.01
+    },
+    {
+     "w": "7,200",
+     "s": 2.01,
+     "e": 2.75
+    },
+    {
+     "w": "members.",
+     "s": 2.75,
+     "e": 3.37
+    },
+    {
+     "w": "If",
+     "s": 4.01,
+     "e": 4.13
+    },
+    {
+     "w": "they",
+     "s": 4.13,
+     "e": 4.27
+    },
+    {
+     "w": "all",
+     "s": 4.27,
+     "e": 4.47
+    },
+    {
+     "w": "showed",
+     "s": 4.47,
+     "e": 4.73
+    },
+    {
+     "w": "up",
+     "s": 4.73,
+     "e": 4.95
+    },
+    {
+     "w": "at",
+     "s": 4.95,
+     "e": 5.05
+    },
+    {
+     "w": "once,",
+     "s": 5.05,
+     "e": 5.37
+    },
+    {
+     "w": "each",
+     "s": 5.67,
+     "e": 5.81
+    },
+    {
+     "w": "would",
+     "s": 5.81,
+     "e": 6.01
+    },
+    {
+     "w": "get",
+     "s": 6.01,
+     "e": 6.17
+    },
+    {
+     "w": "less",
+     "s": 6.17,
+     "e": 6.41
+    },
+    {
+     "w": "than",
+     "s": 6.41,
+     "e": 6.67
+    },
+    {
+     "w": "three",
+     "s": 6.67,
+     "e": 6.93
+    },
+    {
+     "w": "square",
+     "s": 6.93,
+     "e": 7.17
+    },
+    {
+     "w": "feet.",
+     "s": 7.17,
+     "e": 7.57
+    }
+   ],
+   "heard": "The average planet fitness has about 7,200 members. If they all showed up at once, each would get less than three square feet.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "So how does it really make money?",
+   "start": 8.081,
+   "end": 9.787,
+   "words": [
+    {
+     "w": "So",
+     "s": 8.081,
+     "e": 8.221
+    },
+    {
+     "w": "how",
+     "s": 8.221,
+     "e": 8.401
+    },
+    {
+     "w": "does",
+     "s": 8.401,
+     "e": 8.581
+    },
+    {
+     "w": "it",
+     "s": 8.581,
+     "e": 8.701
+    },
+    {
+     "w": "really",
+     "s": 8.701,
+     "e": 9.001
+    },
+    {
+     "w": "make",
+     "s": 9.001,
+     "e": 9.321
+    },
+    {
+     "w": "money?",
+     "s": 9.321,
+     "e": 9.561
+    }
+   ],
+   "heard": "So how does it really make money?",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "First, a low price: $15 a month, against an industry average of $69.",
+   "start": 10.187,
+   "end": 15.243,
+   "words": [
+    {
+     "w": "First,",
+     "s": 10.187,
+     "e": 10.427
+    },
+    {
+     "w": "a",
+     "s": 10.667,
+     "e": 10.687
+    },
+    {
+     "w": "low",
+     "s": 10.687,
+     "e": 10.907
+    },
+    {
+     "w": "price:",
+     "s": 10.907,
+     "e": 11.307
+    },
+    {
+     "w": "$15",
+     "s": 11.707,
+     "e": 12.127
+    },
+    {
+     "w": "a",
+     "s": 12.127,
+     "e": 12.527
+    },
+    {
+     "w": "month,",
+     "s": 12.527,
+     "e": 12.847
+    },
+    {
+     "w": "against",
+     "s": 12.847,
+     "e": 13.207
+    },
+    {
+     "w": "an",
+     "s": 13.207,
+     "e": 13.447
+    },
+    {
+     "w": "industry",
+     "s": 13.447,
+     "e": 13.827
+    },
+    {
+     "w": "average",
+     "s": 13.827,
+     "e": 14.167
+    },
+    {
+     "w": "of",
+     "s": 14.167,
+     "e": 14.427
+    },
+    {
+     "w": "$69.",
+     "s": 14.427,
+     "e": 14.727
+    }
+   ],
+   "heard": "First, a low price, $15 a month against an industry average of 69.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "The company says some members don't come regularly. They still pay.",
+   "start": 15.643,
+   "end": 19.15,
+   "words": [
+    {
+     "w": "The",
+     "s": 15.643,
+     "e": 15.723
+    },
+    {
+     "w": "company",
+     "s": 15.723,
+     "e": 16.023
+    },
+    {
+     "w": "says",
+     "s": 16.023,
+     "e": 16.303
+    },
+    {
+     "w": "some",
+     "s": 16.303,
+     "e": 16.543
+    },
+    {
+     "w": "members",
+     "s": 16.543,
+     "e": 16.823
+    },
+    {
+     "w": "don't",
+     "s": 16.823,
+     "e": 17.183
+    },
+    {
+     "w": "come",
+     "s": 17.183,
+     "e": 17.323
+    },
+    {
+     "w": "regularly.",
+     "s": 17.323,
+     "e": 17.823
+    },
+    {
+     "w": "They",
+     "s": 18.303,
+     "e": 18.403
+    },
+    {
+     "w": "still",
+     "s": 18.403,
+     "e": 18.683
+    },
+    {
+     "w": "pay.",
+     "s": 18.683,
+     "e": 18.963
+    }
+   ],
+   "heard": "The company says some members don't come regularly. They still pay.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "But nine in ten clubs belong to franchise owners. They pay Planet Fitness about 7% of the dues.",
+   "start": 19.55,
+   "end": 25.714,
+   "words": [
+    {
+     "w": "But",
+     "s": 19.55,
+     "e": 19.65
+    },
+    {
+     "w": "nine",
+     "s": 19.65,
+     "e": 19.95
+    },
+    {
+     "w": "in",
+     "s": 19.95,
+     "e": 20.17
+    },
+    {
+     "w": "ten",
+     "s": 20.17,
+     "e": 20.41
+    },
+    {
+     "w": "clubs",
+     "s": 20.41,
+     "e": 20.77
+    },
+    {
+     "w": "belong",
+     "s": 20.77,
+     "e": 21.09
+    },
+    {
+     "w": "to",
+     "s": 21.09,
+     "e": 21.31
+    },
+    {
+     "w": "franchise",
+     "s": 21.31,
+     "e": 21.67
+    },
+    {
+     "w": "owners.",
+     "s": 21.67,
+     "e": 22.15
+    },
+    {
+     "w": "They",
+     "s": 22.71,
+     "e": 22.81
+    },
+    {
+     "w": "pay",
+     "s": 22.81,
+     "e": 23.01
+    },
+    {
+     "w": "Planet",
+     "s": 23.01,
+     "e": 23.41
+    },
+    {
+     "w": "Fitness",
+     "s": 23.41,
+     "e": 23.81
+    },
+    {
+     "w": "about",
+     "s": 23.81,
+     "e": 24.15
+    },
+    {
+     "w": "7%",
+     "s": 24.15,
+     "e": 24.97
+    },
+    {
+     "w": "of",
+     "s": 24.97,
+     "e": 25.13
+    },
+    {
+     "w": "the",
+     "s": 25.13,
+     "e": 25.21
+    },
+    {
+     "w": "dues.",
+     "s": 25.21,
+     "e": 25.43
+    }
+   ],
+   "heard": "but nine in 10 clubs belong to franchise owners. They pay Planet Fitness about 7% of the dues.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "And they have to buy their machines through Planet Fitness, then replace them every five to nine years.",
+   "start": 26.114,
+   "end": 31.588,
+   "words": [
+    {
+     "w": "And",
+     "s": 26.114,
+     "e": 26.194
+    },
+    {
+     "w": "they",
+     "s": 26.194,
+     "e": 26.294
+    },
+    {
+     "w": "have",
+     "s": 26.294,
+     "e": 26.494
+    },
+    {
+     "w": "to",
+     "s": 26.494,
+     "e": 26.614
+    },
+    {
+     "w": "buy",
+     "s": 26.614,
+     "e": 26.834
+    },
+    {
+     "w": "their",
+     "s": 26.834,
+     "e": 27.034
+    },
+    {
+     "w": "machines",
+     "s": 27.034,
+     "e": 27.534
+    },
+    {
+     "w": "through",
+     "s": 27.534,
+     "e": 27.794
+    },
+    {
+     "w": "Planet",
+     "s": 27.794,
+     "e": 28.174
+    },
+    {
+     "w": "Fitness,",
+     "s": 28.174,
+     "e": 28.654
+    },
+    {
+     "w": "then",
+     "s": 29.094,
+     "e": 29.254
+    },
+    {
+     "w": "replace",
+     "s": 29.254,
+     "e": 29.594
+    },
+    {
+     "w": "them",
+     "s": 29.594,
+     "e": 29.934
+    },
+    {
+     "w": "every",
+     "s": 29.934,
+     "e": 30.234
+    },
+    {
+     "w": "five",
+     "s": 30.234,
+     "e": 30.614
+    },
+    {
+     "w": "to",
+     "s": 30.614,
+     "e": 30.814
+    },
+    {
+     "w": "nine",
+     "s": 30.814,
+     "e": 31.054
+    },
+    {
+     "w": "years.",
+     "s": 31.054,
+     "e": 31.354
+    }
+   ],
+   "heard": "and they have to buy their machines through Planet Fitness, then replace them every five to nine years.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Last year, that was $310 million. Almost a quarter of its revenue.",
+   "start": 31.988,
+   "end": 36.851,
+   "words": [
+    {
+     "w": "Last",
+     "s": 31.988,
+     "e": 32.188
+    },
+    {
+     "w": "year,",
+     "s": 32.188,
+     "e": 32.488
+    },
+    {
+     "w": "that",
+     "s": 32.548,
+     "e": 32.668
+    },
+    {
+     "w": "was",
+     "s": 32.668,
+     "e": 32.828
+    },
+    {
+     "w": "$310",
+     "s": 32.828,
+     "e": 33.628
+    },
+    {
+     "w": "million.",
+     "s": 33.628,
+     "e": 34.228
+    },
+    {
+     "w": "Almost",
+     "s": 34.908,
+     "e": 35.428
+    },
+    {
+     "w": "a",
+     "s": 35.428,
+     "e": 35.688
+    },
+    {
+     "w": "quarter",
+     "s": 35.688,
+     "e": 35.968
+    },
+    {
+     "w": "of",
+     "s": 35.968,
+     "e": 36.168
+    },
+    {
+     "w": "its",
+     "s": 36.168,
+     "e": 36.288
+    },
+    {
+     "w": "revenue.",
+     "s": 36.288,
+     "e": 36.628
+    }
+   ],
+   "heard": "Last year, that was $310 million, almost a quarter of its revenue.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "So you can skip the gym all year. The treadmill still gets replaced.",
+   "start": 37.301,
+   "end": 41.056,
+   "words": [
+    {
+     "w": "So",
+     "s": 37.301,
+     "e": 37.401
+    },
+    {
+     "w": "you",
+     "s": 37.401,
+     "e": 37.521
+    },
+    {
+     "w": "can",
+     "s": 37.521,
+     "e": 37.641
+    },
+    {
+     "w": "skip",
+     "s": 37.641,
+     "e": 37.881
+    },
+    {
+     "w": "the",
+     "s": 37.881,
+     "e": 38.101
+    },
+    {
+     "w": "gym",
+     "s": 38.101,
+     "e": 38.401
+    },
+    {
+     "w": "all",
+     "s": 38.401,
+     "e": 38.661
+    },
+    {
+     "w": "year.",
+     "s": 38.661,
+     "e": 38.961
+    },
+    {
+     "w": "The",
+     "s": 39.321,
+     "e": 39.381
+    },
+    {
+     "w": "treadmill",
+     "s": 39.381,
+     "e": 39.701
+    },
+    {
+     "w": "still",
+     "s": 39.701,
+     "e": 39.981
+    },
+    {
+     "w": "gets",
+     "s": 39.981,
+     "e": 40.281
+    },
+    {
+     "w": "replaced.",
+     "s": 40.281,
+     "e": 40.661
+    }
+   ],
+   "heard": "so you can skip the gym all year. The treadmill still gets replaced.",
+   "matched": true
+  }
+ ]
+}
