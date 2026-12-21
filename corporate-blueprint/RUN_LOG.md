@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-21 (Mon) · CB024 · production
+- vidIQ: balance 25 credits at the start. Monday allows one paid call, but the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. vidiq_balance gives the reset as 22 Dec 19:59 UTC, after tomorrow's run, so the first paid call (top_videos from 28 Nov, closes E2 and E4) falls on Thu 24 Dec.
+- Analytics: channel 1,105 lifetime views (+50 since 20 Dec ~12:22 UTC), 4 subs, 22 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB023 stay open.
+- Slot check (social_post_list + VIDEO_HISTORY): CB023 holds Mon 21 Dec 19:00; Tue 22 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 21 Dec (no paid call):
+  1. Who owns Ray-Ban: EssilorLuxottica's lens, frame and shop (I030, calendar day 24): 23/18/17/10/7/9 = **84**. Fresh: FY2025 release (11 Feb 2026), H1 2026 release (28 Jul 2026, store table 19,686), Ray-Ban Meta coverage; first Hidden monopolies video (pillar balance). Premise reframed from market share (estimate only) to the three steps, all in the company's releases: VERIFIED. **Chosen.**
+  2. Why Hermès bags are hard to buy (I020): 23/17/17/8/8/10 = 83 (fresh FY2025 results, 12 Feb 2026; premise still NUANCE and contested)
+  3. ASML (I031): 22/17/17/8/7/9 = 80 (VERIFIED; B2B; no new check)
+  4. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  5. The decoy: why medium popcorn exists (I024): 22/16/18/7/6/8 = 77 (CANDIDATE; overlaps CB015 AMC popcorn)
+- Dropped from the script: EyeMed (eyemed.com does not state its owner; URD not readable here), any market share, the 7 million smart-glasses figure (secondary press only). "More than half from its own stores" was changed to "shops and websites" before recording, because Direct to Consumer includes e-commerce.
+- Stills round: no layout fixes needed except one label pulled in from the right margin. Two full renders: v2 added motion to the lens scene and overlapped the shop-to-grid transition. Final mix word for word.
+- Final QC **86** (hook 18, story 18, animation 20, sound 9, originality 7, accuracy 9, technical 5). Length 44.65 s (0.65 s over the E2 hold).
+- Title options: (1) Who Owns Ray-Ban? The €28.5B Eyewear Giant Explained ✔ (2) How EssilorLuxottica Really Makes Money: Lens, Frame, Shop (3) Ray-Ban, Varilux and Sunglass Hut Have the Same Owner (4) Why One Company Earns Three Times on Your Glasses (rejected: overclaims, many pairs don't) (5) The €28.5B Company Behind Ray-Ban and Sunglass Hut.
+- Delivered: videos/2026-12-21/cb-024-essilorluxottica-one-owner.mp4 (commit c6df870); vidIQ upload 4f1777bf-758d-4888-b6ee-f9591d4ab986; post ab7123eb-0231-47af-9dda-fc83ec5e9a24 published to YouTube with publishAt Tue 22 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=4vJ9eUE-_M8 (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-20 (Sun) · CB023 · weekly review + production
 - vidIQ: balance 25 credits at the start (resets 22 Dec ~22:00 Jerusalem). Sunday allows up to 20 credits, but the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. A free daily-credits claim tool exists in vidIQ; it was not used because it is not in the task's list (ask the owner).
 - Analytics: channel 1,055 lifetime views (+48 since 19 Dec ~12:20 UTC; +319 in the week), 4 subs, 21 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB021 stay open until the 22 Dec reset.

@@ -38,7 +38,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 22 | Short | Secrets | How Walmart really makes money: a third of profit is ads and fees (PRODUCED 19 Dec, scheduled 20 Dec 19:00) — swapped in for ASML | VERIFIED | cart that can't hold two things |
 | 22a | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 22: B2B, weaker for this audience so far) | VERIFIED | one machine, one supplier |
 | 23 | Short | Secrets | How Planet Fitness really makes money: dues, royalties and treadmills (PRODUCED 20 Dec, scheduled 21 Dec 19:00; E6 arm B) — swapped in for EssilorLuxottica | VERIFIED | 7,200 members, 2.8 sq ft each |
-| 24 | Short | Monopolies | Why glasses cost so much: EssilorLuxottica (moved from day 23) | NUANCE: "close to 20,000 stores" and EUR 28.5B (2025) are in its H1 2026 release; market share exists only as an analyst estimate (Freakonomics, Jul 2024) | one pair of glasses, one owner per part |
+| 24 | Short | Monopolies | Who owns Ray-Ban: EssilorLuxottica's lens, frame and shop (PRODUCED 21 Dec, scheduled 22 Dec 19:00; E6 arm A) | NUANCE: "close to 20,000 stores" and EUR 28.5B (2025) are in its H1 2026 release; market share exists only as an analyst estimate (Freakonomics, Jul 2024) | one pair of glasses, one owner per part |
 | 25 | Short | Strategies | How Aldi sells so cheap, or Trader Joe's without sales (pick the one with primary data) | CANDIDATE | the quarter in the cart |
 | 26 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
 | 27 | Short | Secrets | Why gift cards are free money (made 24 Dec, public on Christmas Day) | CANDIDATE; must differ from CB013 | |
