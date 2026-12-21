@@ -1,0 +1,51 @@
+{
+"slug": "essilorluxottica-one-owner",
+"voice": "mix",
+"speed": 1.1,
+"gap": 0.3,
+"lines": [
+{
+"id": "L1",
+"text": "Ray-Ban sunglasses, Varilux lenses, and the Sunglass Hut that sells them: three names, one owner.",
+"spoken": "Ray-Ban sunglasses, Varilux lenses, and the Sunglass Hut that sells them. Three names, one owner.",
+"pauseAfter": 0.4
+},
+{
+"id": "L2",
+"text": "It's called EssilorLuxottica. Step one: the lens, supplied to 300,000 eye-care professionals.",
+"spoken": "It's called Essilor Luxottica. Step one: the lens, supplied to three hundred thousand eye-care professionals.",
+"pauseAfter": 0.4
+},
+{
+"id": "L3",
+"text": "Step two: the frame. Ray-Ban and Oakley are its own, and it makes Prada and Chanel frames under license.",
+"pauseAfter": 0.4
+},
+{
+"id": "L4",
+"text": "Step three: the shop. LensCrafters, Sunglass Hut, almost 20,000 stores.",
+"spoken": "Step three: the shop. LensCrafters, Sunglass Hut, almost twenty thousand stores.",
+"pauseAfter": 0.4
+},
+{
+"id": "L5",
+"text": "So one pair of glasses can pay the same company three times.",
+"pauseAfter": 0.4
+},
+{
+"id": "L6",
+"text": "In 2025, that added up to €28.5 billion. More than half came from its own shops and websites.",
+"spoken": "In twenty twenty-five, that added up to twenty-eight and a half billion euros. More than half came from its own shops and websites.",
+"pauseAfter": 0.4
+},
+{
+"id": "L7",
+"text": "Even Meta's AI glasses carry its Ray-Ban name.",
+"pauseAfter": 0.4
+},
+{
+"id": "L8",
+"text": "So the choice between brands and shops may be smaller than it looks."
+}
+]
+}
