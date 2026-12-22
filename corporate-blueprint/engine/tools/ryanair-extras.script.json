@@ -1,0 +1,57 @@
+{
+"slug": "ryanair-extras",
+"voice": "mix",
+"speed": 1.1,
+"gap": 0.3,
+"lines": [
+{
+"id": "L1",
+"text": "The average Ryanair fare doesn't cover the average cost of flying you.",
+"pauseAfter": 0.4
+},
+{
+"id": "L2",
+"text": "Last year: about \u20ac51 in, \u20ac63 out, per passenger.",
+"spoken": "Last year: about fifty-one euros in, sixty-three out, per passenger.",
+"pauseAfter": 0.4
+},
+{
+"id": "L3",
+"text": "So how does it make any money?",
+"pauseAfter": 0.45
+},
+{
+"id": "L4",
+"text": "First, it keeps costs down: mainly one kind of plane, turned around in 25 minutes.",
+"spoken": "First, it keeps costs down: mainly one kind of plane, turned around in twenty-five minutes.",
+"pauseAfter": 0.4
+},
+{
+"id": "L5",
+"text": "It prices seats to fill planes. Last year it needed 80% full to break even, and it filled 94%.",
+"spoken": "It prices seats to fill planes. Last year it needed eighty percent full to break even, and it filled ninety-four.",
+"pauseAfter": 0.4
+},
+{
+"id": "L6",
+"text": "Then it sells everything the fare leaves out. A seat you choose. Priority boarding. A bigger bag. A rental car. Insurance.",
+"pauseAfter": 0.4
+},
+{
+"id": "L7",
+"text": "Those extras averaged \u20ac24 a passenger.",
+"spoken": "Those extras averaged twenty-four euros a passenger.",
+"pauseAfter": 0.4
+},
+{
+"id": "L8",
+"text": "Fare plus extras, about \u20ac75. Minus the cost, about \u20ac11 left on every passenger.",
+"spoken": "Fare plus extras, about seventy-five euros. Minus the cost, about eleven euros left on every passenger.",
+"pauseAfter": 0.45
+},
+{
+"id": "L9",
+"text": "The fare fills the plane. The extras make the money."
+}
+]
+}

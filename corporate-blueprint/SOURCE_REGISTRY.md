@@ -363,3 +363,19 @@ Primary: EssilorLuxottica Q4/FY2025 results release, 11 Feb 2026 (company site, 
 | Meta's AI glasses carry its Ray-Ban name | "Ray-Ban Meta, the #1 selling AI glasses in the world", multiyear partnership with Meta | H1 2026 release |
 | one pair can pay the same company three times | interpretation (labelled "OUR READING" on screen): a pair can combine a group lens, a group frame and a group store; many pairs do not | ours |
 Caveats: no market share is claimed (only analyst estimates exist). EyeMed (vision insurance) left out: eyemed.com does not state its ownership, and the URD could not be read. The 7 million smart-glasses figure appears only in secondary press, so it is not on screen. "Varilux" is an Essilor lens brand; prescription lenses in a Ray-Ban frame can come from other makers, so the hook names the three brands separately.
+
+## CB025 · ryanair-extras · "The fare fills the plane, the extras make the money" (checked 22 Dec 2026)
+Primary: Ryanair Holdings plc Annual Report 2026 (year to 31 Mar 2026), served to the shell: https://investor.ryanair.com/wp-content/uploads/2026/06/Ryanair-2026-Annual-Report.pdf · FY26 results release, 18 May 2026: https://investor.ryanair.com/wp-content/uploads/2026/05/FY26-Ryanair-Results.pdf (same text: https://corporate.ryanair.com/news/ryanair-2025-26-pat-rises-40-to-e2-26bn-pre-except-traffic-grows-4-to-208m-despite-boeing-delays/). Second source: Travelextra, 18 May 2026, "Average fare €50.60, ancillary revenue €24 per passenger": https://www.travelextra.ie/ryanair-reprots-profit-rise-of-40pc/
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| average fare below average cost per passenger | Average Booked Passenger Fare €50.66; Cost Per Booked Passenger €63.21 (FY26) | AR 2026, Item 5 operating data table (company data, "not audited") |
+| −€12.55 a seat before extras | 63.21 − 50.66 | our arithmetic |
+| mainly one kind of plane | "Ryanair currently operates mainly Boeing 737s. The operation of primarily a single aircraft type enables Ryanair to limit the costs…" | AR 2026, Item 4 |
+| turned around in 25 minutes | "our 25-minute turnarounds" | AR 2026, CEO letter |
+| prices seats to fill planes | "'load factor active – yield passive' strategy whereby seats are priced to ensure that high load factor targets are achieved" | AR 2026, Item 4 |
+| break-even at 80% full, filled 94% | Break-even Load Factor 80% (FY26); Booked Passenger Load Factor 94% | AR 2026 operating data; results release table |
+| extras: seat, priority boarding, bag, rental car, insurance | "priority boarding, reserved seats, car hire, travel insurance, airport transfers, room reservations … excess baggage charges and other fees" | AR 2026, revenue note |
+| extras averaged €24 a passenger (€23.94); €4.99bn a year | Ancillary Rev. per Booked Passenger €23.94; "Ancillary revenue rose 6% to €4.99bn (€24 per pax)" | AR 2026; FY26 release; Travelextra |
+| fare + extras ≈ €75 (€74.60) | Total Rev. per Booked Passenger €74.60 | AR 2026 operating data |
+| about €11 left per passenger (€11.39) | 74.60 − 63.21; labelled "OUR ARITHMETIC", before tax and finance (PAT pre-exceptional €2.26bn ÷ 208.4m ≈ €10.84) | our arithmetic |
+Caveats: per-passenger figures are averages over all booked passengers; individual fares vary widely. No sale-fare price (e.g. "under €20") is claimed. The H1 FY27 release (Nov 2026) could not be downloaded (403), so the full-year FY26 figures are the latest annual ones used. The seat map on screen is illustrative (102 seats, not a real cabin).
