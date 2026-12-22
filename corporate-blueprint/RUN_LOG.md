@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-22 (Tue) · CB025 · production
+- vidIQ: balance 25 credits at the start (resets 22 Dec 19:59 UTC, after this run). Tuesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. First paid call stays Thu 24 Dec (top_videos from 28 Nov, closes E2 and E4).
+- Analytics: channel 1,159 lifetime views (+54 since 21 Dec ~12:25 UTC), 4 subs, 23 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB024 stay open.
+- Slot check (social_post_list + VIDEO_HISTORY): CB024 holds Tue 22 Dec 19:00; Wed 23 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 22 Dec + Ryanair AR 2026 (no paid call):
+  1. How Ryanair makes money: the fare is below the cost (I069): 23/17/18/10/8/8 = **84**. Fresh: AR 2026 (Jun 2026) per-passenger table (fare €50.66, extras €23.94, cost €63.21, break-even LF 80%); FY26 release 18 May 2026; H1 FY27 results Nov 2026 in the news. Premise VERIFIED from the company's own table. Strategies pillar (balance). **Chosen.**
+  2. Why Hermès bags are hard to buy (I020): 23/17/17/8/8/10 = 83 (NUANCE, contested; no new primary data)
+  3. ASML (I031): 22/17/17/8/7/9 = 80 (VERIFIED; B2B)
+  4. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  5. How Aldi sells so cheap (I061, calendar day 25): 21/18/17/6/6/8 = 76 (private company; only aldi.us FAQ claims and listicles found; heavily covered) → back to the backlog until a primary figure is found
+- Kokoro fixes before the final take: 'it sold' heard 'it's sold' (→ 'it filled'), 'sells what the fare' heard 'with the fare' (→ 'sells everything the fare'), 'a hire car' heard 'a higher car' (→ 'a rental car'). Fallback lines L2, L7, L8 retimed by hand from small.en word times.
+- Stills round: S1 bars enlarged and numbers moved inside them (arrows overlapped labels); '?' moved above a lower route arc; planes and clock moved down off the label; seat-map counter replaced by fixed 80% / 94% with a gauge; extras icons put in one row; €23.94 and €11.39 resized inside x ≤ 940. One full render.
+- Final QC **87** (hook 18, story 18, animation 20, sound 9, originality 8, accuracy 9, technical 5). Length 44.97 s (~1 s over the E2 hold).
+- Title options: (1) How Ryanair Really Makes Money on a €51 Fare ✔ (2) How Ryanair Makes Money When the Fare Doesn't Cover the Cost (3) Why Ryanair's Average Fare Is Below Its Cost (4) How Ryanair Really Makes Money (It's Not the Fare) (rejected: fares are 68% of revenue) (5) Ryanair's €24 Extras: How a Cheap Fare Turns a Profit.
+- Delivered: videos/2026-12-22/cb-025-ryanair-extras.mp4 (commit a4e9d86); vidIQ upload 77169814-b166-4d0c-a420-fa8299f5ab6d; post a49f7421-d00e-4094-9aad-3230d5f0d25c published to YouTube with publishAt Wed 23 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=2UXmiB3OzIc (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-21 (Mon) · CB024 · production
 - vidIQ: balance 25 credits at the start. Monday allows one paid call, but the balance is below 30: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. vidiq_balance gives the reset as 22 Dec 19:59 UTC, after tomorrow's run, so the first paid call (top_videos from 28 Nov, closes E2 and E4) falls on Thu 24 Dec.
 - Analytics: channel 1,105 lifetime views (+50 since 20 Dec ~12:22 UTC), 4 subs, 22 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB023 stay open.

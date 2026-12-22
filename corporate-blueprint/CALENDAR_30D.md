@@ -39,10 +39,11 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 22a | Short | Monopolies | ASML: the machine every chipmaker needs (moved from day 22: B2B, weaker for this audience so far) | VERIFIED | one machine, one supplier |
 | 23 | Short | Secrets | How Planet Fitness really makes money: dues, royalties and treadmills (PRODUCED 20 Dec, scheduled 21 Dec 19:00; E6 arm B) — swapped in for EssilorLuxottica | VERIFIED | 7,200 members, 2.8 sq ft each |
 | 24 | Short | Monopolies | Who owns Ray-Ban: EssilorLuxottica's lens, frame and shop (PRODUCED 21 Dec, scheduled 22 Dec 19:00; E6 arm A) | NUANCE: "close to 20,000 stores" and EUR 28.5B (2025) are in its H1 2026 release; market share exists only as an analyst estimate (Freakonomics, Jul 2024) | one pair of glasses, one owner per part |
-| 25 | Short | Strategies | How Aldi sells so cheap, or Trader Joe's without sales (pick the one with primary data) | CANDIDATE | the quarter in the cart |
+| 25 | Short | Strategies | How Ryanair really makes money on a €51 fare (PRODUCED 22 Dec, scheduled 23 Dec 19:00; E6 arm B) — swapped in for Aldi | VERIFIED | fare €50.66 vs cost €63.21 per passenger |
+| 25a | Short | Strategies | How Aldi sells so cheap, or Trader Joe's without sales (passed over 22 Dec: private, no primary figure found; back to the backlog) | CANDIDATE | the quarter in the cart |
 | 26 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
 | 27 | Short | Secrets | Why gift cards are free money (made 24 Dec, public on Christmas Day) | CANDIDATE; must differ from CB013 | |
-| 28 | Short | Strategies | Ryanair profits on $20 tickets | CANDIDATE | |
+| 28 | Short | Strategies | Ryanair profits on $20 tickets (produced early as day 25; pick another Strategies topic) | — | |
 | 29 | **Long-form #3** | from data | | | |
 | 29 | Short | Rise & fall | Kodak invented the digital camera | CANDIDATE | |
 | 30 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
