@@ -41,11 +41,12 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 24 | Short | Monopolies | Who owns Ray-Ban: EssilorLuxottica's lens, frame and shop (PRODUCED 21 Dec, scheduled 22 Dec 19:00; E6 arm A) | NUANCE: "close to 20,000 stores" and EUR 28.5B (2025) are in its H1 2026 release; market share exists only as an analyst estimate (Freakonomics, Jul 2024) | one pair of glasses, one owner per part |
 | 25 | Short | Strategies | How Ryanair really makes money on a €51 fare (PRODUCED 22 Dec, scheduled 23 Dec 19:00; E6 arm B) — swapped in for Aldi | VERIFIED | fare €50.66 vs cost €63.21 per passenger |
 | 25a | Short | Strategies | How Aldi sells so cheap, or Trader Joe's without sales (passed over 22 Dec: private, no primary figure found; back to the backlog) | CANDIDATE | the quarter in the cart |
-| 26 | Short | Psychology | The decoy: why medium popcorn exists | CANDIDATE | |
+| 26 | Short | Rise & fall | Kodak was #1 in digital cameras and still went bankrupt (PRODUCED 23 Dec, scheduled 24 Dec 19:00; E6 arm A) — swapped in for the decoy | VERIFIED | #1 camera, −$131M on its screen |
+| 26a | Short | Psychology | The decoy: why medium popcorn exists (passed over 23 Dec: no primary source that any chain uses medium as a decoy; Ariely data disputed; back to the backlog) | CANDIDATE | |
 | 27 | Short | Secrets | Why gift cards are free money (made 24 Dec, public on Christmas Day) | CANDIDATE; must differ from CB013 | |
 | 28 | Short | Strategies | Ryanair profits on $20 tickets (produced early as day 25; pick another Strategies topic) | — | |
 | 29 | **Long-form #3** | from data | | | |
-| 29 | Short | Rise & fall | Kodak invented the digital camera | CANDIDATE | |
+| 29 | Short | Rise & fall | Kodak invented the digital camera (produced early as day 26; pick another Rise & fall topic) | — | |
 | 30 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
 | 30a | Short | Monopolies | TSMC: the factory behind your phone (B2B; back to the backlog) | CANDIDATE | |
 | 30b | Short | Secrets | Luxury's destroyed goods and the 2026 EU ban (back to the backlog) | NUANCE | |

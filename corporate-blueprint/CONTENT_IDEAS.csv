@@ -20,7 +20,7 @@ I026,How Starbucks Uses Its App Like a Bank,CS,22,16,16,11,6,9,80,VERIFIED,"PROD
 I029,How Ticketmaster Became So Powerful,HM,22,18,16,8,8,8,80,CANDIDATE,DOJ suit 2024; contested — careful
 I031,ASML: The Machine Every Chipmaker Needs,HM,22,17,17,8,7,9,80,VERIFIED,only EUV maker; €32.7B 2025 sales
 I038,How Nokia Lost the Phone Wars,RF,22,18,17,6,8,9,80,NUANCE,"not bankrupt; Symbian/ecosystem, not 'ignored iPhone'"
-I043,The Fall of Kodak (Who Invented the Digital Camera),RF,23,18,17,5,8,9,80,CANDIDATE,Sasson 1975 prototype
+I043,The Fall of Kodak (Who Invented the Digital Camera),RF,23,18,18,7,9,9,84,VERIFIED,"PRODUCED #026 (23 Dec 2026). Angle: Kodak won digital (No. 1 U.S. 2004-05, IDC 24.9%) but consumer digital lost $131M in 2005 while film earned $540M (10-K FY2006); Sasson 1975"
 I071,How Ferrari Really Makes Money: Fewer Cars More Profit,BS,23,18,19,8,7,9,84,VERIFIED,"PRODUCED #018 (15 Dec 2026). FY2025: 13,640 cars (−112), EBIT €2.11B (+12%); Q3 2026 personalizations >21% of cars and spare parts revenue; order book into 2028"
 I077,The Business of Weight-Loss Drugs (Novo vs Lilly),FE,22,18,15,8,7,10,80,CANDIDATE,health topic — advertiser-safe framing
 I079,Why Luxury Brands Destroyed Unsold Goods (and Why the EU Banned It),CS,22,16,17,9,8,8,80,NUANCE,EU ban from 19 Jul 2026 — tell it as history + new law
@@ -28,7 +28,7 @@ I010,How Planet Fitness Really Makes Money (Even If You Never Go),CS,23,19,18,10
 I015,Why Uber Lost Money for 14 Years,CS,21,17,16,9,7,9,79,CANDIDATE,first annual operating profit 2023
 I017,How Apple Earns From Google Search on iPhone,CS,24,19,18,9,7,9,86,VERIFIED,"PRODUCED #016 (13 Dec 2026). D.D.C. Mem. Op. 5 Aug 2024 ¶299: 2022 payment est. $20B; 2020 = 17.5% of Apple operating profit; ¶296 ~95% of iPhone searches; remedies 2 Sept 2025 let payments continue, no exclusivity"
 I021,Why IKEA Stores Are Mazes,BP,22,17,19,7,6,8,79,NUANCE,60% unplanned claim unpublished; shortcuts exist
-I024,The Decoy Effect: Why Medium Popcorn Exists,BP,22,16,18,9,6,8,79,CANDIDATE,Ariely Economist subscription study
+I024,The Decoy Effect: Why Medium Popcorn Exists,BP,22,16,18,9,6,8,79,CANDIDATE,"Ariely Economist subscription study. 23 Dec 2026: no primary source that any chain sizes popcorn as a decoy; Ariely data is disputed; overlaps CB015. Needs a named company with a documented decoy before use"
 I032,TSMC: The Factory Behind Your Phone,HM,21,18,17,7,7,9,79,CANDIDATE,
 I040,The Rise and Fall of WeWork,RF,22,18,16,6,8,9,79,VERIFIED,long leases vs short memberships; still operates
 I053,Why Boeing Lost Its Engineering Culture,RF,21,18,16,6,9,9,79,CANDIDATE,sensitive; strictly sourced

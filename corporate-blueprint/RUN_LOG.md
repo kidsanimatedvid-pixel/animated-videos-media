@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-23 (Wed) · CB026 · production
+- vidIQ: balance 150 credits at the start (reset 22 Dec; next 22 Jan 2027). Wednesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. First paid call: Thu 24 Dec top_videos (closes E2/E4 and gives E6 its first numbers).
+- Analytics: channel 1,216 lifetime views (+57 since 22 Dec ~12:35 UTC), 4 subs, 24 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB025 stay open until tomorrow's call.
+- Slot check (social_post_list + VIDEO_HISTORY): CB025 holds Wed 23 Dec 19:00; Thu 24 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 23 Dec + Kodak 10-K FY2006 via the fetch agent (no paid call):
+  1. Kodak was #1 in digital cameras and still went bankrupt (I043): 23/18/18/7/9/9 = **84**. Fresh: IDC 2004–05 U.S. No. 1 (21.9%, 24.9%); 10-K FY2006 segment table (CDG −$131M vs FPG +$540M in 2005, margins 18.6% vs 30.6%); Kodak 2012 releases. Rise and fall is 3 of 25 videos (target 25%). **Chosen.**
+  2. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  3. How Duolingo turned guilt into growth (I094): 22/17/17/9/7/8 = 80 (Q3 2026 8-K exists on SEC; investor PDFs refuse the shell; not fact-checked today)
+  4. Why Uber lost money for 14 years (I015): 21/17/16/9/7/9 = 79 (CANDIDATE)
+  5. The decoy: why medium popcorn exists (I024, calendar day 26): 22/16/18/7/6/8 = 77 → premise not verifiable (no source that any chain sizes popcorn as a decoy; Ariely data disputed; overlaps CB015) → back to the backlog
+- Dropped from the script: 'Kodak buried/ignored the invention' (only Sasson's recollection), 2004 segment numbers (machine summary only), a 'first digital camera' claim, prototype weight and 23-second recording time (not in the sources read).
+- Stills round: −$131M shrunk to fit the camera screen; margin bars rescaled so labels clear them; hook rivals and share bar moved to start at 0.8 s and the 3.7 s mark; finale coins and labels enlarged. Two full renders (v2 for the hook timing). Final mix word for word (small.en).
+- Final QC **87** (hook 18, story 18, animation 20, sound 9, originality 8, accuracy 9, technical 5). Length 45.33 s (1.3 s over the E2 hold).
+- Title options: (1) Kodak Was #1 in Digital Cameras. Why Did It Go Bankrupt? ✔ (2) Why Kodak Went Bankrupt After Winning Digital Cameras (3) Kodak Didn't Miss Digital. It Won — and Lost Money (4) How Kodak Won the Digital Camera Race and Still Failed (5) Why Kodak Failed: It Won a Race That Paid Less. (1) keeps the search phrase and states only checked facts; (2), (4), (5) imply a single cause.
+- Delivered: videos/2026-12-23/cb-026-kodak-won-digital.mp4 (commit 022efd8); vidIQ upload dcc08591-734a-448d-8352-2ee9de78ab0c; post a16f9a60-9bf4-4e8d-bcd3-396fae1829ca published to YouTube with publishAt Thu 24 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=_po0Qc1g6JY (private until then).
+
 ## 2026-12-22 (Tue) · CB025 · production
 - vidIQ: balance 25 credits at the start (resets 22 Dec 19:59 UTC, after this run). Tuesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. First paid call stays Thu 24 Dec (top_videos from 28 Nov, closes E2 and E4).
 - Analytics: channel 1,159 lifetime views (+54 since 21 Dec ~12:25 UTC), 4 subs, 23 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB024 stay open.
