@@ -1,0 +1,52 @@
+{
+"slug": "kodak-won-digital",
+"voice": "mix",
+"speed": 1.1,
+"gap": 0.3,
+"lines": [
+{
+"id": "L1",
+"text": "In 2005, Kodak sold more digital cameras in America than anyone. And its digital business lost money.",
+"spoken": "In two thousand five, Kodak sold more digital cameras in America than anyone. And its digital business lost money.",
+"pauseAfter": 0.35
+},
+{
+"id": "L2",
+"text": "Kodak didn't miss digital. One of its engineers built a digital camera in 1975.",
+"spoken": "Kodak didn't miss digital. One of its engineers built a digital camera in nineteen seventy-five.",
+"pauseAfter": 0.35
+},
+{
+"id": "L3",
+"text": "The trouble was the money. Film, you bought again and again: every roll, every print.",
+"pauseAfter": 0.35
+},
+{
+"id": "L4",
+"text": "A camera, you bought once, in a crowded market, at a thinner margin.",
+"pauseAfter": 0.35
+},
+{
+"id": "L5",
+"text": "That year, film and photo printing earned $540 million. Consumer digital lost $131 million.",
+"spoken": "That year, film and photo printing earned five hundred and forty million dollars. Consumer digital lost a hundred and thirty-one million.",
+"pauseAfter": 0.35
+},
+{
+"id": "L6",
+"text": "And film sales fell from $7 billion to $4 billion in two years.",
+"spoken": "And film sales fell from seven billion dollars to four billion in two years.",
+"pauseAfter": 0.35
+},
+{
+"id": "L7",
+"text": "In 2012, Kodak filed for bankruptcy, and stopped making its own cameras.",
+"spoken": "In twenty twelve, Kodak filed for bankruptcy, and stopped making its own cameras.",
+"pauseAfter": 0.4
+},
+{
+"id": "L8",
+"text": "Kodak didn't lose the race to digital. It won a race that paid less."
+}
+]
+}

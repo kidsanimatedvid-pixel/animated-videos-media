@@ -1,0 +1,646 @@
+{
+ "slug": "kodak-won-digital",
+ "total": 45.12,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In 2005, Kodak sold more digital cameras in America than anyone. And its digital business lost money.",
+   "start": 0.25,
+   "end": 7.075,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.25,
+     "e": 0.35
+    },
+    {
+     "w": "2005,",
+     "s": 0.35,
+     "e": 1.15
+    },
+    {
+     "w": "Kodak",
+     "s": 1.47,
+     "e": 1.91
+    },
+    {
+     "w": "sold",
+     "s": 1.91,
+     "e": 2.17
+    },
+    {
+     "w": "more",
+     "s": 2.17,
+     "e": 2.43
+    },
+    {
+     "w": "digital",
+     "s": 2.43,
+     "e": 2.75
+    },
+    {
+     "w": "cameras",
+     "s": 2.75,
+     "e": 3.23
+    },
+    {
+     "w": "in",
+     "s": 3.23,
+     "e": 3.47
+    },
+    {
+     "w": "America",
+     "s": 3.47,
+     "e": 3.81
+    },
+    {
+     "w": "than",
+     "s": 3.81,
+     "e": 4.17
+    },
+    {
+     "w": "anyone.",
+     "s": 4.17,
+     "e": 4.59
+    },
+    {
+     "w": "And",
+     "s": 5.13,
+     "e": 5.31
+    },
+    {
+     "w": "its",
+     "s": 5.31,
+     "e": 5.45
+    },
+    {
+     "w": "digital",
+     "s": 5.45,
+     "e": 5.77
+    },
+    {
+     "w": "business",
+     "s": 5.77,
+     "e": 6.21
+    },
+    {
+     "w": "lost",
+     "s": 6.21,
+     "e": 6.57
+    },
+    {
+     "w": "money.",
+     "s": 6.57,
+     "e": 6.93
+    }
+   ],
+   "heard": "In 2005, Codex sold more digital cameras in America than anyone, and its digital business lost money.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Kodak didn't miss digital. One of its engineers built a digital camera in 1975.",
+   "start": 7.425,
+   "end": 13.047,
+   "words": [
+    {
+     "w": "Kodak",
+     "s": 7.425,
+     "e": 7.905
+    },
+    {
+     "w": "didn't",
+     "s": 7.905,
+     "e": 8.245
+    },
+    {
+     "w": "miss",
+     "s": 8.245,
+     "e": 8.425
+    },
+    {
+     "w": "digital.",
+     "s": 8.425,
+     "e": 8.885
+    },
+    {
+     "w": "One",
+     "s": 9.425,
+     "e": 9.545
+    },
+    {
+     "w": "of",
+     "s": 9.545,
+     "e": 9.625
+    },
+    {
+     "w": "its",
+     "s": 9.625,
+     "e": 9.765
+    },
+    {
+     "w": "engineers",
+     "s": 9.765,
+     "e": 10.205
+    },
+    {
+     "w": "built",
+     "s": 10.205,
+     "e": 10.565
+    },
+    {
+     "w": "a",
+     "s": 10.565,
+     "e": 10.725
+    },
+    {
+     "w": "digital",
+     "s": 10.725,
+     "e": 11.025
+    },
+    {
+     "w": "camera",
+     "s": 11.025,
+     "e": 11.505
+    },
+    {
+     "w": "in",
+     "s": 11.505,
+     "e": 11.725
+    },
+    {
+     "w": "1975.",
+     "s": 11.725,
+     "e": 12.245
+    }
+   ],
+   "heard": "Kodak didn't miss digital. One of its engineers built a digital camera in 1975.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "The trouble was the money. Film, you bought again and again: every roll, every print.",
+   "start": 13.397,
+   "end": 17.946,
+   "words": [
+    {
+     "w": "The",
+     "s": 13.397,
+     "e": 13.457
+    },
+    {
+     "w": "trouble",
+     "s": 13.457,
+     "e": 13.697
+    },
+    {
+     "w": "was",
+     "s": 13.697,
+     "e": 13.957
+    },
+    {
+     "w": "the",
+     "s": 13.957,
+     "e": 14.097
+    },
+    {
+     "w": "money.",
+     "s": 14.097,
+     "e": 14.317
+    },
+    {
+     "w": "Film,",
+     "s": 14.737,
+     "e": 15.037
+    },
+    {
+     "w": "you",
+     "s": 15.037,
+     "e": 15.277
+    },
+    {
+     "w": "bought",
+     "s": 15.277,
+     "e": 15.497
+    },
+    {
+     "w": "again",
+     "s": 15.497,
+     "e": 15.797
+    },
+    {
+     "w": "and",
+     "s": 15.797,
+     "e": 15.997
+    },
+    {
+     "w": "again:",
+     "s": 15.997,
+     "e": 16.277
+    },
+    {
+     "w": "every",
+     "s": 16.557,
+     "e": 16.777
+    },
+    {
+     "w": "roll,",
+     "s": 16.777,
+     "e": 17.057
+    },
+    {
+     "w": "every",
+     "s": 17.237,
+     "e": 17.437
+    },
+    {
+     "w": "print.",
+     "s": 17.437,
+     "e": 17.717
+    }
+   ],
+   "heard": "The trouble was the money, film you bought again and again, every roll, every print.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "A camera, you bought once, in a crowded market, at a thinner margin.",
+   "start": 18.296,
+   "end": 21.82,
+   "words": [
+    {
+     "w": "A",
+     "s": 18.296,
+     "e": 18.376
+    },
+    {
+     "w": "camera,",
+     "s": 18.376,
+     "e": 18.736
+    },
+    {
+     "w": "you",
+     "s": 18.736,
+     "e": 18.936
+    },
+    {
+     "w": "bought",
+     "s": 18.936,
+     "e": 19.156
+    },
+    {
+     "w": "once,",
+     "s": 19.156,
+     "e": 19.496
+    },
+    {
+     "w": "in",
+     "s": 19.496,
+     "e": 19.716
+    },
+    {
+     "w": "a",
+     "s": 19.716,
+     "e": 19.796
+    },
+    {
+     "w": "crowded",
+     "s": 19.796,
+     "e": 20.096
+    },
+    {
+     "w": "market,",
+     "s": 20.096,
+     "e": 20.576
+    },
+    {
+     "w": "at",
+     "s": 20.576,
+     "e": 20.896
+    },
+    {
+     "w": "a",
+     "s": 20.896,
+     "e": 20.976
+    },
+    {
+     "w": "thinner",
+     "s": 20.976,
+     "e": 21.176
+    },
+    {
+     "w": "margin.",
+     "s": 21.176,
+     "e": 21.596
+    }
+   ],
+   "heard": "A camera you bought once in a crowded market at a thinner margin.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "That year, film and photo printing earned $540 million. Consumer digital lost $131 million.",
+   "start": 22.17,
+   "end": 29.672,
+   "words": [
+    {
+     "w": "That",
+     "s": 22.17,
+     "e": 22.29
+    },
+    {
+     "w": "year,",
+     "s": 22.29,
+     "e": 22.51
+    },
+    {
+     "w": "film",
+     "s": 22.69,
+     "e": 22.89
+    },
+    {
+     "w": "and",
+     "s": 22.89,
+     "e": 23.05
+    },
+    {
+     "w": "photo",
+     "s": 23.05,
+     "e": 23.31
+    },
+    {
+     "w": "printing",
+     "s": 23.31,
+     "e": 23.75
+    },
+    {
+     "w": "earned",
+     "s": 23.75,
+     "e": 24.17
+    },
+    {
+     "w": "$540",
+     "s": 24.17,
+     "e": 25.29
+    },
+    {
+     "w": "million.",
+     "s": 25.29,
+     "e": 25.63
+    },
+    {
+     "w": "Consumer",
+     "s": 26.41,
+     "e": 27.09
+    },
+    {
+     "w": "digital",
+     "s": 27.09,
+     "e": 27.57
+    },
+    {
+     "w": "lost",
+     "s": 27.57,
+     "e": 27.99
+    },
+    {
+     "w": "$131",
+     "s": 27.99,
+     "e": 29.17
+    },
+    {
+     "w": "million.",
+     "s": 29.17,
+     "e": 29.51
+    }
+   ],
+   "heard": "That year, film and photo printing earned $540 million. Consumer digital lost $131 million.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "And film sales fell from $7 billion to $4 billion in two years.",
+   "start": 30.022,
+   "end": 34.559,
+   "words": [
+    {
+     "w": "And",
+     "s": 30.022,
+     "e": 30.102
+    },
+    {
+     "w": "film",
+     "s": 30.102,
+     "e": 30.322
+    },
+    {
+     "w": "sales",
+     "s": 30.322,
+     "e": 30.682
+    },
+    {
+     "w": "fell",
+     "s": 30.682,
+     "e": 31.042
+    },
+    {
+     "w": "from",
+     "s": 31.042,
+     "e": 31.242
+    },
+    {
+     "w": "$7",
+     "s": 31.242,
+     "e": 31.622
+    },
+    {
+     "w": "billion",
+     "s": 31.622,
+     "e": 32.002
+    },
+    {
+     "w": "to",
+     "s": 32.002,
+     "e": 32.862
+    },
+    {
+     "w": "$4",
+     "s": 32.862,
+     "e": 33.202
+    },
+    {
+     "w": "billion",
+     "s": 33.202,
+     "e": 33.582
+    },
+    {
+     "w": "in",
+     "s": 33.582,
+     "e": 33.802
+    },
+    {
+     "w": "two",
+     "s": 33.802,
+     "e": 34.022
+    },
+    {
+     "w": "years.",
+     "s": 34.022,
+     "e": 34.322
+    }
+   ],
+   "heard": "and film sales fell from $7 billion to $4 billion in two years.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "In 2012, Kodak filed for bankruptcy, and stopped making its own cameras.",
+   "start": 34.909,
+   "end": 39.429,
+   "words": [
+    {
+     "w": "In",
+     "s": 34.909,
+     "e": 35.009
+    },
+    {
+     "w": "2012,",
+     "s": 35.009,
+     "e": 35.509
+    },
+    {
+     "w": "Kodak",
+     "s": 35.749,
+     "e": 36.149
+    },
+    {
+     "w": "filed",
+     "s": 36.149,
+     "e": 36.489
+    },
+    {
+     "w": "for",
+     "s": 36.489,
+     "e": 36.689
+    },
+    {
+     "w": "bankruptcy,",
+     "s": 36.689,
+     "e": 37.189
+    },
+    {
+     "w": "and",
+     "s": 37.189,
+     "e": 37.809
+    },
+    {
+     "w": "stopped",
+     "s": 37.809,
+     "e": 38.049
+    },
+    {
+     "w": "making",
+     "s": 38.049,
+     "e": 38.389
+    },
+    {
+     "w": "its",
+     "s": 38.389,
+     "e": 38.609
+    },
+    {
+     "w": "own",
+     "s": 38.609,
+     "e": 38.749
+    },
+    {
+     "w": "cameras.",
+     "s": 38.749,
+     "e": 39.129
+    }
+   ],
+   "heard": "In 2012, Kodak filed for bankruptcy and stopped making its own cameras.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Kodak didn't lose the race to digital. It won a race that paid less.",
+   "start": 39.829,
+   "end": 43.92,
+   "words": [
+    {
+     "w": "Kodak",
+     "s": 39.829,
+     "e": 40.269
+    },
+    {
+     "w": "didn't",
+     "s": 40.269,
+     "e": 40.569
+    },
+    {
+     "w": "lose",
+     "s": 40.569,
+     "e": 40.729
+    },
+    {
+     "w": "the",
+     "s": 40.729,
+     "e": 40.909
+    },
+    {
+     "w": "race",
+     "s": 40.909,
+     "e": 41.149
+    },
+    {
+     "w": "to",
+     "s": 41.149,
+     "e": 41.309
+    },
+    {
+     "w": "digital.",
+     "s": 41.309,
+     "e": 41.729
+    },
+    {
+     "w": "It",
+     "s": 42.029,
+     "e": 42.249
+    },
+    {
+     "w": "won",
+     "s": 42.249,
+     "e": 42.449
+    },
+    {
+     "w": "a",
+     "s": 42.449,
+     "e": 42.549
+    },
+    {
+     "w": "race",
+     "s": 42.549,
+     "e": 42.909
+    },
+    {
+     "w": "that",
+     "s": 42.909,
+     "e": 43.089
+    },
+    {
+     "w": "paid",
+     "s": 43.089,
+     "e": 43.349
+    },
+    {
+     "w": "less.",
+     "s": 43.349,
+     "e": 43.629
+    }
+   ],
+   "heard": "Kodak didn't lose the race to digital. It won a race that paid less.",
+   "matched": true
+  }
+ ]
+}
