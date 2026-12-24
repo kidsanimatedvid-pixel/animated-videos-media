@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-24 (Thu) · CB027 · production
+- vidIQ: balance 150 at the start. Free calls: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Paid (Thursday allowance): 1 × channel_analytics top_videos 17–23 Dec (5 cr). Balance now 145.
+- Analytics: channel 1,425 lifetime views (+209 since 23 Dec ~14:22 UTC), 4 subs, 25 videos. Per-video rows for 17–23 Dec added to ANALYTICS_LOG (one window, not same-age 24 h/72 h/7 d): top engaged views CB019 Costco Kirkland 28, CB021 Chick-fil-A 25, CB023 Planet Fitness 15, CB020 Nintendo 11, CB018 Ferrari 10, CB022 Walmart 9; CB024 shows 0 (likely data lag). Notes in EXPERIMENTS.md.
+- Slot check (social_post_list + VIDEO_HISTORY): CB026 holds Thu 24 Dec 19:00; Fri 25 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), fresh evidence = web search 24 Dec, Fortune 17 Dec 2026, Bloomin' Brands 10-Q Q3 2026 and 10-K FY2025 (no paid call left for topics):
+  1. Gift cards (I027, calendar day 27), re-angled to Bloomin' Brands' change in breakage estimate: 23/18/16/8/8/8 = **81**. Fresh: Fortune 17 Dec 2026; 10-Q filed 6 Nov 2026 (+$13.2M revenue, +$9.9M net income vs a −$2.2M net loss). Seasonal (published on Christmas Day). Originality −3 for overlap with CB013. Premise VERIFIED. **Chosen.**
+  2. Concorde, a plane that made no money (I054): 22/16/19/8/8/8 = 81 → premise is a myth to check (BA profits); key.aero refused the fetch; not verified today
+  3. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  4. How Duolingo turned guilt into growth (I094): 22/17/17/9/7/8 = 80 (investor PDFs listed in search; not fact-checked today)
+  5. SpaceX reusable rockets (I078): 21/18/19/5/7/9 = 79 (CANDIDATE; private, cost figures are estimates; heavily covered)
+- Script fix before the final take: key number moved from 28.9 s to 30.3 s (E6 arm B) by adding 'from past patterns' and 'of those'. All lines matched first time.
+- Stills round: S2 bars moved below the kicker, $0 to the left, −$12.1M kept inside the dashed bar; S3 '?' enlarged and centred; S4 label moved off the drawer and the $273.9M box shown from 'Until'; S5 labels moved below the card row; S7 stamp moved above the dial; S8 scale reduced so $18.6M clears the kicker. One full render.
+- Final QC **86** (hook 18, story 18, animation 20, sound 9, originality 7, accuracy 9, technical 5). Length 44.44 s.
+- Title options: (1) How Outback's Owner Made $13.2M From Unused Gift Cards ✔ (2) How Restaurants Make Money From Forgotten Gift Cards (3) Outback's $13.2M From Gift Cards Nobody Used (4) Why Unused Gift Cards Are Revenue: Outback's $13.2M (5) Outback's Owner Lost $2.2M. Unused Gift Cards Saved It (rejected: 'saved' overclaims, it was still a loss). (1) names the company in the first 30 characters and says 'owner'.
+- Delivered: videos/2026-12-24/cb-027-outback-gift-card-breakage.mp4 (commit c6c617c); vidIQ upload 1a5088f6-1e50-45bb-97dc-45a77772cae2; post d17c9a79-a414-4d59-8a5c-8d18771a7c11 published to YouTube with publishAt Fri 25 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=46ze9ntxPQ0 (private until then).
+
 ## 2026-12-23 (Wed) · CB026 · production
 - vidIQ: balance 150 credits at the start (reset 22 Dec; next 22 Jan 2027). Wednesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. First paid call: Thu 24 Dec top_videos (closes E2/E4 and gives E6 its first numbers).
 - Analytics: channel 1,216 lifetime views (+57 since 22 Dec ~12:35 UTC), 4 subs, 24 videos. No per-video rows; 24 h/72 h/7 d rows for CB007–CB025 stay open until tomorrow's call.

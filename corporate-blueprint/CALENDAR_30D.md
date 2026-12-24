@@ -43,7 +43,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 25a | Short | Strategies | How Aldi sells so cheap, or Trader Joe's without sales (passed over 22 Dec: private, no primary figure found; back to the backlog) | CANDIDATE | the quarter in the cart |
 | 26 | Short | Rise & fall | Kodak was #1 in digital cameras and still went bankrupt (PRODUCED 23 Dec, scheduled 24 Dec 19:00; E6 arm A) — swapped in for the decoy | VERIFIED | #1 camera, −$131M on its screen |
 | 26a | Short | Psychology | The decoy: why medium popcorn exists (passed over 23 Dec: no primary source that any chain uses medium as a decoy; Ariely data disputed; back to the backlog) | CANDIDATE | |
-| 27 | Short | Secrets | Why gift cards are free money (made 24 Dec, public on Christmas Day) | CANDIDATE; must differ from CB013 | |
+| 27 | Short | Secrets | How Outback's owner made $13.2M from unused gift cards (PRODUCED 24 Dec, scheduled 25 Dec 19:00; E6 arm B) | VERIFIED (Bloomin' Brands 10-Q Q3 2026); angle differs from CB013: one change in estimate, not steady breakage | gift card over −$2.2M |
 | 28 | Short | Strategies | Ryanair profits on $20 tickets (produced early as day 25; pick another Strategies topic) | — | |
 | 29 | **Long-form #3** | from data | | | |
 | 29 | Short | Rise & fall | Kodak invented the digital camera (produced early as day 26; pick another Rise & fall topic) | — | |
