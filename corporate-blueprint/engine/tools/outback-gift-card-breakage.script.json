@@ -1,0 +1,55 @@
+{
+ "slug": "outback-gift-card-breakage",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Outback's owner lost $2.2 million last quarter.",
+   "spoken": "Outback's owner lost two point two million dollars last quarter.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L2",
+   "text": "Without gift cards nobody used, the loss would have been more than five times bigger.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "So how does a card nobody uses turn into money?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "Buy one, and the restaurant gets your cash now. Until you eat, it owes you a meal.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Some cards never come back. The company estimates how many from past patterns, and counts that money as other cards are spent.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "Since the pandemic, some of those cards have been coming back less and less.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L7",
+   "text": "So it changed its estimate, and counted $13.2 million at once.",
+   "spoken": "So it changed its estimate, and counted thirteen point two million dollars at once.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "More than two-thirds of what unused cards brought in all of 2025.",
+   "spoken": "More than two-thirds of what unused cards brought in all of twenty twenty-five.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L9",
+   "text": "A forgotten gift card isn't lost. It's revenue, once the company decides you're not coming back."
+  }
+ ]
+}

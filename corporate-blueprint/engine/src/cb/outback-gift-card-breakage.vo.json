@@ -1,0 +1,716 @@
+{
+ "slug": "outback-gift-card-breakage",
+ "total": 44.22,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Outback's owner lost $2.2 million last quarter.",
+   "start": 0.25,
+   "end": 3.682,
+   "words": [
+    {
+     "w": "Outback's",
+     "s": 0.25,
+     "e": 0.71
+    },
+    {
+     "w": "owner",
+     "s": 0.71,
+     "e": 0.93
+    },
+    {
+     "w": "lost",
+     "s": 0.93,
+     "e": 1.21
+    },
+    {
+     "w": "$2.2",
+     "s": 1.21,
+     "e": 2.07
+    },
+    {
+     "w": "million",
+     "s": 2.07,
+     "e": 2.37
+    },
+    {
+     "w": "last",
+     "s": 2.37,
+     "e": 3.09
+    },
+    {
+     "w": "quarter.",
+     "s": 3.09,
+     "e": 3.49
+    }
+   ],
+   "heard": "Outback's owner lost $2.2 million last quarter.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Without gift cards nobody used, the loss would have been more than five times bigger.",
+   "start": 3.982,
+   "end": 8.573,
+   "words": [
+    {
+     "w": "Without",
+     "s": 3.982,
+     "e": 4.202
+    },
+    {
+     "w": "gift",
+     "s": 4.202,
+     "e": 4.522
+    },
+    {
+     "w": "cards",
+     "s": 4.522,
+     "e": 4.962
+    },
+    {
+     "w": "nobody",
+     "s": 4.962,
+     "e": 5.302
+    },
+    {
+     "w": "used,",
+     "s": 5.302,
+     "e": 5.902
+    },
+    {
+     "w": "the",
+     "s": 6.262,
+     "e": 6.362
+    },
+    {
+     "w": "loss",
+     "s": 6.362,
+     "e": 6.642
+    },
+    {
+     "w": "would",
+     "s": 6.642,
+     "e": 6.802
+    },
+    {
+     "w": "have",
+     "s": 6.802,
+     "e": 6.882
+    },
+    {
+     "w": "been",
+     "s": 6.882,
+     "e": 7.042
+    },
+    {
+     "w": "more",
+     "s": 7.042,
+     "e": 7.242
+    },
+    {
+     "w": "than",
+     "s": 7.242,
+     "e": 7.402
+    },
+    {
+     "w": "five",
+     "s": 7.402,
+     "e": 7.702
+    },
+    {
+     "w": "times",
+     "s": 7.702,
+     "e": 8.122
+    },
+    {
+     "w": "bigger.",
+     "s": 8.122,
+     "e": 8.362
+    }
+   ],
+   "heard": "Without gift cards nobody used, the loss would have been more than five times bigger.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So how does a card nobody uses turn into money?",
+   "start": 8.973,
+   "end": 11.835,
+   "words": [
+    {
+     "w": "So",
+     "s": 8.973,
+     "e": 9.113
+    },
+    {
+     "w": "how",
+     "s": 9.113,
+     "e": 9.273
+    },
+    {
+     "w": "does",
+     "s": 9.273,
+     "e": 9.413
+    },
+    {
+     "w": "a",
+     "s": 9.413,
+     "e": 9.533
+    },
+    {
+     "w": "card",
+     "s": 9.533,
+     "e": 9.873
+    },
+    {
+     "w": "nobody",
+     "s": 9.873,
+     "e": 10.393
+    },
+    {
+     "w": "uses",
+     "s": 10.393,
+     "e": 10.793
+    },
+    {
+     "w": "turn",
+     "s": 10.793,
+     "e": 11.193
+    },
+    {
+     "w": "into",
+     "s": 11.193,
+     "e": 11.413
+    },
+    {
+     "w": "money?",
+     "s": 11.413,
+     "e": 11.653
+    }
+   ],
+   "heard": "So how does a card nobody uses turn into money?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Buy one, and the restaurant gets your cash now. Until you eat, it owes you a meal.",
+   "start": 12.235,
+   "end": 16.471,
+   "words": [
+    {
+     "w": "Buy",
+     "s": 12.235,
+     "e": 12.375
+    },
+    {
+     "w": "one,",
+     "s": 12.375,
+     "e": 12.675
+    },
+    {
+     "w": "and",
+     "s": 12.675,
+     "e": 12.795
+    },
+    {
+     "w": "the",
+     "s": 12.795,
+     "e": 12.895
+    },
+    {
+     "w": "restaurant",
+     "s": 12.895,
+     "e": 13.295
+    },
+    {
+     "w": "gets",
+     "s": 13.295,
+     "e": 13.615
+    },
+    {
+     "w": "your",
+     "s": 13.615,
+     "e": 13.755
+    },
+    {
+     "w": "cash",
+     "s": 13.755,
+     "e": 14.035
+    },
+    {
+     "w": "now.",
+     "s": 14.035,
+     "e": 14.375
+    },
+    {
+     "w": "Until",
+     "s": 14.615,
+     "e": 14.935
+    },
+    {
+     "w": "you",
+     "s": 14.935,
+     "e": 15.135
+    },
+    {
+     "w": "eat,",
+     "s": 15.135,
+     "e": 15.395
+    },
+    {
+     "w": "it",
+     "s": 15.555,
+     "e": 15.635
+    },
+    {
+     "w": "owes",
+     "s": 15.635,
+     "e": 15.795
+    },
+    {
+     "w": "you",
+     "s": 15.795,
+     "e": 16.015
+    },
+    {
+     "w": "a",
+     "s": 16.015,
+     "e": 16.095
+    },
+    {
+     "w": "meal.",
+     "s": 16.095,
+     "e": 16.275
+    }
+   ],
+   "heard": "Buy one and the restaurant gets your cash now. Until you eat, it owes you a meal.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Some cards never come back. The company estimates how many from past patterns, and counts that money as other cards are spent.",
+   "start": 16.821,
+   "end": 23.775,
+   "words": [
+    {
+     "w": "Some",
+     "s": 16.821,
+     "e": 17.041
+    },
+    {
+     "w": "cards",
+     "s": 17.041,
+     "e": 17.381
+    },
+    {
+     "w": "never",
+     "s": 17.381,
+     "e": 17.701
+    },
+    {
+     "w": "come",
+     "s": 17.701,
+     "e": 17.981
+    },
+    {
+     "w": "back.",
+     "s": 17.981,
+     "e": 18.261
+    },
+    {
+     "w": "The",
+     "s": 18.841,
+     "e": 18.921
+    },
+    {
+     "w": "company",
+     "s": 18.921,
+     "e": 19.221
+    },
+    {
+     "w": "estimates",
+     "s": 19.221,
+     "e": 19.661
+    },
+    {
+     "w": "how",
+     "s": 19.661,
+     "e": 20.041
+    },
+    {
+     "w": "many",
+     "s": 20.041,
+     "e": 20.241
+    },
+    {
+     "w": "from",
+     "s": 20.241,
+     "e": 20.481
+    },
+    {
+     "w": "past",
+     "s": 20.481,
+     "e": 20.761
+    },
+    {
+     "w": "patterns,",
+     "s": 20.761,
+     "e": 21.261
+    },
+    {
+     "w": "and",
+     "s": 21.261,
+     "e": 21.681
+    },
+    {
+     "w": "counts",
+     "s": 21.681,
+     "e": 21.981
+    },
+    {
+     "w": "that",
+     "s": 21.981,
+     "e": 22.201
+    },
+    {
+     "w": "money",
+     "s": 22.201,
+     "e": 22.481
+    },
+    {
+     "w": "as",
+     "s": 22.481,
+     "e": 22.701
+    },
+    {
+     "w": "other",
+     "s": 22.701,
+     "e": 22.861
+    },
+    {
+     "w": "cards",
+     "s": 22.861,
+     "e": 23.241
+    },
+    {
+     "w": "are",
+     "s": 23.241,
+     "e": 23.381
+    },
+    {
+     "w": "spent.",
+     "s": 23.381,
+     "e": 23.601
+    }
+   ],
+   "heard": "Some cards never come back. The company estimates how many from past patterns and counts that money as other cards are spent.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Since the pandemic, some of those cards have been coming back less and less.",
+   "start": 24.125,
+   "end": 27.866,
+   "words": [
+    {
+     "w": "Since",
+     "s": 24.125,
+     "e": 24.265
+    },
+    {
+     "w": "the",
+     "s": 24.265,
+     "e": 24.445
+    },
+    {
+     "w": "pandemic,",
+     "s": 24.445,
+     "e": 24.885
+    },
+    {
+     "w": "some",
+     "s": 25.125,
+     "e": 25.325
+    },
+    {
+     "w": "of",
+     "s": 25.325,
+     "e": 25.425
+    },
+    {
+     "w": "those",
+     "s": 25.425,
+     "e": 25.565
+    },
+    {
+     "w": "cards",
+     "s": 25.565,
+     "e": 25.965
+    },
+    {
+     "w": "have",
+     "s": 25.965,
+     "e": 26.165
+    },
+    {
+     "w": "been",
+     "s": 26.165,
+     "e": 26.305
+    },
+    {
+     "w": "coming",
+     "s": 26.305,
+     "e": 26.545
+    },
+    {
+     "w": "back",
+     "s": 26.545,
+     "e": 26.825
+    },
+    {
+     "w": "less",
+     "s": 26.825,
+     "e": 27.165
+    },
+    {
+     "w": "and",
+     "s": 27.165,
+     "e": 27.405
+    },
+    {
+     "w": "less.",
+     "s": 27.405,
+     "e": 27.605
+    }
+   ],
+   "heard": "Since the pandemic, some of those cards have been coming back less and less.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "So it changed its estimate, and counted $13.2 million at once.",
+   "start": 28.316,
+   "end": 32.868,
+   "words": [
+    {
+     "w": "So",
+     "s": 28.316,
+     "e": 28.436
+    },
+    {
+     "w": "it",
+     "s": 28.436,
+     "e": 28.556
+    },
+    {
+     "w": "changed",
+     "s": 28.556,
+     "e": 28.876
+    },
+    {
+     "w": "its",
+     "s": 28.876,
+     "e": 29.056
+    },
+    {
+     "w": "estimate,",
+     "s": 29.056,
+     "e": 29.536
+    },
+    {
+     "w": "and",
+     "s": 29.536,
+     "e": 29.956
+    },
+    {
+     "w": "counted",
+     "s": 29.956,
+     "e": 30.316
+    },
+    {
+     "w": "$13.2",
+     "s": 30.316,
+     "e": 31.396
+    },
+    {
+     "w": "million",
+     "s": 31.396,
+     "e": 31.736
+    },
+    {
+     "w": "at",
+     "s": 31.736,
+     "e": 32.336
+    },
+    {
+     "w": "once.",
+     "s": 32.336,
+     "e": 32.576
+    }
+   ],
+   "heard": "So it changed its estimate and counted $13.2 million at once.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "More than two-thirds of what unused cards brought in all of 2025.",
+   "start": 33.218,
+   "end": 37.185,
+   "words": [
+    {
+     "w": "More",
+     "s": 33.218,
+     "e": 33.338
+    },
+    {
+     "w": "than",
+     "s": 33.338,
+     "e": 33.518
+    },
+    {
+     "w": "two-thirds",
+     "s": 33.518,
+     "e": 33.978
+    },
+    {
+     "w": "of",
+     "s": 33.978,
+     "e": 34.218
+    },
+    {
+     "w": "what",
+     "s": 34.218,
+     "e": 34.358
+    },
+    {
+     "w": "unused",
+     "s": 34.358,
+     "e": 34.698
+    },
+    {
+     "w": "cards",
+     "s": 34.698,
+     "e": 35.218
+    },
+    {
+     "w": "brought",
+     "s": 35.218,
+     "e": 35.658
+    },
+    {
+     "w": "in",
+     "s": 35.658,
+     "e": 35.918
+    },
+    {
+     "w": "all",
+     "s": 35.918,
+     "e": 36.118
+    },
+    {
+     "w": "of",
+     "s": 36.118,
+     "e": 36.218
+    },
+    {
+     "w": "2025.",
+     "s": 36.218,
+     "e": 36.538
+    }
+   ],
+   "heard": "more than two-thirds of what unused cards brought in all of 2025.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "A forgotten gift card isn't lost. It's revenue, once the company decides you're not coming back.",
+   "start": 37.585,
+   "end": 43.025,
+   "words": [
+    {
+     "w": "A",
+     "s": 37.585,
+     "e": 37.665
+    },
+    {
+     "w": "forgotten",
+     "s": 37.665,
+     "e": 38.025
+    },
+    {
+     "w": "gift",
+     "s": 38.025,
+     "e": 38.345
+    },
+    {
+     "w": "card",
+     "s": 38.345,
+     "e": 38.705
+    },
+    {
+     "w": "isn't",
+     "s": 38.705,
+     "e": 39.125
+    },
+    {
+     "w": "lost.",
+     "s": 39.125,
+     "e": 39.405
+    },
+    {
+     "w": "It's",
+     "s": 39.925,
+     "e": 40.105
+    },
+    {
+     "w": "revenue,",
+     "s": 40.105,
+     "e": 40.485
+    },
+    {
+     "w": "once",
+     "s": 40.485,
+     "e": 40.845
+    },
+    {
+     "w": "the",
+     "s": 40.845,
+     "e": 41.025
+    },
+    {
+     "w": "company",
+     "s": 41.025,
+     "e": 41.325
+    },
+    {
+     "w": "decides",
+     "s": 41.325,
+     "e": 41.765
+    },
+    {
+     "w": "you're",
+     "s": 41.765,
+     "e": 42.085
+    },
+    {
+     "w": "not",
+     "s": 42.085,
+     "e": 42.245
+    },
+    {
+     "w": "coming",
+     "s": 42.245,
+     "e": 42.505
+    },
+    {
+     "w": "back.",
+     "s": 42.505,
+     "e": 42.805
+    }
+   ],
+   "heard": "A forgotten gift card isn't lost. It's revenue once the company decides you're not coming back.",
+   "matched": true
+  }
+ ]
+}
