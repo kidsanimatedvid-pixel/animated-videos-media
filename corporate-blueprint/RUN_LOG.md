@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-25 (Fri) · CB028 · production
+- vidIQ: balance 145 at the start. Friday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 145.
+- Analytics: channel 1,668 lifetime views (+243 since 24 Dec ~12:40 UTC), 4 subs, 26 videos. No per-video rows today (no paid call); the 24 h/72 h/7 d rows wait for the Sunday review / Monday call.
+- Slot check (social_post_list + VIDEO_HISTORY): CB027 holds Fri 25 Dec 19:00; Sat 26 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), calendar day 28 = 'pick another Strategies topic'; fresh evidence = web search 25 Dec + primary filings (no paid call):
+  1. Berkshire insurance float (I068): 22/18/17/10/7/10 = **84**. Fresh: Berkshire 10-Q Q3 2026 (filed 9 Nov 2026) read in the shell: float ~$178.5B, average cost of float negative, GEICO 9M combined 90.0%, insurers pre-tax underwriting $6.128B, investment income $10.308B; 8-K Ex. 99.1 matches. Premise VERIFIED. **Chosen.**
+  2. Emirates built an empire in the desert (I058): 21/16/19/9/7/9 = 81 (record AED 24.4B profit FY2025-26, Emirates release May 2026; the '8-hour reach' line is Dubai marketing and subsidy claims are contested)
+  3. How Arm earns from almost every phone (I067): 22/15/16/11/6/9 = 79 (FY26 royalty $2.61B, 350B+ chips cumulative, Arm newsroom 6 May 2026; no annual chip count, so no per-chip figure)
+  4. How Dollar General grew where Walmart won't go (I064): 20/16/16/11/6/8 = 77 (Q3 2026 results 3 Dec 2026, ~450 new stores planned for 2027; not fact-checked further)
+  5. How In-N-Out refused to grow (I062): 20/16/16/10/7/8 = 77 (private, no primary figures)
+- Script: two takes. Take 1 was 45.2 s and Whisper heard 'At GEICO' as 'Agaico'; take 2 starts L5 with 'Through September 2026, GEICO, its car insurer…' and shortened L3/L9 (VO 44.3 s, vo.total 45.19 with the tail). All lines matched (L3 FALLBACK only for 'upfront' tokenisation).
+- Stills round: tank moved below the kicker, cost tag pulled inside x 940, GEICO label lifted off the car roof, NEGATIVE stamp moved below the gauge labels, coins kept below '$10.3B', three insurer chips added to fill the S7 opening and narrowed to x ≤ 890. One full render (~3 min).
+- Final QC **86** (hook 18, story 18, animation 20, sound 9, originality 7, accuracy 9, technical 5). Length 45.42 s.
+- Title options: (1) How Berkshire Hathaway Gets Paid to Hold $178.5 Billion ✔ (2) How Berkshire Hathaway Really Makes Money: Insurance Float (3) What Is Insurance Float? Berkshire's $178.5B Explained (4) Why GEICO Matters to Berkshire: The $178.5B Float (5) Berkshire Holds $178.5B It Owes. Holding It Costs Nothing (rejected: 'nothing' is less exact than 'less than nothing' and only shown for Jan–Sep 2026). (1) puts the company in the first 30 characters and the hook in the title.
+- Delivered: videos/2026-12-25/cb-028-berkshire-insurance-float.mp4 (commit e139023); vidIQ upload a76d5442-c986-46cd-8a6d-4e2c2ef44995; post a3689b1d-d745-40a9-8cee-947efe288ce0 published to YouTube with publishAt Sat 26 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=DGWiEpo0KNw (private until then).
+
 ## 2026-12-24 (Thu) · CB027 · production
 - vidIQ: balance 150 at the start. Free calls: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Paid (Thursday allowance): 1 × channel_analytics top_videos 17–23 Dec (5 cr). Balance now 145.
 - Analytics: channel 1,425 lifetime views (+209 since 23 Dec ~14:22 UTC), 4 subs, 25 videos. Per-video rows for 17–23 Dec added to ANALYTICS_LOG (one window, not same-age 24 h/72 h/7 d): top engaged views CB019 Costco Kirkland 28, CB021 Chick-fil-A 25, CB023 Planet Fitness 15, CB020 Nintendo 11, CB018 Ferrari 10, CB022 Walmart 9; CB024 shows 0 (likely data lag). Notes in EXPERIMENTS.md.

@@ -74,7 +74,7 @@ I096,Why Lego Bricks Are So Expensive to Make,CS,20,15,18,9,6,8,76,CANDIDATE,
 I023,Why 99 Cents Works (Charm Pricing),BP,20,16,17,8,6,8,75,CANDIDATE,needs academic sources (Thomas & Morwitz 2005)
 I025,Why Free Shipping Thresholds Make You Spend More,BP,20,16,16,9,6,8,75,CANDIDATE,
 I033,How BlackRock Became So Powerful,HM,21,18,14,7,6,9,75,NUANCE,"client assets, not owned; avoid conspiracy"
-I068,How Berkshire Uses Insurance Float,BS,21,16,14,9,6,9,75,CANDIDATE,
+I068,How Berkshire Uses Insurance Float,BS,22,18,17,10,7,10,84,VERIFIED,"PRODUCED #028 (25 Dec 2026) as 'How Berkshire Hathaway Gets Paid to Hold $178.5 Billion'. 10-Q Q3 2026: float ~$178.5B (30 Sep 2026), average cost of float negative (9M 2026 and 2025); GEICO 9M combined 90.0%; insurers pre-tax underwriting $6.128B, investment income $10.308B"
 I086,Why Movie Popcorn Costs $9,CS,21,16,18,7,6,7,75,CANDIDATE,pair with theatre economics
 I095,How Hershey Controls Cocoa Costs (and Why Chocolate Got Pricey),CS,20,15,16,10,6,8,75,CANDIDATE,cocoa price spike 2024
 I101,How Tupperware Lost the Kitchen,RF,20,15,15,9,8,8,75,CANDIDATE,2024 bankruptcy
