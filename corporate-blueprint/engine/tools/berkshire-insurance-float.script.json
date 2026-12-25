@@ -1,0 +1,56 @@
+{
+ "slug": "berkshire-insurance-float",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Berkshire Hathaway is holding $178.5 billion it owes on insurance, and holding it costs less than nothing.",
+   "spoken": "Berkshire Hathaway is holding one hundred seventy-eight and a half billion dollars it owes on insurance, and holding it costs less than nothing.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "It's called float.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L3",
+   "text": "You pay for car insurance up front. Claims come later, if at all.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L4",
+   "text": "In between, Berkshire invests the money.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L5",
+   "text": "Through September 2026, GEICO, its car insurer, paid 90 cents of each premium dollar in claims and costs.",
+   "spoken": "Through September twenty twenty-six, GEICO, its car insurer, paid ninety cents of each premium dollar in claims and costs.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L6",
+   "text": "The other 10 cents was profit.",
+   "spoken": "The other ten cents was profit.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "So Berkshire was paid to hold it. Its filing calls the cost of float negative.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "Across its insurers, that's $6.1 billion from underwriting, plus $10.3 billion in interest and dividends.",
+   "spoken": "Across its insurers, that's six point one billion dollars from underwriting, plus ten point three billion dollars in interest and dividends.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L9",
+   "text": "A bank pays interest to hold your money. A well-run insurer gets paid to hold it."
+  }
+ ]
+}

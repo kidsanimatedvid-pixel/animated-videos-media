@@ -1,0 +1,641 @@
+{
+ "slug": "berkshire-insurance-float",
+ "total": 45.19,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Berkshire Hathaway is holding $178.5 billion it owes on insurance, and holding it costs less than nothing.",
+   "start": 0.25,
+   "end": 7.954,
+   "words": [
+    {
+     "w": "Berkshire",
+     "s": 0.25,
+     "e": 0.57
+    },
+    {
+     "w": "Hathaway",
+     "s": 0.57,
+     "e": 0.99
+    },
+    {
+     "w": "is",
+     "s": 0.99,
+     "e": 1.23
+    },
+    {
+     "w": "holding",
+     "s": 1.23,
+     "e": 1.51
+    },
+    {
+     "w": "$178.5",
+     "s": 1.51,
+     "e": 3.35
+    },
+    {
+     "w": "billion",
+     "s": 3.35,
+     "e": 3.75
+    },
+    {
+     "w": "it",
+     "s": 3.75,
+     "e": 4.61
+    },
+    {
+     "w": "owes",
+     "s": 4.61,
+     "e": 4.83
+    },
+    {
+     "w": "on",
+     "s": 4.83,
+     "e": 5.03
+    },
+    {
+     "w": "insurance,",
+     "s": 5.03,
+     "e": 5.49
+    },
+    {
+     "w": "and",
+     "s": 5.49,
+     "e": 6.15
+    },
+    {
+     "w": "holding",
+     "s": 6.15,
+     "e": 6.49
+    },
+    {
+     "w": "it",
+     "s": 6.49,
+     "e": 6.67
+    },
+    {
+     "w": "costs",
+     "s": 6.67,
+     "e": 6.95
+    },
+    {
+     "w": "less",
+     "s": 6.95,
+     "e": 7.29
+    },
+    {
+     "w": "than",
+     "s": 7.29,
+     "e": 7.53
+    },
+    {
+     "w": "nothing.",
+     "s": 7.53,
+     "e": 7.81
+    }
+   ],
+   "heard": "Berkshire Hathaway is holding $178.5 billion it owes on insurance and holding it costs less than nothing.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "It's called float.",
+   "start": 8.354,
+   "end": 9.49,
+   "words": [
+    {
+     "w": "It's",
+     "s": 8.354,
+     "e": 8.534
+    },
+    {
+     "w": "called",
+     "s": 8.534,
+     "e": 8.774
+    },
+    {
+     "w": "float.",
+     "s": 8.774,
+     "e": 9.354
+    }
+   ],
+   "heard": "It's called Float.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "You pay for car insurance up front. Claims come later, if at all.",
+   "start": 9.84,
+   "end": 13.703,
+   "words": [
+    {
+     "w": "You",
+     "s": 9.84,
+     "e": 10.083
+    },
+    {
+     "w": "pay",
+     "s": 10.083,
+     "e": 10.327
+    },
+    {
+     "w": "for",
+     "s": 10.327,
+     "e": 10.57
+    },
+    {
+     "w": "car",
+     "s": 10.57,
+     "e": 10.813
+    },
+    {
+     "w": "insurance",
+     "s": 10.813,
+     "e": 11.349
+    },
+    {
+     "w": "up",
+     "s": 11.349,
+     "e": 11.544
+    },
+    {
+     "w": "front.",
+     "s": 11.544,
+     "e": 11.885
+    },
+    {
+     "w": "Claims",
+     "s": 11.885,
+     "e": 12.274
+    },
+    {
+     "w": "come",
+     "s": 12.274,
+     "e": 12.566
+    },
+    {
+     "w": "later,",
+     "s": 12.566,
+     "e": 12.907
+    },
+    {
+     "w": "if",
+     "s": 12.907,
+     "e": 13.102
+    },
+    {
+     "w": "at",
+     "s": 13.102,
+     "e": 13.296
+    },
+    {
+     "w": "all.",
+     "s": 13.296,
+     "e": 13.54
+    }
+   ],
+   "heard": "You pay for car insurance upfront. Claims come later, if at all.",
+   "matched": false
+  },
+  {
+   "id": "L4",
+   "text": "In between, Berkshire invests the money.",
+   "start": 14.053,
+   "end": 16.19,
+   "words": [
+    {
+     "w": "In",
+     "s": 14.053,
+     "e": 14.153
+    },
+    {
+     "w": "between,",
+     "s": 14.153,
+     "e": 14.433
+    },
+    {
+     "w": "Berkshire",
+     "s": 14.813,
+     "e": 15.193
+    },
+    {
+     "w": "invests",
+     "s": 15.193,
+     "e": 15.733
+    },
+    {
+     "w": "the",
+     "s": 15.733,
+     "e": 15.793
+    },
+    {
+     "w": "money.",
+     "s": 15.793,
+     "e": 15.993
+    }
+   ],
+   "heard": "In between, Berkshire invests the money.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Through September 2026, GEICO, its car insurer, paid 90 cents of each premium dollar in claims and costs.",
+   "start": 16.59,
+   "end": 23.704,
+   "words": [
+    {
+     "w": "Through",
+     "s": 16.59,
+     "e": 16.71
+    },
+    {
+     "w": "September",
+     "s": 16.71,
+     "e": 17.03
+    },
+    {
+     "w": "2026,",
+     "s": 17.03,
+     "e": 18.03
+    },
+    {
+     "w": "GEICO,",
+     "s": 18.45,
+     "e": 18.93
+    },
+    {
+     "w": "its",
+     "s": 19.15,
+     "e": 19.27
+    },
+    {
+     "w": "car",
+     "s": 19.27,
+     "e": 19.61
+    },
+    {
+     "w": "insurer,",
+     "s": 19.61,
+     "e": 20.07
+    },
+    {
+     "w": "paid",
+     "s": 20.37,
+     "e": 20.49
+    },
+    {
+     "w": "90",
+     "s": 20.49,
+     "e": 20.83
+    },
+    {
+     "w": "cents",
+     "s": 20.83,
+     "e": 21.13
+    },
+    {
+     "w": "of",
+     "s": 21.13,
+     "e": 21.35
+    },
+    {
+     "w": "each",
+     "s": 21.35,
+     "e": 21.51
+    },
+    {
+     "w": "premium",
+     "s": 21.51,
+     "e": 21.89
+    },
+    {
+     "w": "dollar",
+     "s": 21.89,
+     "e": 22.31
+    },
+    {
+     "w": "in",
+     "s": 22.31,
+     "e": 22.49
+    },
+    {
+     "w": "claims",
+     "s": 22.49,
+     "e": 22.83
+    },
+    {
+     "w": "and",
+     "s": 22.83,
+     "e": 23.07
+    },
+    {
+     "w": "costs.",
+     "s": 23.07,
+     "e": 23.39
+    }
+   ],
+   "heard": "Through September 2026, GEICO, its car insurer, paid 90 cents of each premium dollar in claims and costs.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "The other 10 cents was profit.",
+   "start": 24.004,
+   "end": 25.894,
+   "words": [
+    {
+     "w": "The",
+     "s": 24.004,
+     "e": 24.104
+    },
+    {
+     "w": "other",
+     "s": 24.104,
+     "e": 24.304
+    },
+    {
+     "w": "10",
+     "s": 24.304,
+     "e": 24.604
+    },
+    {
+     "w": "cents",
+     "s": 24.604,
+     "e": 24.924
+    },
+    {
+     "w": "was",
+     "s": 24.924,
+     "e": 25.224
+    },
+    {
+     "w": "profit.",
+     "s": 25.224,
+     "e": 25.484
+    }
+   ],
+   "heard": "The other 10 cents was profit.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "So Berkshire was paid to hold it. Its filing calls the cost of float negative.",
+   "start": 26.294,
+   "end": 30.714,
+   "words": [
+    {
+     "w": "So",
+     "s": 26.294,
+     "e": 26.434
+    },
+    {
+     "w": "Berkshire",
+     "s": 26.434,
+     "e": 26.874
+    },
+    {
+     "w": "was",
+     "s": 26.874,
+     "e": 27.014
+    },
+    {
+     "w": "paid",
+     "s": 27.014,
+     "e": 27.254
+    },
+    {
+     "w": "to",
+     "s": 27.254,
+     "e": 27.454
+    },
+    {
+     "w": "hold",
+     "s": 27.454,
+     "e": 27.694
+    },
+    {
+     "w": "it.",
+     "s": 27.694,
+     "e": 27.874
+    },
+    {
+     "w": "Its",
+     "s": 28.254,
+     "e": 28.374
+    },
+    {
+     "w": "filing",
+     "s": 28.374,
+     "e": 28.794
+    },
+    {
+     "w": "calls",
+     "s": 28.794,
+     "e": 29.174
+    },
+    {
+     "w": "the",
+     "s": 29.174,
+     "e": 29.354
+    },
+    {
+     "w": "cost",
+     "s": 29.354,
+     "e": 29.694
+    },
+    {
+     "w": "of",
+     "s": 29.694,
+     "e": 29.814
+    },
+    {
+     "w": "float",
+     "s": 29.814,
+     "e": 30.074
+    },
+    {
+     "w": "negative.",
+     "s": 30.074,
+     "e": 30.414
+    }
+   ],
+   "heard": "So Berkshire was paid to hold it. Its filing calls the cost of float negative.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Across its insurers, that's $6.1 billion from underwriting, plus $10.3 billion in interest and dividends.",
+   "start": 31.114,
+   "end": 38.937,
+   "words": [
+    {
+     "w": "Across",
+     "s": 31.114,
+     "e": 31.314
+    },
+    {
+     "w": "its",
+     "s": 31.314,
+     "e": 31.574
+    },
+    {
+     "w": "insurers,",
+     "s": 31.574,
+     "e": 32.134
+    },
+    {
+     "w": "that's",
+     "s": 32.554,
+     "e": 32.774
+    },
+    {
+     "w": "$6.1",
+     "s": 32.774,
+     "e": 33.474
+    },
+    {
+     "w": "billion",
+     "s": 33.474,
+     "e": 33.794
+    },
+    {
+     "w": "from",
+     "s": 33.794,
+     "e": 34.494
+    },
+    {
+     "w": "underwriting,",
+     "s": 34.494,
+     "e": 35.054
+    },
+    {
+     "w": "plus",
+     "s": 35.454,
+     "e": 35.674
+    },
+    {
+     "w": "$10.3",
+     "s": 35.674,
+     "e": 36.614
+    },
+    {
+     "w": "billion",
+     "s": 36.614,
+     "e": 37.034
+    },
+    {
+     "w": "in",
+     "s": 37.034,
+     "e": 37.594
+    },
+    {
+     "w": "interest",
+     "s": 37.594,
+     "e": 38.014
+    },
+    {
+     "w": "and",
+     "s": 38.014,
+     "e": 38.254
+    },
+    {
+     "w": "dividends.",
+     "s": 38.254,
+     "e": 38.534
+    }
+   ],
+   "heard": "Across its insurers, that's $6.1 billion from underwriting, plus $10.3 billion in interest and dividends.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "A bank pays interest to hold your money. A well-run insurer gets paid to hold it.",
+   "start": 39.387,
+   "end": 43.986,
+   "words": [
+    {
+     "w": "A",
+     "s": 39.387,
+     "e": 39.487
+    },
+    {
+     "w": "bank",
+     "s": 39.487,
+     "e": 39.667
+    },
+    {
+     "w": "pays",
+     "s": 39.667,
+     "e": 39.987
+    },
+    {
+     "w": "interest",
+     "s": 39.987,
+     "e": 40.347
+    },
+    {
+     "w": "to",
+     "s": 40.347,
+     "e": 40.607
+    },
+    {
+     "w": "hold",
+     "s": 40.607,
+     "e": 40.787
+    },
+    {
+     "w": "your",
+     "s": 40.787,
+     "e": 40.947
+    },
+    {
+     "w": "money.",
+     "s": 40.947,
+     "e": 41.187
+    },
+    {
+     "w": "A",
+     "s": 41.627,
+     "e": 41.747
+    },
+    {
+     "w": "well-run",
+     "s": 41.747,
+     "e": 42.187
+    },
+    {
+     "w": "insurer",
+     "s": 42.187,
+     "e": 42.727
+    },
+    {
+     "w": "gets",
+     "s": 42.727,
+     "e": 42.987
+    },
+    {
+     "w": "paid",
+     "s": 42.987,
+     "e": 43.307
+    },
+    {
+     "w": "to",
+     "s": 43.307,
+     "e": 43.507
+    },
+    {
+     "w": "hold",
+     "s": 43.507,
+     "e": 43.767
+    },
+    {
+     "w": "it.",
+     "s": 43.767,
+     "e": 43.947
+    }
+   ],
+   "heard": "A bank pays interest to hold your money. A well-run insurer gets paid to hold it.",
+   "matched": true
+  }
+ ]
+}
