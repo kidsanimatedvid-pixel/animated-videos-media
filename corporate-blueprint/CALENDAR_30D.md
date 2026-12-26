@@ -46,7 +46,7 @@ Day 1 is the first day after the owner approves CB001 and the rebrand is live (t
 | 27 | Short | Secrets | How Outback's owner made $13.2M from unused gift cards (PRODUCED 24 Dec, scheduled 25 Dec 19:00; E6 arm B) | VERIFIED (Bloomin' Brands 10-Q Q3 2026); angle differs from CB013: one change in estimate, not steady breakage | gift card over −$2.2M |
 | 28 | Short | Strategies | How Berkshire Hathaway gets paid to hold $178.5B: insurance float (PRODUCED 25 Dec, scheduled 26 Dec 19:00; E6 arm A) — Ryanair was produced early as day 25 | VERIFIED (Berkshire 10-Q Q3 2026) | tank of float, cost tag < $0 |
 | 29 | **Long-form #3** | from data | | | |
-| 29 | Short | Rise & fall | Kodak invented the digital camera (produced early as day 26; pick another Rise & fall topic) | — | |
+| 29 | Short | Rise & fall | Why Toys R Us went bankrupt: interest ate the profit (PRODUCED 26 Dec, scheduled 27 Dec 19:00; control hook, no experiment) — Kodak was produced early as day 26 | VERIFIED (10-K FY2016 via SEC XBRL; $6.6B LBO: Reuters, CNBC) | $460M profit tower vs $457M invoice stack |
 | 30 | Short | Future | SpaceX and the reusable rocket | CANDIDATE | |
 | 30a | Short | Monopolies | TSMC: the factory behind your phone (B2B; back to the backlog) | CANDIDATE | |
 | 30b | Short | Secrets | Luxury's destroyed goods and the 2026 EU ban (back to the backlog) | NUANCE | |

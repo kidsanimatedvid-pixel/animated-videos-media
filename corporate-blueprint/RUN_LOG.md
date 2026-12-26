@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-26 (Sat) · CB029 · production
+- vidIQ: balance 145 at the start. Saturday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 145.
+- Analytics: channel 1,774 lifetime views (+106 since 25 Dec ~12:37 UTC), 4 subs, 27 videos (CB028 uploaded, public at 19:00 today). No per-video rows today (no paid call); the 24 h/72 h/7 d rows wait for the Sunday review / Monday call.
+- Slot check (social_post_list + VIDEO_HISTORY): CB028 holds Sat 26 Dec 19:00; Sun 27 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), calendar day 29 = 'pick another Rise & fall topic' (Rise and fall is 4 of 28 videos, target 25%); fresh evidence = web search 26 Dec + SEC XBRL company facts (no paid call):
+  1. Toys R Us: the buyout debt (I045): 23/18/18/7/9/9 = **84**. Fresh: 10-K FY2016 via data.sec.gov XBRL: operating earnings $460M vs interest expense $457M; FY2009–16 sums $3,247M vs $3,751M (ours); $6.6B LBO 2005 (Reuters via Fox Business 20 Sep 2017; CNBC 15 Mar 2018); Chapter 11 18 Sep 2017 (10-Q). Premise VERIFIED. **Chosen.**
+  2. WeWork: long leases, short memberships (I040): 22/18/17/7/8/9 = 81 (S-1 Aug 2019: $47B lease obligations vs ~$4B committed revenue, per Business Insider / The Real Deal; S-1 not read today)
+  3. How Nokia lost the phone war (I038): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  4. How BlackBerry went from 50% to 0% (I044): 22/17/16/6/8/9 = 78 (share figures only from Gartner/IDC via press; MacRumors Feb 2017 '0%')
+  5. The fall of Tupperware (I101): 20/15/15/9/8/8 = 75 (Chapter 11 Sep 2024: NPR, Fortune; not fact-checked further)
+- Script: three takes. Take 1 was 48.8 s; take 2 merged the 2005 lines and cut the payoff (44.4 s); take 3 merged the rivals line into the bankruptcy line (last word 44.3 s, vo.total 45.52). All lines matched; L5 'price-cutting' was two Whisper tokens and its word times were merged by hand.
+- Stills round: block letters reversed to read TOY from the top, $457M pulled inside x 940, GAP label moved off the invoice stack, briefcases spaced so their names clear, price tag moved off the store sign, store grid moved below its label, payoff scene rebuilt (bigger store, pipe to a LENDERS vault, 99¢ under it). The 2 fps strip showed the hook nearly static for ~5 s: the invoice stack now grows across the whole first line and a measuring rule draws beside the tower. Two full renders (~4 min each).
+- Final QC **86** (hook 18, story 18, animation 20, sound 9, originality 7, accuracy 9, technical 5). Length 45.74 s (over the 38–44 s hold).
+- Title options: (1) Why Toys R Us Went Bankrupt: Interest Ate the Profit ✔ (2) Toys R Us Made $460M. Its Interest Bill Was $457M (3) How a $6.6B Buyout Sank Toys R Us (4) Why Toys R Us Failed: $3.75B in Interest in 8 Years (5) Why Toys R Us Went Bankrupt (It Wasn't Just Amazon) (rejected: the video makes no Amazon claim). (1) leads with the search phrase 'why toys r us went bankrupt' and keeps the company in the first 30 characters.
+- Delivered: videos/2026-12-26/cb-029-toysrus-buyout-debt.mp4 (commit 4536d5f); vidIQ upload 7628f932-e53b-4a9f-ba23-0a74f267046e; post e23ddd09-3b62-40a9-bfd9-5a4847419ea8 published to YouTube with publishAt Sun 27 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=E1IJaxA9mMU (private until then).
+
 ## 2026-12-25 (Fri) · CB028 · production
 - vidIQ: balance 145 at the start. Friday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 145.
 - Analytics: channel 1,668 lifetime views (+243 since 24 Dec ~12:40 UTC), 4 subs, 26 videos. No per-video rows today (no paid call); the 24 h/72 h/7 d rows wait for the Sunday review / Monday call.
