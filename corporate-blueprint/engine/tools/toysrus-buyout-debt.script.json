@@ -1,0 +1,47 @@
+{
+ "slug": "toysrus-buyout-debt",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In its last year before bankruptcy, Toys R Us made $460 million in operating profit. Its interest bill: $457 million.",
+   "spoken": "In its last year before bankruptcy, Toys R Us made four hundred sixty million dollars in operating profit. Its interest bill: four hundred fifty-seven million.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L2",
+   "text": "In 2005, three investment firms bought it for $6.6 billion, largely with borrowed money.",
+   "spoken": "In two thousand five, three investment firms bought it for six point six billion dollars, largely with borrowed money.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L3",
+   "text": "In a buyout, that debt lands on the company itself.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "From 2009 to 2016, it made $3.25 billion in operating profit. Interest cost $3.75 billion.",
+   "spoken": "From two thousand nine to twenty sixteen, it made three point two five billion dollars in operating profit. Interest cost three point seven five billion.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L5",
+   "text": "Squeezed by price-cutting rivals and online shopping, it filed for bankruptcy in September 2017.",
+   "pauseAfter": 0.4,
+   "spoken": "Squeezed by price-cutting rivals and online shopping, it filed for bankruptcy in September twenty seventeen."
+  },
+  {
+   "id": "L6",
+   "text": "By March, it moved to close or sell its U.S. stores.",
+   "spoken": "By March, it moved to close or sell its U.S. stores.",
+   "pauseAfter": 0.45
+  },
+  {
+   "id": "L7",
+   "text": "The toys still sold. The profit just never got past the lenders."
+  }
+ ]
+}

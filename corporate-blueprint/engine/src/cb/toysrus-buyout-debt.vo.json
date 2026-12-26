@@ -1,0 +1,556 @@
+{
+ "slug": "toysrus-buyout-debt",
+ "total": 45.52,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "In its last year before bankruptcy, Toys R Us made $460 million in operating profit. Its interest bill: $457 million.",
+   "start": 0.25,
+   "end": 9.822,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.25,
+     "e": 0.35
+    },
+    {
+     "w": "its",
+     "s": 0.35,
+     "e": 0.47
+    },
+    {
+     "w": "last",
+     "s": 0.47,
+     "e": 0.77
+    },
+    {
+     "w": "year",
+     "s": 0.77,
+     "e": 0.99
+    },
+    {
+     "w": "before",
+     "s": 0.99,
+     "e": 1.23
+    },
+    {
+     "w": "bankruptcy,",
+     "s": 1.23,
+     "e": 1.85
+    },
+    {
+     "w": "Toys",
+     "s": 2.39,
+     "e": 2.69
+    },
+    {
+     "w": "R",
+     "s": 2.69,
+     "e": 2.99
+    },
+    {
+     "w": "Us",
+     "s": 2.99,
+     "e": 3.19
+    },
+    {
+     "w": "made",
+     "s": 3.19,
+     "e": 3.41
+    },
+    {
+     "w": "$460",
+     "s": 3.41,
+     "e": 4.39
+    },
+    {
+     "w": "million",
+     "s": 4.39,
+     "e": 4.83
+    },
+    {
+     "w": "in",
+     "s": 4.83,
+     "e": 5.45
+    },
+    {
+     "w": "operating",
+     "s": 5.45,
+     "e": 5.83
+    },
+    {
+     "w": "profit.",
+     "s": 5.83,
+     "e": 6.37
+    },
+    {
+     "w": "Its",
+     "s": 7.01,
+     "e": 7.13
+    },
+    {
+     "w": "interest",
+     "s": 7.13,
+     "e": 7.43
+    },
+    {
+     "w": "bill:",
+     "s": 7.43,
+     "e": 7.79
+    },
+    {
+     "w": "$457",
+     "s": 8.19,
+     "e": 9.29
+    },
+    {
+     "w": "million.",
+     "s": 9.29,
+     "e": 9.59
+    }
+   ],
+   "heard": "In its last year before bankruptcy, Toys R Us made $460 million in operating profit. Its interest bill, $457 million.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "In 2005, three investment firms bought it for $6.6 billion, largely with borrowed money.",
+   "start": 10.222,
+   "end": 16.932,
+   "words": [
+    {
+     "w": "In",
+     "s": 10.222,
+     "e": 10.322
+    },
+    {
+     "w": "2005,",
+     "s": 10.322,
+     "e": 11.062
+    },
+    {
+     "w": "three",
+     "s": 11.422,
+     "e": 11.602
+    },
+    {
+     "w": "investment",
+     "s": 11.602,
+     "e": 12.082
+    },
+    {
+     "w": "firms",
+     "s": 12.082,
+     "e": 12.482
+    },
+    {
+     "w": "bought",
+     "s": 12.482,
+     "e": 12.802
+    },
+    {
+     "w": "it",
+     "s": 12.802,
+     "e": 12.902
+    },
+    {
+     "w": "for",
+     "s": 12.902,
+     "e": 13.062
+    },
+    {
+     "w": "$6.6",
+     "s": 13.062,
+     "e": 13.902
+    },
+    {
+     "w": "billion,",
+     "s": 13.902,
+     "e": 14.322
+    },
+    {
+     "w": "largely",
+     "s": 15.102,
+     "e": 15.682
+    },
+    {
+     "w": "with",
+     "s": 15.682,
+     "e": 16.002
+    },
+    {
+     "w": "borrowed",
+     "s": 16.002,
+     "e": 16.422
+    },
+    {
+     "w": "money.",
+     "s": 16.422,
+     "e": 16.782
+    }
+   ],
+   "heard": "In 2005, three investment firms bought it for $6.6 billion, largely with borrowed money.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "In a buyout, that debt lands on the company itself.",
+   "start": 17.282,
+   "end": 20.03,
+   "words": [
+    {
+     "w": "In",
+     "s": 17.282,
+     "e": 17.402
+    },
+    {
+     "w": "a",
+     "s": 17.402,
+     "e": 17.482
+    },
+    {
+     "w": "buyout,",
+     "s": 17.482,
+     "e": 17.882
+    },
+    {
+     "w": "that",
+     "s": 17.882,
+     "e": 18.102
+    },
+    {
+     "w": "debt",
+     "s": 18.102,
+     "e": 18.362
+    },
+    {
+     "w": "lands",
+     "s": 18.362,
+     "e": 18.742
+    },
+    {
+     "w": "on",
+     "s": 18.742,
+     "e": 18.902
+    },
+    {
+     "w": "the",
+     "s": 18.902,
+     "e": 19.002
+    },
+    {
+     "w": "company",
+     "s": 19.002,
+     "e": 19.342
+    },
+    {
+     "w": "itself.",
+     "s": 19.342,
+     "e": 19.722
+    }
+   ],
+   "heard": "in a buyout that debt lands on the company itself.",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "From 2009 to 2016, it made $3.25 billion in operating profit. Interest cost $3.75 billion.",
+   "start": 20.43,
+   "end": 29.471,
+   "words": [
+    {
+     "w": "From",
+     "s": 20.43,
+     "e": 20.53
+    },
+    {
+     "w": "2009",
+     "s": 20.53,
+     "e": 21.25
+    },
+    {
+     "w": "to",
+     "s": 21.25,
+     "e": 21.47
+    },
+    {
+     "w": "2016,",
+     "s": 21.47,
+     "e": 22.17
+    },
+    {
+     "w": "it",
+     "s": 22.51,
+     "e": 22.71
+    },
+    {
+     "w": "made",
+     "s": 22.71,
+     "e": 22.87
+    },
+    {
+     "w": "$3.25",
+     "s": 22.87,
+     "e": 23.87
+    },
+    {
+     "w": "billion",
+     "s": 23.87,
+     "e": 24.53
+    },
+    {
+     "w": "in",
+     "s": 24.53,
+     "e": 25.15
+    },
+    {
+     "w": "operating",
+     "s": 25.15,
+     "e": 25.53
+    },
+    {
+     "w": "profit.",
+     "s": 25.53,
+     "e": 26.11
+    },
+    {
+     "w": "Interest",
+     "s": 26.75,
+     "e": 27.21
+    },
+    {
+     "w": "cost",
+     "s": 27.21,
+     "e": 27.43
+    },
+    {
+     "w": "$3.75",
+     "s": 27.43,
+     "e": 28.69
+    },
+    {
+     "w": "billion.",
+     "s": 28.69,
+     "e": 29.27
+    }
+   ],
+   "heard": "From 2009 to 2016, it made $3.25 billion in operating profit. Interest cost $3.75 billion.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Squeezed by price-cutting rivals and online shopping, it filed for bankruptcy in September 2017.",
+   "start": 29.871,
+   "end": 36.233,
+   "words": [
+    {
+     "w": "Squeezed",
+     "s": 29.871,
+     "e": 30.371
+    },
+    {
+     "w": "by",
+     "s": 30.371,
+     "e": 30.491
+    },
+    {
+     "w": "price-cutting",
+     "s": 30.491,
+     "e": 31.191
+    },
+    {
+     "w": "rivals",
+     "s": 31.191,
+     "e": 31.611
+    },
+    {
+     "w": "and",
+     "s": 31.611,
+     "e": 31.871
+    },
+    {
+     "w": "online",
+     "s": 31.871,
+     "e": 32.231
+    },
+    {
+     "w": "shopping,",
+     "s": 32.231,
+     "e": 32.751
+    },
+    {
+     "w": "it",
+     "s": 33.231,
+     "e": 33.331
+    },
+    {
+     "w": "filed",
+     "s": 33.331,
+     "e": 33.691
+    },
+    {
+     "w": "for",
+     "s": 33.691,
+     "e": 33.891
+    },
+    {
+     "w": "bankruptcy",
+     "s": 33.891,
+     "e": 34.391
+    },
+    {
+     "w": "in",
+     "s": 34.391,
+     "e": 34.771
+    },
+    {
+     "w": "September",
+     "s": 34.771,
+     "e": 35.111
+    },
+    {
+     "w": "2017.",
+     "s": 35.111,
+     "e": 35.751
+    }
+   ],
+   "heard": "Squeezed by price cutting rivals and online shopping, it filed for bankruptcy in September 2017.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "By March, it moved to close or sell its U.S. stores.",
+   "start": 36.633,
+   "end": 40.112,
+   "words": [
+    {
+     "w": "By",
+     "s": 36.633,
+     "e": 36.733
+    },
+    {
+     "w": "March,",
+     "s": 36.733,
+     "e": 37.053
+    },
+    {
+     "w": "it",
+     "s": 37.053,
+     "e": 37.213
+    },
+    {
+     "w": "moved",
+     "s": 37.213,
+     "e": 37.413
+    },
+    {
+     "w": "to",
+     "s": 37.413,
+     "e": 37.593
+    },
+    {
+     "w": "close",
+     "s": 37.593,
+     "e": 37.873
+    },
+    {
+     "w": "or",
+     "s": 37.873,
+     "e": 38.113
+    },
+    {
+     "w": "sell",
+     "s": 38.113,
+     "e": 38.313
+    },
+    {
+     "w": "its",
+     "s": 38.313,
+     "e": 38.493
+    },
+    {
+     "w": "U.S.",
+     "s": 38.493,
+     "e": 39.233
+    },
+    {
+     "w": "stores.",
+     "s": 39.373,
+     "e": 39.753
+    }
+   ],
+   "heard": "By March it moved to close or sell its U.S. stores.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "The toys still sold. The profit just never got past the lenders.",
+   "start": 40.562,
+   "end": 44.316,
+   "words": [
+    {
+     "w": "The",
+     "s": 40.562,
+     "e": 40.662
+    },
+    {
+     "w": "toys",
+     "s": 40.662,
+     "e": 40.962
+    },
+    {
+     "w": "still",
+     "s": 40.962,
+     "e": 41.282
+    },
+    {
+     "w": "sold.",
+     "s": 41.282,
+     "e": 41.702
+    },
+    {
+     "w": "The",
+     "s": 42.102,
+     "e": 42.202
+    },
+    {
+     "w": "profit",
+     "s": 42.202,
+     "e": 42.502
+    },
+    {
+     "w": "just",
+     "s": 42.502,
+     "e": 42.782
+    },
+    {
+     "w": "never",
+     "s": 42.782,
+     "e": 43.042
+    },
+    {
+     "w": "got",
+     "s": 43.042,
+     "e": 43.282
+    },
+    {
+     "w": "past",
+     "s": 43.282,
+     "e": 43.582
+    },
+    {
+     "w": "the",
+     "s": 43.582,
+     "e": 43.762
+    },
+    {
+     "w": "lenders.",
+     "s": 43.762,
+     "e": 44.102
+    }
+   ],
+   "heard": "The toys still sold. The profit just never got past the lenders.",
+   "matched": true
+  }
+ ]
+}

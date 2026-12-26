@@ -417,3 +417,23 @@ Caveats: the $13.2M is a one-time catch-up from a change in estimate, not a quar
 | across its insurers, $6.1B from underwriting plus $10.3B in interest and dividends | first nine months 2026, pre-tax: underwriting earnings $6,128M (GEICO 3,392, BH Primary 868, BHRG 1,868); pre-tax net investment income of the insurance businesses $10,308M (interest 6,722 + dividends 3,586). After tax: $4,800M and $8,472M (match the 8-K operating-earnings table) | 10-Q above; 8-K Ex. 99.1 above |
 | a bank pays interest to hold your money; a well-run insurer gets paid to hold it | interpretation, labelled "OUR READING" on screen | ours |
 Caveats: investment income comes from all invested assets of the insurers (float and shareholder capital), said on screen. Underwriting profit is not guaranteed: GEICO's ratio rose from 82.6% to 90.0% year on year; the 'negative cost' holds for the nine months shown (and 2025). Pre-tax figures are labelled pre-tax. No Buffett/Abel quotes or likenesses used.
+
+## CB029 · toysrus-buyout-debt · "Why Toys R Us went bankrupt: interest ate the profit" (checked 26 Dec 2026)
+Primary: Toys "R" Us, Inc. Form 10-K for fiscal 2016 (year ended 28 Jan 2017; accession 0001005414-17-000011), figures read from SEC XBRL company facts (data.sec.gov/api/xbrl/companyfacts/CIK0001005414.json, browser User-Agent from the shell) and the 10-K text via the fetch agent. Second sources: Reuters via Fox Business (20 Sep 2017), CNBC (15 Mar 2018), Fortune (A. Lashinsky, 20 Sep 2017).
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| Operating profit, fiscal 2016 ("last year before bankruptcy") | $460M (OperatingIncomeLoss, FY ended 28 Jan 2017) | 10-K FY2016 via XBRL (accn 0001005414-17-000011) |
+| Interest bill, fiscal 2016 | $457M; 10-K MD&A: "Interest expense increased by $28 million to $457 million in fiscal 2016" | 10-K FY2016 (verbatim + XBRL InterestExpense) |
+| Net loss shown in source line | −$36M ("Net loss attributable to Toys "R" Us, Inc. of $36 million") | 10-K FY2016 |
+| Net sales ("toys sold $11.5B · FY2016") | $11,540M (FY2015 $11,802M; FY2014 $12,361M) | 10-K FY2016 via XBRL SalesRevenueNet |
+| "GAP: $3M" and "99¢ for each $1" | 460 − 457 = 3; 457 / 460 = 99.3% | own arithmetic; labelled on screen |
+| Bought in 2005 by three investment firms | "On July 21, 2005, we were acquired by an investment group led by entities advised by or affiliated with Bain Capital Private Equity, L.P., Kohlberg Kravis Roberts & Co. L.P., and Vornado Realty Trust." | 10-K FY2016 (verbatim) |
+| $6.6B, largely with borrowed money | "its $6.6 billion leveraged buyout in 2005" (Reuters via Fox Business: https://www.foxbusiness.com/markets/toys-r-us-bankruptcy-how-5b-debt-caught-up-to-toy-retailer); "took the retailer private in 2005 for $6.6 billion, leaving it with $4.9 billion in debt" (CNBC: https://www.cnbc.com/2018/03/15/toys-r-us-submits-plan-to-close-or-sell-us-store-base.html) | two press sources |
+| Debt on the company ($4.8B ball) | total indebtedness $4.8B at 28 Jan 2017 (XBRL LongTermDebt 4,800M; 10-Q balance sheet: long-term 4,642 + current 119) | 10-K FY2016 / 10-Q Q3 2017 |
+| FY2009–FY2016 operating profit vs interest | operating earnings 784, 646, 582, 556, −350, 191, 378, 460 = $3,247M; interest expense 447, 521, 442, 480, 524, 451, 429, 457 = $3,751M | 10-Ks filed 2012–2017 via XBRL (latest filing per year); sums are ours, said on screen |
+| Squeezed by price-cutting rivals and online shopping | court filings cite "price-cutting rivals and weakened e-commerce business" | CNBC, 15 Mar 2018 (attributed on screen: "causes named in its court filings") |
+| Chapter 11, 18 Sep 2017 | "on September 18, 2017 (the "U.S. Petition Date"), the Company… filed voluntary petitions…" | 10-Q for quarter ended 28 Oct 2017: https://www.sec.gov/Archives/edgar/data/1005414/000100541417000047/tru10281710q.htm |
+| Debt ≈$5B at filing (source line) | "its $5.2 billion debt pile" (Reuters via Fox Business); "more than $5 billion in debt" (Fortune: https://fortune.com/2017/09/20/toys-r-us-bankruptc-debt-leverage/) | two press sources |
+| By March, moved to close or sell its U.S. stores (≈800) | "filing documents with the bankruptcy court that will lead to the sale or closing of its roughly 800 U.S. stores" | CNBC, 15 Mar 2018 |
+| "The profit just never got past the lenders" | interpretation (marked "Our reading" on screen), based on interest ≈ 99% of FY2016 operating profit and > operating profit over FY2009–2016 | own reading |
+Not used: cash interest paid ($385M FY2016, XBRL InterestPaid) — the VO uses interest expense; NPR's March 2018 story (robots-blocked); any "Amazon killed Toys R Us" claim; the 2000–2004 Amazon partnership (not checked today).
