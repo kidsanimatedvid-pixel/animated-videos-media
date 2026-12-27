@@ -1,0 +1,646 @@
+{
+ "slug": "delta-amex-miles",
+ "total": 43.1,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$8.2 billion. That's what American Express paid Delta in 2025.",
+   "start": 0.25,
+   "end": 5.455,
+   "words": [
+    {
+     "w": "$8.2",
+     "s": 0.25,
+     "e": 0.99
+    },
+    {
+     "w": "billion.",
+     "s": 0.99,
+     "e": 1.33
+    },
+    {
+     "w": "That's",
+     "s": 2.19,
+     "e": 2.55
+    },
+    {
+     "w": "what",
+     "s": 2.55,
+     "e": 2.69
+    },
+    {
+     "w": "American",
+     "s": 2.69,
+     "e": 3.01
+    },
+    {
+     "w": "Express",
+     "s": 3.01,
+     "e": 3.47
+    },
+    {
+     "w": "paid",
+     "s": 3.47,
+     "e": 3.87
+    },
+    {
+     "w": "Delta",
+     "s": 3.87,
+     "e": 4.27
+    },
+    {
+     "w": "in",
+     "s": 4.27,
+     "e": 4.45
+    },
+    {
+     "w": "2025.",
+     "s": 4.45,
+     "e": 4.91
+    }
+   ],
+   "heard": "$8.2 billion. That's what American Express paid Delta in 2025.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Delta's operating profit that whole year: $5.8 billion.",
+   "start": 5.805,
+   "end": 9.621,
+   "words": [
+    {
+     "w": "Delta's",
+     "s": 5.805,
+     "e": 6.225
+    },
+    {
+     "w": "operating",
+     "s": 6.225,
+     "e": 6.585
+    },
+    {
+     "w": "profit",
+     "s": 6.585,
+     "e": 7.045
+    },
+    {
+     "w": "that",
+     "s": 7.045,
+     "e": 7.305
+    },
+    {
+     "w": "whole",
+     "s": 7.305,
+     "e": 7.565
+    },
+    {
+     "w": "year:",
+     "s": 7.565,
+     "e": 7.845
+    },
+    {
+     "w": "$5.8",
+     "s": 8.125,
+     "e": 9.025
+    },
+    {
+     "w": "billion.",
+     "s": 9.025,
+     "e": 9.365
+    }
+   ],
+   "heard": "Delta's operating profit that whole year, 5.8 billion.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So what is American Express actually buying?",
+   "start": 10.021,
+   "end": 12.624,
+   "words": [
+    {
+     "w": "So",
+     "s": 10.021,
+     "e": 10.181
+    },
+    {
+     "w": "what",
+     "s": 10.181,
+     "e": 10.381
+    },
+    {
+     "w": "is",
+     "s": 10.381,
+     "e": 10.501
+    },
+    {
+     "w": "American",
+     "s": 10.501,
+     "e": 10.901
+    },
+    {
+     "w": "Express",
+     "s": 10.901,
+     "e": 11.421
+    },
+    {
+     "w": "actually",
+     "s": 11.421,
+     "e": 11.981
+    },
+    {
+     "w": "buying?",
+     "s": 11.981,
+     "e": 12.341
+    }
+   ],
+   "heard": "So what is American Express actually buying?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Miles. Delta sells them to the card company, paid every month.",
+   "start": 13.024,
+   "end": 16.521,
+   "words": [
+    {
+     "w": "Miles.",
+     "s": 13.024,
+     "e": 13.364
+    },
+    {
+     "w": "Delta",
+     "s": 13.604,
+     "e": 13.784
+    },
+    {
+     "w": "sells",
+     "s": 13.784,
+     "e": 14.164
+    },
+    {
+     "w": "them",
+     "s": 14.164,
+     "e": 14.404
+    },
+    {
+     "w": "to",
+     "s": 14.404,
+     "e": 14.544
+    },
+    {
+     "w": "the",
+     "s": 14.544,
+     "e": 14.644
+    },
+    {
+     "w": "card",
+     "s": 14.644,
+     "e": 14.884
+    },
+    {
+     "w": "company,",
+     "s": 14.884,
+     "e": 15.344
+    },
+    {
+     "w": "paid",
+     "s": 15.624,
+     "e": 15.844
+    },
+    {
+     "w": "every",
+     "s": 15.844,
+     "e": 16.144
+    },
+    {
+     "w": "month.",
+     "s": 16.144,
+     "e": 16.404
+    }
+   ],
+   "heard": "Miles, Delta sells them to the card company, paid every month.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Cardholders earn those miles with every purchase on a Delta card.",
+   "start": 16.871,
+   "end": 20.684,
+   "words": [
+    {
+     "w": "Cardholders",
+     "s": 16.871,
+     "e": 17.49
+    },
+    {
+     "w": "earn",
+     "s": 17.49,
+     "e": 17.776
+    },
+    {
+     "w": "those",
+     "s": 17.776,
+     "e": 18.11
+    },
+    {
+     "w": "miles",
+     "s": 18.11,
+     "e": 18.443
+    },
+    {
+     "w": "with",
+     "s": 18.443,
+     "e": 18.729
+    },
+    {
+     "w": "every",
+     "s": 18.729,
+     "e": 19.062
+    },
+    {
+     "w": "purchase",
+     "s": 19.062,
+     "e": 19.538
+    },
+    {
+     "w": "on",
+     "s": 19.538,
+     "e": 19.729
+    },
+    {
+     "w": "a",
+     "s": 19.729,
+     "e": 19.872
+    },
+    {
+     "w": "Delta",
+     "s": 19.872,
+     "e": 20.205
+    },
+    {
+     "w": "card.",
+     "s": 20.205,
+     "e": 20.491
+    }
+   ],
+   "heard": "Card holders earn those miles with every purchase on a Delta card.",
+   "matched": false
+  },
+  {
+   "id": "L6",
+   "text": "It isn't free money: Delta still owes the trips those miles buy.",
+   "start": 21.034,
+   "end": 24.691,
+   "words": [
+    {
+     "w": "It",
+     "s": 21.034,
+     "e": 21.134
+    },
+    {
+     "w": "isn't",
+     "s": 21.134,
+     "e": 21.414
+    },
+    {
+     "w": "free",
+     "s": 21.414,
+     "e": 21.574
+    },
+    {
+     "w": "money:",
+     "s": 21.574,
+     "e": 21.854
+    },
+    {
+     "w": "Delta",
+     "s": 22.194,
+     "e": 22.474
+    },
+    {
+     "w": "still",
+     "s": 22.474,
+     "e": 22.834
+    },
+    {
+     "w": "owes",
+     "s": 22.834,
+     "e": 23.114
+    },
+    {
+     "w": "the",
+     "s": 23.114,
+     "e": 23.274
+    },
+    {
+     "w": "trips",
+     "s": 23.274,
+     "e": 23.534
+    },
+    {
+     "w": "those",
+     "s": 23.534,
+     "e": 23.774
+    },
+    {
+     "w": "miles",
+     "s": 23.774,
+     "e": 24.134
+    },
+    {
+     "w": "buy.",
+     "s": 24.134,
+     "e": 24.454
+    }
+   ],
+   "heard": "It isn't free money. Delta still owes the trips those miles by.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "In 2025, about one in eight miles flown on Delta was an award trip.",
+   "start": 25.041,
+   "end": 29.562,
+   "words": [
+    {
+     "w": "In",
+     "s": 25.041,
+     "e": 25.121
+    },
+    {
+     "w": "2025,",
+     "s": 25.121,
+     "e": 25.861
+    },
+    {
+     "w": "about",
+     "s": 26.281,
+     "e": 26.501
+    },
+    {
+     "w": "one",
+     "s": 26.501,
+     "e": 26.881
+    },
+    {
+     "w": "in",
+     "s": 26.881,
+     "e": 27.001
+    },
+    {
+     "w": "eight",
+     "s": 27.001,
+     "e": 27.221
+    },
+    {
+     "w": "miles",
+     "s": 27.221,
+     "e": 27.561
+    },
+    {
+     "w": "flown",
+     "s": 27.561,
+     "e": 27.881
+    },
+    {
+     "w": "on",
+     "s": 27.881,
+     "e": 28.101
+    },
+    {
+     "w": "Delta",
+     "s": 28.101,
+     "e": 28.461
+    },
+    {
+     "w": "was",
+     "s": 28.461,
+     "e": 28.801
+    },
+    {
+     "w": "an",
+     "s": 28.801,
+     "e": 28.921
+    },
+    {
+     "w": "award",
+     "s": 28.921,
+     "e": 29.181
+    },
+    {
+     "w": "trip.",
+     "s": 29.181,
+     "e": 29.481
+    }
+   ],
+   "heard": "In 2025, about one in eight miles flown on Delta was an award trip.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "For American Express, Delta cards carry about 13% of all its card spending.",
+   "start": 29.912,
+   "end": 34.86,
+   "words": [
+    {
+     "w": "For",
+     "s": 29.912,
+     "e": 30.012
+    },
+    {
+     "w": "American",
+     "s": 30.012,
+     "e": 30.352
+    },
+    {
+     "w": "Express,",
+     "s": 30.352,
+     "e": 30.892
+    },
+    {
+     "w": "Delta",
+     "s": 31.292,
+     "e": 31.452
+    },
+    {
+     "w": "cards",
+     "s": 31.452,
+     "e": 31.932
+    },
+    {
+     "w": "carry",
+     "s": 31.932,
+     "e": 32.252
+    },
+    {
+     "w": "about",
+     "s": 32.252,
+     "e": 32.512
+    },
+    {
+     "w": "13%",
+     "s": 32.512,
+     "e": 33.352
+    },
+    {
+     "w": "of",
+     "s": 33.352,
+     "e": 33.612
+    },
+    {
+     "w": "all",
+     "s": 33.612,
+     "e": 33.752
+    },
+    {
+     "w": "its",
+     "s": 33.752,
+     "e": 33.912
+    },
+    {
+     "w": "card",
+     "s": 33.912,
+     "e": 34.232
+    },
+    {
+     "w": "spending.",
+     "s": 34.232,
+     "e": 34.492
+    }
+   ],
+   "heard": "For American Express, Delta cards carry about 13% of all its card spending.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "This year, Delta expects more than $9 billion.",
+   "start": 35.21,
+   "end": 37.843,
+   "words": [
+    {
+     "w": "This",
+     "s": 35.21,
+     "e": 35.35
+    },
+    {
+     "w": "year,",
+     "s": 35.35,
+     "e": 35.63
+    },
+    {
+     "w": "Delta",
+     "s": 35.75,
+     "e": 35.97
+    },
+    {
+     "w": "expects",
+     "s": 35.97,
+     "e": 36.45
+    },
+    {
+     "w": "more",
+     "s": 36.45,
+     "e": 36.75
+    },
+    {
+     "w": "than",
+     "s": 36.75,
+     "e": 36.93
+    },
+    {
+     "w": "$9",
+     "s": 36.93,
+     "e": 37.31
+    },
+    {
+     "w": "billion.",
+     "s": 37.31,
+     "e": 37.59
+    }
+   ],
+   "heard": "This year, Delta expects more than $9 billion.",
+   "matched": true
+  },
+  {
+   "id": "L10",
+   "text": "So every swipe is a small ticket sale. Last year, they added up to",
+   "start": 38.243,
+   "end": 42.195,
+   "words": [
+    {
+     "w": "So",
+     "s": 38.243,
+     "e": 38.363
+    },
+    {
+     "w": "every",
+     "s": 38.363,
+     "e": 38.623
+    },
+    {
+     "w": "swipe",
+     "s": 38.623,
+     "e": 38.963
+    },
+    {
+     "w": "is",
+     "s": 38.963,
+     "e": 39.203
+    },
+    {
+     "w": "a",
+     "s": 39.203,
+     "e": 39.303
+    },
+    {
+     "w": "small",
+     "s": 39.303,
+     "e": 39.583
+    },
+    {
+     "w": "ticket",
+     "s": 39.583,
+     "e": 39.863
+    },
+    {
+     "w": "sale.",
+     "s": 39.863,
+     "e": 40.263
+    },
+    {
+     "w": "Last",
+     "s": 40.583,
+     "e": 40.923
+    },
+    {
+     "w": "year,",
+     "s": 40.923,
+     "e": 41.163
+    },
+    {
+     "w": "they",
+     "s": 41.163,
+     "e": 41.343
+    },
+    {
+     "w": "added",
+     "s": 41.343,
+     "e": 41.623
+    },
+    {
+     "w": "up",
+     "s": 41.623,
+     "e": 41.863
+    },
+    {
+     "w": "to",
+     "s": 41.863,
+     "e": 42.023
+    }
+   ],
+   "heard": "So every swipe is a small ticket sale. Last year they added up to.",
+   "matched": true
+  }
+ ]
+}

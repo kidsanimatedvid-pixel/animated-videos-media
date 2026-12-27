@@ -437,3 +437,19 @@ Primary: Toys "R" Us, Inc. Form 10-K for fiscal 2016 (year ended 28 Jan 2017; ac
 | By March, moved to close or sell its U.S. stores (≈800) | "filing documents with the bankruptcy court that will lead to the sale or closing of its roughly 800 U.S. stores" | CNBC, 15 Mar 2018 |
 | "The profit just never got past the lenders" | interpretation (marked "Our reading" on screen), based on interest ≈ 99% of FY2016 operating profit and > operating profit over FY2009–2016 | own reading |
 Not used: cash interest paid ($385M FY2016, XBRL InterestPaid) — the VO uses interest expense; NPR's March 2018 story (robots-blocked); any "Amazon killed Toys R Us" claim; the 2000–2004 Amazon partnership (not checked today).
+
+## CB030 · delta-amex-miles · "How Delta really makes money from American Express" (checked 27 Dec 2026)
+| Claim on screen / in VO | Figure | Source |
+|---|---|---|
+| Amex paid Delta $8.2B in 2025 | "In 2025, remuneration from American Express totaled $8.2 billion" (+11% vs 2024; "related to the SkyMiles program") | Delta Air Lines Form 10-K 2025, filed 10 Feb 2026 (Item 1 SkyMiles; MD&A cash flow), read in the shell: https://s2.q4cdn.com/181345880/files/doc_financials/2025/q4/DAL-12-31-2025-10K-2-10-26-Filed.pdf |
+| Same figure, second document | "American Express remuneration in 2025 grew 11 percent to $8.2 billion" | Delta December quarter / full year 2025 results release, 13 Jan 2026 (PDF read in the shell): https://news.delta.com/sites/default/files/2026-01/delta-air-lines-announces-december-quarter-and-full-year-2025-results-vf.pdf ; also https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx |
+| Operating profit 2025 $5.8B | operating income $5,822M; revenue $63,364M | same release, income statement |
+| "a payment, not profit · shown for scale" | interpretation: remuneration is cash for miles and benefits; part is deferred until travel | our framing, from the 10-K accounting note |
+| Delta sells miles, paid monthly | "We sell miles to American Express…"; "Payments are typically due to us monthly based on the volume of miles sold" | 10-K 2025, Note 1/MD&A (sale of miles to participating companies) |
+| Cardholders earn miles on purchases | "Cardholders earn miles for making purchases using co-branded cards"; Membership Rewards points can also become miles | 10-K 2025, critical accounting estimates |
+| Delta still owes the trips | "We defer the amount allocated to award travel … and recognize loyalty travel awards in passenger revenue as the miles are redeemed and transportation is provided" | 10-K 2025 |
+| "about one in eight miles flown … was an award trip" | "In 2025, 12% of revenue miles flown on Delta were from award travel" (~35M award tickets); 1 in 8 = our rounding of 12% (all SkyMiles awards, not only Amex miles) | 10-K 2025, Item 1 |
+| Delta cards ≈13% of Amex card spending | "Delta cobrand portfolio continued to represent approximately 13 percent of worldwide billed business and approximately 21 percent of worldwide Card Member loans as of December 31, 2025"; agreement runs through end of 2029 | American Express 2025 Annual Report (10-K), read in the shell: https://s26.q4cdn.com/747928648/files/doc_financials/2025/ar/American-Express-Annual-Report-2025.pdf |
+| 2026 expected >$9B; $10B goal | "we now expect remuneration of more than $9 billion this year on the way to $10 billion" | Delta Q3 2026 earnings call (corrected transcript), 9 Oct 2026: https://s2.q4cdn.com/181345880/files/doc_earnings/2026/q3/transcript/CORRECTED-TRANSCRIPT-Delta-Air-Lines-Inc-DAL-US-Q3-2026-Earnings-Call.pdf |
+| "Miles earned +2,500…" counter | illustrative, labelled on screen | — |
+| Demand evidence | airline-miles Shorts outliers: "My light bill earns airline miles!" 572.8K views (379×, 14 Dec 2026); "These cards pilots give away…" 3.8M (20×, 20 Dec 2026) | vidIQ outliers, 27 Dec 2026 |

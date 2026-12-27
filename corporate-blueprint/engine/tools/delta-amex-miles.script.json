@@ -1,0 +1,63 @@
+{
+ "slug": "delta-amex-miles",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$8.2 billion. That's what American Express paid Delta in 2025.",
+   "spoken": "Eight point two billion dollars. That's what American Express paid Delta in twenty twenty-five.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "Delta's operating profit that whole year: $5.8 billion.",
+   "spoken": "Delta's operating profit that whole year: five point eight billion.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "So what is American Express actually buying?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "Miles. Delta sells them to the card company, paid every month.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Cardholders earn those miles with every purchase on a Delta card.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "It isn't free money: Delta still owes the trips those miles buy.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L7",
+   "text": "In 2025, about one in eight miles flown on Delta was an award trip.",
+   "spoken": "In twenty twenty-five, about one in eight miles flown on Delta was an award trip.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "For American Express, Delta cards carry about 13% of all its card spending.",
+   "spoken": "For American Express, Delta cards carry about thirteen percent of all its card spending.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L9",
+   "text": "This year, Delta expects more than $9 billion.",
+   "spoken": "This year, Delta expects more than nine billion.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L10",
+   "text": "So every swipe is a small ticket sale. Last year, they added up to",
+   "pauseAfter": 0.0
+  }
+ ]
+}

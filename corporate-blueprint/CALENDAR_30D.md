@@ -1,5 +1,43 @@
-# 30-day calendar (v1, 28 Nov 2026)
+# 30-day calendar (v2, weekly review 27 Dec 2026)
 
+Days 31–60 = Shorts made 28 Dec 2026 – 26 Jan 2027, each public the next day at 19:00 Jerusalem. Day 30 was produced on 27 Dec as **CB030 Delta–Amex miles** (swapped in for SpaceX, which moves to day 53). Pillar mix for v2, set from the 27 Dec data (median engaged views: Strategies 41.5, Hidden monopolies 18, Corporate secrets 15, Rise and fall 9.5): Strategies 8, Corporate secrets 7, Rise and fall 7, Hidden monopolies 4, Psychology 2, Future 2. No pillar runs twice in a row; no two airlines within 5 days. Defaults from the review: number-first hook, a plain question by second 10, 40–47 s, E7 loop ending on alternate days. CANDIDATE topics are fact-checked the day before; a failed premise swaps in the next VERIFIED/NUANCE row. The daily run may still swap in a stronger fresh topic (score it against the calendar topic in RUN_LOG). Long-form stays on hold until the pipeline is tested (LONGFORM_001.md).
+
+| Day | Format | Pillar | Topic (working title) | Premise | Hook idea |
+|---|---|---|---|---|---|
+| 30 | Short | Secrets | How Delta really makes money from American Express: $8.2B for miles (PRODUCED 27 Dec, scheduled 28 Dec 19:00; E7 arm B) | VERIFIED (Delta 10-K 2025, Amex AR 2025, Delta Q3 2026 call) | $8.2B card → jet |
+| 31 | Short | BS | How Arm earns from almost every phone without making chips (I067) | CANDIDATE | royalty per chip, 350B+ chips |
+| 32 | Short | RF | How Nokia lost the phone war, and survived (I038) | NUANCE | 2010 share bar flips; not bankrupt |
+| 33 | Short | CS | Why Uber lost money for 14 years, then didn't (I015) | CANDIDATE | the first profitable year |
+| 34 | Short | BS | How Dollar General grows where Walmart won't go (I064) | CANDIDATE | store count vs town size |
+| 35 | Short | HM | ASML: the machine every chipmaker needs (I031) | VERIFIED | one machine, one supplier |
+| 36 | Short | BP | How Duolingo turned a streak into growth (I094) | CANDIDATE | the flame counter; company figures only |
+| 37 | Short | RF | WeWork: long leases, short memberships (I040) | VERIFIED | mismatch clock |
+| 38 | Short | CS | How Spotify pays artists, and why it barely profits (I014) | CANDIDATE | one stream, many hands |
+| 39 | Short | BS | How Emirates built an airline empire in the desert (I058) | VERIFIED | record profit; subsidy claims contested |
+| 40 | Short | FE | Weight-loss drugs: Novo vs Lilly (I077) | CANDIDATE | advertiser-safe framing |
+| 41 | Short | HM | YKK: the zipper company you never noticed (I035) | CANDIDATE | share estimates labelled |
+| 42 | Short | CS | How Hershey handles a cocoa price spike (I095) | CANDIDATE | cocoa bar vs price tag |
+| 43 | Short | RF | How BlackBerry went from 50% to 0% (I044) | CANDIDATE | share bars via IDC/Gartner press |
+| 44 | Short | BS | How In-N-Out refuses to grow on purpose (I062) | CANDIDATE | private: no invented figures |
+| 45 | Short | BP | Why free-shipping thresholds make you spend more (I025) | CANDIDATE | tie to a named retailer |
+| 46 | Short | CS | The business behind airport duty-free (I007) | NUANCE | concession split |
+| 47 | Short | RF | Concorde: did it really make no money? (I054) | CANDIDATE | BA profits myth-check |
+| 48 | Short | BS | How Uniqlo beat fast fashion with basics (I073) | CANDIDATE | one shirt, ten years |
+| 49 | Short | HM | TSMC: the factory behind your phone (I032) | CANDIDATE | one fab, many logos |
+| 50 | Short | CS | How Rolex turned scarcity into strategy (I019) | NUANCE | empty display case |
+| 51 | Short | RF | How Sears lost to Amazon after inventing mail order (I046) | CANDIDATE | catalogue vs website |
+| 52 | Short | BS | How Patagonia gave the company away (I066) | CANDIDATE | 2022 trust structure |
+| 53 | Short | FE | How SpaceX made rockets reusable (I078, moved from day 30) | CANDIDATE | booster flight count; cost figures are estimates |
+| 54 | Short | CS | How Shein ships so cheap, and what changed in 2025 (I063) | CANDIDATE | de minimis rule |
+| 55 | Short | RF | How Tupperware lost the kitchen (I101) | CANDIDATE | 2024 bankruptcy |
+| 56 | Short | BS | How Singapore Airlines built a luxury brand (I059) | VERIFIED |  |
+| 57 | Short | HM | BlackRock: whose money is it? (I033) | NUANCE | client assets, not owned |
+| 58 | Short | CS | Why Hermès bags are hard to buy (I020) | NUANCE | capacity per Hermès |
+| 59 | Short | BS | Why Trader Joe's has no sales or loyalty program (I060) | CANDIDATE | private: careful with figures |
+| 60 | Short | RF | The fall of Pan Am (I051) | CANDIDATE |  |
+
+---
+## Calendar v1 (28 Nov – 27 Dec 2026, archived)
 Day 1 is the first day after the owner approves CB001 and the rebrand is live (target: Tue 1 Dec 2026). Shorts go out daily in the 18:00–21:00 Jerusalem window. From week 3 there is one long-form video a week. The order front-loads topics whose premises are already fact-checked (VERIFIED/NUANCE) and rotates the pillars. CANDIDATE topics get a full fact-check during the week before their slot, and are swapped out if the premise fails.
 
 | Day | Format | Pillar | Topic (working title) | Premise | Hook idea |

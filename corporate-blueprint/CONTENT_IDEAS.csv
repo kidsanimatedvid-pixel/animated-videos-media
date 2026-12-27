@@ -4,7 +4,7 @@ I002,McDonald's Is Really a Landlord,CS,23,20,18,7,7,9,84,VERIFIED,"PRODUCED #00
 I003,Where Your 2% Swipe Fee Actually Goes (Visa),CS,22,17,18,10,6,10,83,PRODUCED,"CB004 1 Dec 2026; most goes to issuing bank (interchange); Visa network fee ~0.14%; FY2026 $45.9B rev, $23.5B net income"
 I020,Why Hermès Bags Are So Hard to Buy,CS,23,17,17,8,8,10,83,NUANCE,antitrust suit dismissed 2025; scarcity = capacity per Hermès
 I041,How LEGO Nearly Went Broke,RF,22,19,19,7,8,9,84,PRODUCED,CB003 30 Nov 2026; 2003 record loss; refocus; 2025 records
-I078,How SpaceX Made Rockets Reusable — and Cheap,FE,22,18,19,6,8,9,82,CANDIDATE,
+I078,How SpaceX Made Rockets Reusable — and Cheap,FE,21,18,19,5,7,9,79,CANDIDATE,"27 Dec 2026: passed over for Delta–Amex (private, cost figures are estimates, heavily covered; record 37th booster flight Aug 2026); calendar v2 day 53"
 I004,Why Printer Ink Costs So Much,CS,23,18,18,10,8,8,85,VERIFIED,"PRODUCED #006 (3 Dec 2026). HP FY2026 (24 Nov 2026): Printing $16.546B rev, $3.078B op profit (18.6%) vs Personal Systems $43.982B, $1.927B (4.4%); Supplies $10.806B; Lores quotes Jan 2024"
 I005,Why Airlines Sell More Seats Than They Have,CS,22,18,19,10,7,8,84,PRODUCED,"PRODUCED #009 (6 Dec 2026). DOT Q3 2026 via VFTW 21 Nov 2026: Delta 49,231 volunteers / 0 involuntary; Frontier 841 / 2,514 (69% of bumps, ~4% of pax); AA 60% of 24,596 bumps in 2025; AA no-invol mandate from 30 Sep 2026"
 I008,Why Red Bull Is a Media Company,CS,21,17,19,9,7,8,81,VERIFIED,"PRODUCED #010 (7 Dec 2026). Media House, F1 teams, football clubs; €12.2B 2025; company profile 2025: 13.969bn cans, EUR 12.196bn; Stratos 8M+ concurrent streams (YouTube blog 2012)"
@@ -103,3 +103,4 @@ I092,How Starbucks Sizes Make You Buy Bigger,BP,19,15,17,8,5,7,71,CANDIDATE,
 I102,How Napster Changed Music Forever (and Died),RF,19,15,14,7,8,7,70,CANDIDATE,
 I050,How Vine Died,RF,19,15,14,7,7,7,69,CANDIDATE,
 I104,How Walmart Really Makes Money: 1/3 of Profit Is Ads & Fees,CS,23,19,18,9,7,10,86,VERIFIED,"PRODUCED #022 (19 Dec 2026). FY2026 10-K: net sales $706.4B, op. income 4.2%, membership fees $4.4B; ads $6.4B (CFO, 19 Feb 2026); ads + fees ~one-third of operating income (CEO, 21 May 2026; CFO 19 Feb 2026: nearly one-third)"
+I105,How Delta Really Makes Money From American Express,CS,23,19,18,9,8,10,87,VERIFIED,"PRODUCED #030 (27 Dec 2026). Delta 10-K 2025: Amex remuneration $8.2B (+11%) vs operating income $5.8B; 12% of revenue miles flown = award travel; Amex AR 2025: Delta ≈13% of worldwide billed business; >$9B expected 2026 (Q3 call 9 Oct 2026). Overlaps I083 (points) at the airline end"
