@@ -1,0 +1,711 @@
+{
+ "slug": "arm-royalty-blueprint",
+ "total": 44.53,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$2.6 billion. That's what Arm collected in royalties last fiscal year, on chips it didn't make.",
+   "start": 0.25,
+   "end": 6.688,
+   "words": [
+    {
+     "w": "$2.6",
+     "s": 0.25,
+     "e": 1.05
+    },
+    {
+     "w": "billion.",
+     "s": 1.05,
+     "e": 1.39
+    },
+    {
+     "w": "That's",
+     "s": 2.23,
+     "e": 2.65
+    },
+    {
+     "w": "what",
+     "s": 2.65,
+     "e": 2.79
+    },
+    {
+     "w": "Arm",
+     "s": 2.79,
+     "e": 3.03
+    },
+    {
+     "w": "collected",
+     "s": 3.03,
+     "e": 3.53
+    },
+    {
+     "w": "in",
+     "s": 3.53,
+     "e": 3.69
+    },
+    {
+     "w": "royalties",
+     "s": 3.69,
+     "e": 4.19
+    },
+    {
+     "w": "last",
+     "s": 4.19,
+     "e": 4.51
+    },
+    {
+     "w": "fiscal",
+     "s": 4.51,
+     "e": 4.85
+    },
+    {
+     "w": "year,",
+     "s": 4.85,
+     "e": 5.25
+    },
+    {
+     "w": "on",
+     "s": 5.25,
+     "e": 5.63
+    },
+    {
+     "w": "chips",
+     "s": 5.63,
+     "e": 5.93
+    },
+    {
+     "w": "it",
+     "s": 5.93,
+     "e": 6.13
+    },
+    {
+     "w": "didn't",
+     "s": 6.13,
+     "e": 6.37
+    },
+    {
+     "w": "make.",
+     "s": 6.37,
+     "e": 6.49
+    }
+   ],
+   "heard": "$2.6 billion. That's what ARM collected in royalties last fiscal year on chips it didn't make.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Its designs run more than 99% of smartphone processors.",
+   "start": 7.038,
+   "end": 10.869,
+   "words": [
+    {
+     "w": "Its",
+     "s": 7.038,
+     "e": 7.158
+    },
+    {
+     "w": "designs",
+     "s": 7.158,
+     "e": 7.618
+    },
+    {
+     "w": "run",
+     "s": 7.618,
+     "e": 7.918
+    },
+    {
+     "w": "more",
+     "s": 7.918,
+     "e": 8.138
+    },
+    {
+     "w": "than",
+     "s": 8.138,
+     "e": 8.298
+    },
+    {
+     "w": "99%",
+     "s": 8.298,
+     "e": 9.278
+    },
+    {
+     "w": "of",
+     "s": 9.278,
+     "e": 9.498
+    },
+    {
+     "w": "smartphone",
+     "s": 9.498,
+     "e": 9.978
+    },
+    {
+     "w": "processors.",
+     "s": 9.978,
+     "e": 10.458
+    }
+   ],
+   "heard": "Its designs run more than 99% of smartphone processors.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So how do you get paid for a chip you never build?",
+   "start": 11.269,
+   "end": 13.872,
+   "words": [
+    {
+     "w": "So",
+     "s": 11.269,
+     "e": 11.409
+    },
+    {
+     "w": "how",
+     "s": 11.409,
+     "e": 11.589
+    },
+    {
+     "w": "do",
+     "s": 11.589,
+     "e": 11.729
+    },
+    {
+     "w": "you",
+     "s": 11.729,
+     "e": 11.829
+    },
+    {
+     "w": "get",
+     "s": 11.829,
+     "e": 11.989
+    },
+    {
+     "w": "paid",
+     "s": 11.989,
+     "e": 12.269
+    },
+    {
+     "w": "for",
+     "s": 12.269,
+     "e": 12.489
+    },
+    {
+     "w": "a",
+     "s": 12.489,
+     "e": 12.549
+    },
+    {
+     "w": "chip",
+     "s": 12.549,
+     "e": 12.829
+    },
+    {
+     "w": "you",
+     "s": 12.829,
+     "e": 13.129
+    },
+    {
+     "w": "never",
+     "s": 13.129,
+     "e": 13.329
+    },
+    {
+     "w": "build?",
+     "s": 13.329,
+     "e": 13.669
+    }
+   ],
+   "heard": "So how do you get paid for a chip you never build?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "You sell the blueprint.",
+   "start": 14.272,
+   "end": 15.592,
+   "words": [
+    {
+     "w": "You",
+     "s": 14.272,
+     "e": 14.392
+    },
+    {
+     "w": "sell",
+     "s": 14.392,
+     "e": 14.712
+    },
+    {
+     "w": "the",
+     "s": 14.712,
+     "e": 14.892
+    },
+    {
+     "w": "blueprint.",
+     "s": 14.892,
+     "e": 15.132
+    }
+   ],
+   "heard": "you sell the blueprint.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Chipmakers pay a fee to license Arm's designs.",
+   "start": 15.942,
+   "end": 18.94,
+   "words": [
+    {
+     "w": "Chipmakers",
+     "s": 15.942,
+     "e": 16.342
+    },
+    {
+     "w": "pay",
+     "s": 16.342,
+     "e": 16.742
+    },
+    {
+     "w": "a",
+     "s": 16.742,
+     "e": 16.862
+    },
+    {
+     "w": "fee",
+     "s": 16.862,
+     "e": 17.122
+    },
+    {
+     "w": "to",
+     "s": 17.122,
+     "e": 17.362
+    },
+    {
+     "w": "license",
+     "s": 17.362,
+     "e": 17.702
+    },
+    {
+     "w": "Arm's",
+     "s": 17.702,
+     "e": 18.162
+    },
+    {
+     "w": "designs.",
+     "s": 18.162,
+     "e": 18.522
+    }
+   ],
+   "heard": "Chipmakers pay a fee to license arms designs.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Then they pay a royalty on every chip they ship: a cut of its price, or a fixed fee.",
+   "start": 19.29,
+   "end": 23.996,
+   "words": [
+    {
+     "w": "Then",
+     "s": 19.29,
+     "e": 19.41
+    },
+    {
+     "w": "they",
+     "s": 19.41,
+     "e": 19.51
+    },
+    {
+     "w": "pay",
+     "s": 19.51,
+     "e": 19.69
+    },
+    {
+     "w": "a",
+     "s": 19.69,
+     "e": 19.79
+    },
+    {
+     "w": "royalty",
+     "s": 19.79,
+     "e": 20.15
+    },
+    {
+     "w": "on",
+     "s": 20.15,
+     "e": 20.45
+    },
+    {
+     "w": "every",
+     "s": 20.45,
+     "e": 20.73
+    },
+    {
+     "w": "chip",
+     "s": 20.73,
+     "e": 21.01
+    },
+    {
+     "w": "they",
+     "s": 21.01,
+     "e": 21.21
+    },
+    {
+     "w": "ship:",
+     "s": 21.21,
+     "e": 21.55
+    },
+    {
+     "w": "a",
+     "s": 21.91,
+     "e": 21.99
+    },
+    {
+     "w": "cut",
+     "s": 21.99,
+     "e": 22.17
+    },
+    {
+     "w": "of",
+     "s": 22.17,
+     "e": 22.29
+    },
+    {
+     "w": "its",
+     "s": 22.29,
+     "e": 22.41
+    },
+    {
+     "w": "price,",
+     "s": 22.41,
+     "e": 22.79
+    },
+    {
+     "w": "or",
+     "s": 22.79,
+     "e": 23.11
+    },
+    {
+     "w": "a",
+     "s": 23.11,
+     "e": 23.23
+    },
+    {
+     "w": "fixed",
+     "s": 23.23,
+     "e": 23.47
+    },
+    {
+     "w": "fee.",
+     "s": 23.47,
+     "e": 23.81
+    }
+   ],
+   "heard": "then they pay a royalty on every chip they ship, a cut of its price or a fixed fee.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "More than 350 billion Arm-based chips have shipped.",
+   "start": 24.346,
+   "end": 27.781,
+   "words": [
+    {
+     "w": "More",
+     "s": 24.346,
+     "e": 24.466
+    },
+    {
+     "w": "than",
+     "s": 24.466,
+     "e": 24.646
+    },
+    {
+     "w": "350",
+     "s": 24.646,
+     "e": 25.666
+    },
+    {
+     "w": "billion",
+     "s": 25.666,
+     "e": 26.146
+    },
+    {
+     "w": "Arm-based",
+     "s": 26.146,
+     "e": 26.746
+    },
+    {
+     "w": "chips",
+     "s": 26.746,
+     "e": 27.106
+    },
+    {
+     "w": "have",
+     "s": 27.106,
+     "e": 27.286
+    },
+    {
+     "w": "shipped.",
+     "s": 27.286,
+     "e": 27.546
+    }
+   ],
+   "heard": "More than 350 billion arm-based chips have shipped.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Then, in March 2026, Arm launched a chip of its own, for AI data centers.",
+   "start": 28.131,
+   "end": 33.148,
+   "words": [
+    {
+     "w": "Then,",
+     "s": 28.131,
+     "e": 28.271
+    },
+    {
+     "w": "in",
+     "s": 28.271,
+     "e": 28.431
+    },
+    {
+     "w": "March",
+     "s": 28.431,
+     "e": 28.611
+    },
+    {
+     "w": "2026,",
+     "s": 28.611,
+     "e": 29.591
+    },
+    {
+     "w": "Arm",
+     "s": 29.851,
+     "e": 30.111
+    },
+    {
+     "w": "launched",
+     "s": 30.111,
+     "e": 30.471
+    },
+    {
+     "w": "a",
+     "s": 30.471,
+     "e": 30.591
+    },
+    {
+     "w": "chip",
+     "s": 30.591,
+     "e": 30.771
+    },
+    {
+     "w": "of",
+     "s": 30.771,
+     "e": 30.911
+    },
+    {
+     "w": "its",
+     "s": 30.911,
+     "e": 31.051
+    },
+    {
+     "w": "own,",
+     "s": 31.051,
+     "e": 31.371
+    },
+    {
+     "w": "for",
+     "s": 31.371,
+     "e": 31.751
+    },
+    {
+     "w": "AI",
+     "s": 31.751,
+     "e": 32.111
+    },
+    {
+     "w": "data",
+     "s": 32.111,
+     "e": 32.491
+    },
+    {
+     "w": "centers.",
+     "s": 32.491,
+     "e": 32.831
+    }
+   ],
+   "heard": "Then in March 2026, ARM launched a chip of its own for AI data centers.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "Its own filing warns of conflicts with the customers who pay those royalties.",
+   "start": 33.498,
+   "end": 37.998,
+   "words": [
+    {
+     "w": "Its",
+     "s": 33.498,
+     "e": 33.618
+    },
+    {
+     "w": "own",
+     "s": 33.618,
+     "e": 33.858
+    },
+    {
+     "w": "filing",
+     "s": 33.858,
+     "e": 34.298
+    },
+    {
+     "w": "warns",
+     "s": 34.298,
+     "e": 34.838
+    },
+    {
+     "w": "of",
+     "s": 34.838,
+     "e": 34.898
+    },
+    {
+     "w": "conflicts",
+     "s": 34.898,
+     "e": 35.438
+    },
+    {
+     "w": "with",
+     "s": 35.438,
+     "e": 35.898
+    },
+    {
+     "w": "the",
+     "s": 35.898,
+     "e": 35.998
+    },
+    {
+     "w": "customers",
+     "s": 35.998,
+     "e": 36.378
+    },
+    {
+     "w": "who",
+     "s": 36.378,
+     "e": 36.698
+    },
+    {
+     "w": "pay",
+     "s": 36.698,
+     "e": 36.938
+    },
+    {
+     "w": "those",
+     "s": 36.938,
+     "e": 37.178
+    },
+    {
+     "w": "royalties.",
+     "s": 37.178,
+     "e": 37.758
+    }
+   ],
+   "heard": "its own filing warns of conflicts with the customers who pay those royalties.",
+   "matched": true
+  },
+  {
+   "id": "L10",
+   "text": "For 35 years, Arm got paid on every chip by never making one. Now it makes one.",
+   "start": 38.398,
+   "end": 43.631,
+   "words": [
+    {
+     "w": "For",
+     "s": 38.398,
+     "e": 38.498
+    },
+    {
+     "w": "35",
+     "s": 38.498,
+     "e": 38.938
+    },
+    {
+     "w": "years,",
+     "s": 38.938,
+     "e": 39.358
+    },
+    {
+     "w": "Arm",
+     "s": 39.558,
+     "e": 39.758
+    },
+    {
+     "w": "got",
+     "s": 39.758,
+     "e": 39.998
+    },
+    {
+     "w": "paid",
+     "s": 39.998,
+     "e": 40.258
+    },
+    {
+     "w": "on",
+     "s": 40.258,
+     "e": 40.418
+    },
+    {
+     "w": "every",
+     "s": 40.418,
+     "e": 40.678
+    },
+    {
+     "w": "chip",
+     "s": 40.678,
+     "e": 40.938
+    },
+    {
+     "w": "by",
+     "s": 40.938,
+     "e": 41.178
+    },
+    {
+     "w": "never",
+     "s": 41.178,
+     "e": 41.398
+    },
+    {
+     "w": "making",
+     "s": 41.398,
+     "e": 41.758
+    },
+    {
+     "w": "one.",
+     "s": 41.758,
+     "e": 42.038
+    },
+    {
+     "w": "Now",
+     "s": 42.598,
+     "e": 42.758
+    },
+    {
+     "w": "it",
+     "s": 42.758,
+     "e": 42.958
+    },
+    {
+     "w": "makes",
+     "s": 42.958,
+     "e": 43.198
+    },
+    {
+     "w": "one.",
+     "s": 43.198,
+     "e": 43.458
+    }
+   ],
+   "heard": "For 35 years, arm got paid on every chip by never making one. Now it makes one.",
+   "matched": true
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "arm-royalty-blueprint",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$2.6 billion. That's what Arm collected in royalties last fiscal year, on chips it didn't make.",
+   "spoken": "Two point six billion dollars. That's what Arm collected in royalties last fiscal year, on chips it didn't make.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "Its designs run more than 99% of smartphone processors.",
+   "spoken": "Its designs run more than ninety-nine percent of smartphone processors.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "So how do you get paid for a chip you never build?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "You sell the blueprint.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Chipmakers pay a fee to license Arm's designs.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "Then they pay a royalty on every chip they ship: a cut of its price, or a fixed fee.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L7",
+   "text": "More than 350 billion Arm-based chips have shipped.",
+   "spoken": "More than three hundred and fifty billion Arm-based chips have shipped.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "Then, in March 2026, Arm launched a chip of its own, for AI data centers.",
+   "spoken": "Then, in March twenty twenty-six, Arm launched a chip of its own, for AI data centers.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L9",
+   "text": "Its own filing warns of conflicts with the customers who pay those royalties.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L10",
+   "text": "For 35 years, Arm got paid on every chip by never making one. Now it makes one.",
+   "spoken": "For thirty-five years, Arm got paid on every chip by never making one. Now it makes one.",
+   "pauseAfter": 0.0
+  }
+ ]
+}
