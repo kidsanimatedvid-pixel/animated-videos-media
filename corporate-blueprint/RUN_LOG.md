@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-28 (Mon) · CB031 · production
+- vidIQ: balance 135 at the start (renews 22 Jan 2027). Monday allows one paid call: 1 × channel_analytics video+day on CB020–CB029, 18–28 Dec (5 cr; data returned through 25 Dec). No outliers call (topic evidence from web search + primary filings). Free: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Spent 5. Balance 130.
+- Analytics: channel 2,652 lifetime views (+694 since 27 Dec ~12:30 UTC, the biggest day so far; per-video data lags to 25 Dec, so the source is unknown), 5 subs (+1, first new subscriber since launch), 29 videos. Rows added: CB020 7d (40 views / 12 engaged / 82.4%), CB024 72h (145 / 18 / 56.8%), CB026 24h (84 / 12 / 58.8%). CB021 7d, CB025 72h, CB027 24h wait for 26 Dec data.
+- Slot check (social_post_list + VIDEO_HISTORY): CB030 holds Mon 28 Dec 19:00; Tue 29 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), calendar day 31 = Arm; fresh evidence = web search 28 Dec + Arm 20-F FY2026 and 6-K Q2 FY27 (sec.gov Archives downloaded to the shell today):
+  1. How Arm makes money: royalties on chips it doesn't make (I067): 23/16/19/11/6/9 = **84**. Premise changed since the idea was logged: Arm launched its first own chip (AGI CPU) on 24 Mar 2026, which became the twist. 20-F: royalties $2,613M, >99% mobile AP share, 350B+ chips, royalty = % of ASP or fixed fee; conflict warning in risk factors. VERIFIED. **Chosen.**
+  2. ASML: the machine every chipmaker needs (I031, day 35): 22/17/17/8/7/9 = 80 (no new check; chip topic right after Arm → keep at day 35)
+  3. How Nokia lost the phone war (I038, day 32): 22/18/17/6/8/9 = 80 (NUANCE; no new check)
+  4. Why Uber lost money for 14 years (I015, day 33): 21/17/16/9/7/9 = 79 (FY2025 results release 4 Feb 2026 found by search, not read)
+  5. How Dollar General grows where Walmart won't go (I064, day 34): 20/15/16/11/6/8 = 76 (not checked)
+- Script: two takes. Take 1 was 47.8 s of speech with a cost-of-sales line (2 cents per revenue dollar, FALLBACK tokenisation); dropped that whole line → VO 43.6 s, vo.total 44.53. All lines OK in the dry VO.
+- Stills round: three kickers ran past x 940 (shortened), the phone grid touched its label (moved down), hook drawings enlarged and the ROYALTIES tray and ARM SELLS THE DESIGN labels shown from frame 0, fabs scaled up, payoff opened with an empty top (now '35 years, no chip.' on '35'). One full render (~4 min). Final mix Whisper small.en word for word first time. −14.4 LUFS, TP −1.9.
+- Final QC **87** (hook 18, story 18, animation 20, sound 9, originality 8, accuracy 9, technical 5). Length 44.74 s. E7 arm A (payoff ends the sentence, wordmark end frame).
+- Title options: (1) How Arm Makes Money: $2.6B From Chips It Doesn't Make ✔ (2) How Arm Really Makes Money: Royalties on Chips It Doesn't Make (62 chars, too long) (3) How Arm Makes $2.6B From Chips It Never Built (4) How Arm Gets Paid for Almost Every Phone Chip (5) Arm Never Made a Chip in 35 Years. Now It Does. (1) leads with the search phrase and keeps Arm in the first 30 characters.
+- Delivered: videos/2026-12-28/cb-031-arm-royalty-blueprint.mp4 (commit 3892ad3); vidIQ upload ae06c1b3-e7b2-41f1-9aec-e8f714efb0f2; post 8b7dfeb8-e8e0-4491-8075-e09cf9670641 published to YouTube with publishAt Tue 29 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=bmxaPIW7544 (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-27 (Sun) · CB030 · weekly review + production
 - vidIQ: balance 145 at the start (renews 22 Jan 2027). Sunday allows up to 20 credits: paid 1 × channel_analytics video+day on all 28 listed IDs, 29 Nov–26 Dec (5 cr; data returned through 24 Dec) + 1 × outliers "how airlines really make money credit cards miles" (Shorts, 5 cr). Free: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Spent 10. Balance 135.
 - Analytics: channel 1,958 lifetime views (+184 since 26 Dec ~12:45 UTC; +903 in the week), 4 subs, 28 videos. 66 per-video rows (~24 h / ~72 h / ~7 d, whole UTC days) added to ANALYTICS_LOG for CB001–CB026; CB027/CB028 had no rows yet (lag).

@@ -5,7 +5,7 @@ Days 31–60 = Shorts made 28 Dec 2026 – 26 Jan 2027, each public the next day
 | Day | Format | Pillar | Topic (working title) | Premise | Hook idea |
 |---|---|---|---|---|---|
 | 30 | Short | Secrets | How Delta really makes money from American Express: $8.2B for miles (PRODUCED 27 Dec, scheduled 28 Dec 19:00; E7 arm B) | VERIFIED (Delta 10-K 2025, Amex AR 2025, Delta Q3 2026 call) | $8.2B card → jet |
-| 31 | Short | BS | How Arm earns from almost every phone without making chips (I067) | CANDIDATE | royalty per chip, 350B+ chips |
+| 31 | Short | BS | How Arm makes money: $2.6B from chips it doesn't make (I067) (PRODUCED 28 Dec, scheduled 29 Dec 19:00; E7 arm A) | VERIFIED (Arm 20-F FY2026; AGI CPU release 24 Mar 2026): premise updated, Arm now has one chip of its own | $2.6B, blueprint + belt of others' chips paying coins |
 | 32 | Short | RF | How Nokia lost the phone war, and survived (I038) | NUANCE | 2010 share bar flips; not bankrupt |
 | 33 | Short | CS | Why Uber lost money for 14 years, then didn't (I015) | CANDIDATE | the first profitable year |
 | 34 | Short | BS | How Dollar General grows where Walmart won't go (I064) | CANDIDATE | store count vs town size |
