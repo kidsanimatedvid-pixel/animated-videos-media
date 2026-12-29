@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2026-12-29 (Tue) · CB032 · production
+- vidIQ: balance 130 at the start (renews 22 Jan 2027). Tuesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 130.
+- Analytics: channel 2,784 lifetime views (+132 since 28 Dec ~12:25 UTC), 5 subs (no change), 30 videos (CB031 public 19:00 today). No per-video rows (no paid call); the open 24 h/72 h/7 d windows wait for the Thursday call.
+- Slot check (social_post_list + VIDEO_HISTORY): CB031 holds Tue 29 Dec 19:00; Wed 30 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), calendar day 32 = Nokia; fresh evidence = web search 29 Dec + Nokia filings read in the shell (no paid call):
+  1. How Nokia lost the phone war and kept the network (I038): 23/18/18/8/8/9 = **84**. FY2025 net sales EUR 19,889M with no phones of its own since Apr 2014; Q4 2007 est. device share 40% (6-K); Microsoft sale EUR 5.44B; Siemens' NSN stake bought Aug 2013; Alcatel-Lucent Jan 2016; Nokia Technologies run-rate EUR 1.4B; Q3 2026 AI & Cloud sales +123%. NUANCE → VERIFIED. **Chosen.**
+  2. ASML: the machine every chipmaker needs (I031, day 35): 22/17/17/8/7/9 = 80 (no new check; chip topic the day after Arm)
+  3. Why Uber lost money for 14 years (I015, day 33): 21/17/16/9/7/9 = 79 (FY2025 release located again by search, not read)
+  4. How Duolingo turned a streak into growth (I094, day 36): 21/17/17/9/7/8 = 79 (not checked; IR site blocks the shell)
+  5. How Dollar General grows where Walmart won't go (I064, day 34): 20/16/16/11/6/8 = 77 (fresh: 450 new stores planned for 2026 with a rural focus, RetailTouchPoints; FY2025 10-K located)
+- Script: two takes. Take 1 was 51.1 s (Siemens line, 'and app stores'); merged the network line, dropped Siemens from the VO (kept in the on-screen source) → VO 46.6 s. Left out: Nvidia's $1B stake (later partly sold). Four FALLBACK lines (number tokenisation); L1's spread timings were wrong by ~1.4 s, re-timed by hand from a full-file Whisper pass.
+- Stills round: question label over the mast, fallen phone past the left margin, end frame differing from frame 0 (kicker and stamp). Second round: S4 phone enlarged, S5 and S8 drawings start on the line. Two full renders (~6 min each). Final mix Whisper small.en word for word. −14.2 LUFS, TP −1.9.
+- Final QC **86** (hook 18, story 18, animation 20, sound 9, originality 7, accuracy 9, technical 5). Length 46.87 s. E7 arm B (loop ending).
+- Title options: (1) What Happened to Nokia? €19.9B a Year, No Phones ✔ (2) How Nokia Survived Losing the Phone War (3) How Nokia Makes Money Now: €19.9B and No Phones (4) Nokia Lost the Phone War. Here's How It Survived (5) How Nokia Still Makes €19.9B Without Making Phones. (1) leads with the search phrase 'what happened to Nokia' and keeps Nokia in the first 30 characters.
+- Delivered: videos/2026-12-29/cb-032-nokia-network-survivor.mp4 (commit 1fd80ea); vidIQ upload 275d1776-d36b-4c1a-b84b-b941b9a602fc; post fee7ac4a-1f01-4831-afa7-ccad53c0b16e published to YouTube with publishAt Wed 30 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=z__9jiIUFCA (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-28 (Mon) · CB031 · production
 - vidIQ: balance 135 at the start (renews 22 Jan 2027). Monday allows one paid call: 1 × channel_analytics video+day on CB020–CB029, 18–28 Dec (5 cr; data returned through 25 Dec). No outliers call (topic evidence from web search + primary filings). Free: balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status. Spent 5. Balance 130.
 - Analytics: channel 2,652 lifetime views (+694 since 27 Dec ~12:30 UTC, the biggest day so far; per-video data lags to 25 Dec, so the source is unknown), 5 subs (+1, first new subscriber since launch), 29 videos. Rows added: CB020 7d (40 views / 12 engaged / 82.4%), CB024 72h (145 / 18 / 56.8%), CB026 24h (84 / 12 / 58.8%). CB021 7d, CB025 72h, CB027 24h wait for 26 Dec data.
