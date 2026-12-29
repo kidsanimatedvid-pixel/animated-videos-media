@@ -1,0 +1,58 @@
+{
+ "slug": "nokia-network-survivor",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "€19.9 billion. That's what Nokia sold last year, and it hasn't made a phone in over a decade.",
+   "spoken": "Nineteen point nine billion euros. That's what Nokia sold last year, and it hasn't made a phone in over a decade.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "In late 2007, about 4 in 10 phones sold worldwide were Nokias.",
+   "spoken": "In late two thousand seven, about four in ten phones sold worldwide were Nokias.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "So how do you lose the phone war, and still survive?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "Touchscreens took over. In 2014, Nokia sold its phone business to Microsoft for €5.44 billion.",
+   "spoken": "Touchscreens took over. In twenty fourteen, Nokia sold its phone business to Microsoft for five point four four billion euros.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "It kept the network side: the radios, routers and fiber that phone networks run on.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "In 2016, it bought Alcatel-Lucent, and the famous Bell Labs.",
+   "spoken": "In twenty sixteen, it bought Alcatel-Lucent, and the famous Bell Labs.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L7",
+   "text": "Phone makers still pay for its patents: about €1.4 billion a year.",
+   "spoken": "Phone makers still pay for its patents: about one point four billion euros a year.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "And in its latest quarter, sales to AI and cloud companies more than doubled.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L9",
+   "text": "It lost the phones and kept the network. Last year, that added up to",
+   "pauseAfter": 0.0
+  }
+ ]
+}

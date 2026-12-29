@@ -1,0 +1,701 @@
+{
+ "slug": "nokia-network-survivor",
+ "total": 47.48,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "€19.9 billion. That's what Nokia sold last year, and it hasn't made a phone in over a decade.",
+   "start": 0.25,
+   "end": 6.991,
+   "words": [
+    {
+     "w": "€19.9",
+     "s": 0.25,
+     "e": 1.3
+    },
+    {
+     "w": "billion.",
+     "s": 1.38,
+     "e": 2.4
+    },
+    {
+     "w": "That's",
+     "s": 2.56,
+     "e": 3.0
+    },
+    {
+     "w": "what",
+     "s": 3.08,
+     "e": 3.18
+    },
+    {
+     "w": "Nokia",
+     "s": 3.2,
+     "e": 3.5
+    },
+    {
+     "w": "sold",
+     "s": 3.54,
+     "e": 3.9
+    },
+    {
+     "w": "last",
+     "s": 3.94,
+     "e": 4.25
+    },
+    {
+     "w": "year,",
+     "s": 4.3,
+     "e": 4.6
+    },
+    {
+     "w": "and",
+     "s": 4.62,
+     "e": 4.95
+    },
+    {
+     "w": "it",
+     "s": 4.98,
+     "e": 5.08
+    },
+    {
+     "w": "hasn't",
+     "s": 5.1,
+     "e": 5.38
+    },
+    {
+     "w": "made",
+     "s": 5.4,
+     "e": 5.48
+    },
+    {
+     "w": "a",
+     "s": 5.5,
+     "e": 5.54
+    },
+    {
+     "w": "phone",
+     "s": 5.56,
+     "e": 5.9
+    },
+    {
+     "w": "in",
+     "s": 5.92,
+     "e": 6.1
+    },
+    {
+     "w": "over",
+     "s": 6.12,
+     "e": 6.3
+    },
+    {
+     "w": "a",
+     "s": 6.32,
+     "e": 6.42
+    },
+    {
+     "w": "decade.",
+     "s": 6.44,
+     "e": 6.95
+    }
+   ],
+   "heard": "19.9 billion euros. That's what Nokia sold last year, and it hasn't made a phone in over a decade.",
+   "matched": false
+  },
+  {
+   "id": "L2",
+   "text": "In late 2007, about 4 in 10 phones sold worldwide were Nokias.",
+   "start": 7.341,
+   "end": 11.99,
+   "words": [
+    {
+     "w": "In",
+     "s": 7.341,
+     "e": 7.441
+    },
+    {
+     "w": "late",
+     "s": 7.441,
+     "e": 7.581
+    },
+    {
+     "w": "2007,",
+     "s": 7.581,
+     "e": 8.461
+    },
+    {
+     "w": "about",
+     "s": 8.881,
+     "e": 9.061
+    },
+    {
+     "w": "4",
+     "s": 9.061,
+     "e": 9.441
+    },
+    {
+     "w": "in",
+     "s": 9.441,
+     "e": 9.601
+    },
+    {
+     "w": "10",
+     "s": 9.601,
+     "e": 9.821
+    },
+    {
+     "w": "phones",
+     "s": 9.821,
+     "e": 10.241
+    },
+    {
+     "w": "sold",
+     "s": 10.241,
+     "e": 10.521
+    },
+    {
+     "w": "worldwide",
+     "s": 10.521,
+     "e": 11.081
+    },
+    {
+     "w": "were",
+     "s": 11.081,
+     "e": 11.301
+    },
+    {
+     "w": "Nokias.",
+     "s": 11.301,
+     "e": 11.901
+    }
+   ],
+   "heard": "In late 2007, about four in 10 phones sold worldwide were Nokia's.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So how do you lose the phone war, and still survive?",
+   "start": 12.39,
+   "end": 15.037,
+   "words": [
+    {
+     "w": "So",
+     "s": 12.39,
+     "e": 12.51
+    },
+    {
+     "w": "how",
+     "s": 12.51,
+     "e": 12.69
+    },
+    {
+     "w": "do",
+     "s": 12.69,
+     "e": 12.81
+    },
+    {
+     "w": "you",
+     "s": 12.81,
+     "e": 12.91
+    },
+    {
+     "w": "lose",
+     "s": 12.91,
+     "e": 13.17
+    },
+    {
+     "w": "the",
+     "s": 13.17,
+     "e": 13.31
+    },
+    {
+     "w": "phone",
+     "s": 13.31,
+     "e": 13.59
+    },
+    {
+     "w": "war,",
+     "s": 13.59,
+     "e": 13.91
+    },
+    {
+     "w": "and",
+     "s": 13.91,
+     "e": 14.13
+    },
+    {
+     "w": "still",
+     "s": 14.13,
+     "e": 14.35
+    },
+    {
+     "w": "survive?",
+     "s": 14.35,
+     "e": 14.71
+    }
+   ],
+   "heard": "So how do you lose the phone war and still survive?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Touchscreens took over. In 2014, Nokia sold its phone business to Microsoft for €5.44 billion.",
+   "start": 15.437,
+   "end": 23.02,
+   "words": [
+    {
+     "w": "Touchscreens",
+     "s": 15.44,
+     "e": 15.98
+    },
+    {
+     "w": "took",
+     "s": 15.98,
+     "e": 16.18
+    },
+    {
+     "w": "over.",
+     "s": 16.18,
+     "e": 16.48
+    },
+    {
+     "w": "In",
+     "s": 17.02,
+     "e": 17.14
+    },
+    {
+     "w": "2014,",
+     "s": 17.14,
+     "e": 17.62
+    },
+    {
+     "w": "Nokia",
+     "s": 18.18,
+     "e": 18.44
+    },
+    {
+     "w": "sold",
+     "s": 18.44,
+     "e": 18.82
+    },
+    {
+     "w": "its",
+     "s": 18.82,
+     "e": 19.0
+    },
+    {
+     "w": "phone",
+     "s": 19.0,
+     "e": 19.28
+    },
+    {
+     "w": "business",
+     "s": 19.28,
+     "e": 19.66
+    },
+    {
+     "w": "to",
+     "s": 19.66,
+     "e": 19.92
+    },
+    {
+     "w": "Microsoft",
+     "s": 19.92,
+     "e": 20.38
+    },
+    {
+     "w": "for",
+     "s": 20.38,
+     "e": 20.74
+    },
+    {
+     "w": "€5.44",
+     "s": 20.74,
+     "e": 21.7
+    },
+    {
+     "w": "billion.",
+     "s": 21.7,
+     "e": 22.8
+    }
+   ],
+   "heard": "Touchscreens took over. In 2014, Nokia sold its phone business to Microsoft for 5.44 billion euros.",
+   "matched": false
+  },
+  {
+   "id": "L5",
+   "text": "It kept the network side: the radios, routers and fiber that phone networks run on.",
+   "start": 23.37,
+   "end": 28.276,
+   "words": [
+    {
+     "w": "It",
+     "s": 23.37,
+     "e": 23.47
+    },
+    {
+     "w": "kept",
+     "s": 23.47,
+     "e": 23.65
+    },
+    {
+     "w": "the",
+     "s": 23.65,
+     "e": 23.83
+    },
+    {
+     "w": "network",
+     "s": 23.83,
+     "e": 24.09
+    },
+    {
+     "w": "side:",
+     "s": 24.09,
+     "e": 24.47
+    },
+    {
+     "w": "the",
+     "s": 24.89,
+     "e": 24.99
+    },
+    {
+     "w": "radios,",
+     "s": 24.99,
+     "e": 25.55
+    },
+    {
+     "w": "routers",
+     "s": 25.71,
+     "e": 26.15
+    },
+    {
+     "w": "and",
+     "s": 26.15,
+     "e": 26.27
+    },
+    {
+     "w": "fiber",
+     "s": 26.27,
+     "e": 26.59
+    },
+    {
+     "w": "that",
+     "s": 26.59,
+     "e": 26.85
+    },
+    {
+     "w": "phone",
+     "s": 26.85,
+     "e": 27.15
+    },
+    {
+     "w": "networks",
+     "s": 27.15,
+     "e": 27.57
+    },
+    {
+     "w": "run",
+     "s": 27.57,
+     "e": 27.87
+    },
+    {
+     "w": "on.",
+     "s": 27.87,
+     "e": 28.09
+    }
+   ],
+   "heard": "It kept the network side, the radios, routers and fiber that phone networks run on.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "In 2016, it bought Alcatel-Lucent, and the famous Bell Labs.",
+   "start": 28.626,
+   "end": 32.661,
+   "words": [
+    {
+     "w": "In",
+     "s": 28.63,
+     "e": 28.68
+    },
+    {
+     "w": "2016,",
+     "s": 28.68,
+     "e": 29.32
+    },
+    {
+     "w": "it",
+     "s": 29.66,
+     "e": 29.7
+    },
+    {
+     "w": "bought",
+     "s": 29.7,
+     "e": 29.92
+    },
+    {
+     "w": "Alcatel-Lucent,",
+     "s": 29.92,
+     "e": 30.92
+    },
+    {
+     "w": "and",
+     "s": 30.92,
+     "e": 31.32
+    },
+    {
+     "w": "the",
+     "s": 31.32,
+     "e": 31.44
+    },
+    {
+     "w": "famous",
+     "s": 31.44,
+     "e": 31.76
+    },
+    {
+     "w": "Bell",
+     "s": 31.76,
+     "e": 32.04
+    },
+    {
+     "w": "Labs.",
+     "s": 32.04,
+     "e": 32.46
+    }
+   ],
+   "heard": "In 2016, it bought Alcatel Lucent and the famous Bell Labs.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "Phone makers still pay for its patents: about €1.4 billion a year.",
+   "start": 33.011,
+   "end": 37.835,
+   "words": [
+    {
+     "w": "Phone",
+     "s": 33.06,
+     "e": 33.2
+    },
+    {
+     "w": "makers",
+     "s": 33.2,
+     "e": 33.52
+    },
+    {
+     "w": "still",
+     "s": 33.52,
+     "e": 33.84
+    },
+    {
+     "w": "pay",
+     "s": 33.84,
+     "e": 34.14
+    },
+    {
+     "w": "for",
+     "s": 34.14,
+     "e": 34.34
+    },
+    {
+     "w": "its",
+     "s": 34.34,
+     "e": 34.46
+    },
+    {
+     "w": "patents:",
+     "s": 34.46,
+     "e": 34.9
+    },
+    {
+     "w": "about",
+     "s": 35.36,
+     "e": 35.56
+    },
+    {
+     "w": "€1.4",
+     "s": 35.56,
+     "e": 36.48
+    },
+    {
+     "w": "billion",
+     "s": 36.48,
+     "e": 37.2
+    },
+    {
+     "w": "a",
+     "s": 37.2,
+     "e": 37.44
+    },
+    {
+     "w": "year.",
+     "s": 37.44,
+     "e": 37.72
+    }
+   ],
+   "heard": "Phone makers still pay for its patents, about 1.4 billion euros a year.",
+   "matched": false
+  },
+  {
+   "id": "L8",
+   "text": "And in its latest quarter, sales to AI and cloud companies more than doubled.",
+   "start": 38.185,
+   "end": 42.435,
+   "words": [
+    {
+     "w": "And",
+     "s": 38.185,
+     "e": 38.265
+    },
+    {
+     "w": "in",
+     "s": 38.265,
+     "e": 38.345
+    },
+    {
+     "w": "its",
+     "s": 38.345,
+     "e": 38.485
+    },
+    {
+     "w": "latest",
+     "s": 38.485,
+     "e": 38.745
+    },
+    {
+     "w": "quarter,",
+     "s": 38.745,
+     "e": 39.185
+    },
+    {
+     "w": "sales",
+     "s": 39.525,
+     "e": 39.805
+    },
+    {
+     "w": "to",
+     "s": 39.805,
+     "e": 40.045
+    },
+    {
+     "w": "AI",
+     "s": 40.045,
+     "e": 40.465
+    },
+    {
+     "w": "and",
+     "s": 40.465,
+     "e": 40.725
+    },
+    {
+     "w": "cloud",
+     "s": 40.725,
+     "e": 40.965
+    },
+    {
+     "w": "companies",
+     "s": 40.965,
+     "e": 41.425
+    },
+    {
+     "w": "more",
+     "s": 41.425,
+     "e": 41.745
+    },
+    {
+     "w": "than",
+     "s": 41.745,
+     "e": 41.925
+    },
+    {
+     "w": "doubled.",
+     "s": 41.925,
+     "e": 42.185
+    }
+   ],
+   "heard": "And in its latest quarter, sales to AI and cloud companies more than doubled.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "It lost the phones and kept the network. Last year, that added up to",
+   "start": 42.835,
+   "end": 46.577,
+   "words": [
+    {
+     "w": "It",
+     "s": 42.835,
+     "e": 42.915
+    },
+    {
+     "w": "lost",
+     "s": 42.915,
+     "e": 43.155
+    },
+    {
+     "w": "the",
+     "s": 43.155,
+     "e": 43.335
+    },
+    {
+     "w": "phones",
+     "s": 43.335,
+     "e": 43.675
+    },
+    {
+     "w": "and",
+     "s": 43.675,
+     "e": 43.855
+    },
+    {
+     "w": "kept",
+     "s": 43.855,
+     "e": 44.075
+    },
+    {
+     "w": "the",
+     "s": 44.075,
+     "e": 44.255
+    },
+    {
+     "w": "network.",
+     "s": 44.255,
+     "e": 44.595
+    },
+    {
+     "w": "Last",
+     "s": 45.035,
+     "e": 45.295
+    },
+    {
+     "w": "year,",
+     "s": 45.295,
+     "e": 45.555
+    },
+    {
+     "w": "that",
+     "s": 45.555,
+     "e": 45.755
+    },
+    {
+     "w": "added",
+     "s": 45.755,
+     "e": 46.015
+    },
+    {
+     "w": "up",
+     "s": 46.015,
+     "e": 46.235
+    },
+    {
+     "w": "to",
+     "s": 46.235,
+     "e": 46.415
+    }
+   ],
+   "heard": "It lost the phones and kept the network, last year that added up to.",
+   "matched": true
+  }
+ ]
+}
