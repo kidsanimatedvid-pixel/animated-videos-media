@@ -1,5 +1,22 @@
 # Daily run log (newest first)
 
+## 2026-12-30 (Wed) · CB033 · production
+- vidIQ: balance 130 at the start (renews 22 Jan 2027). Wednesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 130.
+- Analytics: channel 2,831 lifetime views (+47 since 29 Dec ~12:30 UTC), 5 subs (no change), 31 videos (CB032 public 19:00 today). No per-video rows (no paid call); the open 24 h/72 h/7 d windows wait for the Thursday call.
+- Slot check (social_post_list + VIDEO_HISTORY): CB032 holds Wed 30 Dec 19:00; Thu 31 Dec is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), calendar day 33 = Uber; fresh evidence = web search 30 Dec + Uber XBRL companyfacts read in the shell + FY2022/FY2025 releases via the fetch agent (no paid call):
+  1. Why Uber lost money for years, then didn't (I015): 22/18/17/9/7/9 = **82**. Loss from operations every filed year 2017–2022 (sum $26.2B), first positive operating income 2023 ($1.1B), FY2025 $5,565M; trips 7,642M → 13,567M; revenue +$20.1B vs costs +$12.7B 2022→2025; ATG and scooter business sold 2020 (NPR). Premise reframed: '14 years' dropped (pre-2016 losses are not in any filing). CANDIDATE → VERIFIED. **Chosen.**
+  2. ASML: the machine every chipmaker needs (I031, day 35): 22/17/17/8/7/9 = 80 (no new check)
+  3. The rise and fall of WeWork (I040, day 37): 22/18/16/6/8/9 = 79 (no new check)
+  4. How Duolingo turned a streak into growth (I094, day 36): 21/17/17/9/7/8 = 79 (not checked; IR site blocks the shell)
+  5. How Dollar General grows where Walmart won't go (I064, day 34): 20/16/16/11/6/8 = 77 (no new check)
+- Research: www.sec.gov Archives returned a 4.8 KB stub for the 10-K HTML to the shell; a retry with another User-Agent was refused by the session's permission check and was not repeated. companyfacts gave every annual figure (incl. CostsAndExpenses); the fetch agent read both results releases from search listings.
+- Script: two takes. Take 1 had 'its self-driving unit' heard as 'itself driving'; 'its driverless car unit' read clean. All 8 lines OK. VO 40.5 s, video 41.51 s.
+- Stills round: side-bet labels overlapping as they rolled away, a flat revenue/cost chart, an empty S7 opening, dots shown ahead of their line. Strip after render 1: the trip map opened empty for ~0.5 s; fixed and re-rendered (~5 min each). Final mix Whisper small.en word for word. −14.3 LUFS, TP −2.0.
+- Final QC **87** (hook 18, story 18, animation 20, sound 9, originality 8, accuracy 9, technical 5). E7 arm A (payoff ends the sentence, wordmark end frame). Question at 12.0 s (line 1 is 7.3 s long).
+- Title options: (1) How Uber Went From $26B in Losses to a $5.6B Profit ✔ (2) Why Uber Lost $26B, Then Made $5.6B (3) How Uber Finally Became Profitable (4) Why Uber Lost Money for Years, Then Didn't (5) Uber Lost $26 Billion. Here's How It Turned a Profit. (1) keeps Uber in the first 30 characters and both numbers are operating figures, stated so in the description.
+- Delivered: videos/2026-12-30/cb-033-uber-profit-turnaround.mp4 (commit 071201b); vidIQ upload a6231847-fec8-4b93-85b1-2c4ecf546539; post 21302579-a47b-4b70-bc34-578164d40537 published to YouTube with publishAt Thu 31 Dec 19:00 Jerusalem (12:00 ET): https://www.youtube.com/watch?v=SGqlyQpOHvc (private until then). Auto-published under the owner's 29 Nov rule (QC ≥85, no blocking issue).
+
 ## 2026-12-29 (Tue) · CB032 · production
 - vidIQ: balance 130 at the start (renews 22 Jan 2027). Tuesday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 130.
 - Analytics: channel 2,784 lifetime views (+132 since 28 Dec ~12:25 UTC), 5 subs (no change), 30 videos (CB031 public 19:00 today). No per-video rows (no paid call); the open 24 h/72 h/7 d windows wait for the Thursday call.
