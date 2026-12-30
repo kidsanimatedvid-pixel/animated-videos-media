@@ -1,0 +1,53 @@
+{
+ "slug": "uber-profit-turnaround",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Over $26 billion. That's what Uber lost on its operations in six years, 2017 to 2022.",
+   "spoken": "Over twenty-six billion dollars. That's what Uber lost on its operations in six years, twenty seventeen to twenty twenty-two.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "Last year, it made a $5.6 billion operating profit.",
+   "spoken": "Last year, it made a five point six billion dollar operating profit.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L3",
+   "text": "So what changed?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "First, it dropped the side bets. In 2020, Uber sold its driverless car unit and its scooter business.",
+   "spoken": "First, it dropped the side bets. In twenty twenty, Uber sold its driverless car unit and its scooter business.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Then the pandemic pushed food delivery onto the same app.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "Trips rose from 7.6 billion a year to 13.6 billion.",
+   "spoken": "Trips rose from seven point six billion a year to thirteen point six billion.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L7",
+   "text": "From 2022 to 2025, revenue grew by $20 billion. Costs grew by less than $13 billion.",
+   "spoken": "From twenty twenty-two to twenty twenty-five, revenue grew by twenty billion dollars. Costs grew by less than thirteen billion.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "Same app, fewer bets, far more trips. And this time, the costs didn't keep up.",
+   "pauseAfter": 0.0
+  }
+ ]
+}

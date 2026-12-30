@@ -1,0 +1,571 @@
+{
+ "slug": "uber-profit-turnaround",
+ "total": 41.4,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Over $26 billion. That's what Uber lost on its operations in six years, 2017 to 2022.",
+   "start": 0.25,
+   "end": 7.511,
+   "words": [
+    {
+     "w": "Over",
+     "s": 0.25,
+     "e": 0.43
+    },
+    {
+     "w": "$26",
+     "s": 0.43,
+     "e": 1.01
+    },
+    {
+     "w": "billion.",
+     "s": 1.01,
+     "e": 1.37
+    },
+    {
+     "w": "That's",
+     "s": 2.29,
+     "e": 2.67
+    },
+    {
+     "w": "what",
+     "s": 2.67,
+     "e": 2.81
+    },
+    {
+     "w": "Uber",
+     "s": 2.81,
+     "e": 3.07
+    },
+    {
+     "w": "lost",
+     "s": 3.07,
+     "e": 3.49
+    },
+    {
+     "w": "on",
+     "s": 3.49,
+     "e": 3.63
+    },
+    {
+     "w": "its",
+     "s": 3.63,
+     "e": 3.73
+    },
+    {
+     "w": "operations",
+     "s": 3.73,
+     "e": 4.29
+    },
+    {
+     "w": "in",
+     "s": 4.29,
+     "e": 4.59
+    },
+    {
+     "w": "six",
+     "s": 4.59,
+     "e": 4.87
+    },
+    {
+     "w": "years,",
+     "s": 4.87,
+     "e": 5.19
+    },
+    {
+     "w": "2017",
+     "s": 5.53,
+     "e": 6.09
+    },
+    {
+     "w": "to",
+     "s": 6.09,
+     "e": 6.57
+    },
+    {
+     "w": "2022.",
+     "s": 6.57,
+     "e": 6.95
+    }
+   ],
+   "heard": "over $26 billion. That's what Uber lost on its operations in six years, 2017 to 2022.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "Last year, it made a $5.6 billion operating profit.",
+   "start": 7.861,
+   "end": 11.627,
+   "words": [
+    {
+     "w": "Last",
+     "s": 7.86,
+     "e": 8.06
+    },
+    {
+     "w": "year,",
+     "s": 8.06,
+     "e": 8.38
+    },
+    {
+     "w": "it",
+     "s": 8.48,
+     "e": 8.54
+    },
+    {
+     "w": "made",
+     "s": 8.54,
+     "e": 8.68
+    },
+    {
+     "w": "a",
+     "s": 8.68,
+     "e": 8.76
+    },
+    {
+     "w": "$5.6",
+     "s": 8.76,
+     "e": 9.66
+    },
+    {
+     "w": "billion",
+     "s": 9.66,
+     "e": 10.16
+    },
+    {
+     "w": "operating",
+     "s": 10.16,
+     "e": 10.96
+    },
+    {
+     "w": "profit.",
+     "s": 10.96,
+     "e": 11.3
+    }
+   ],
+   "heard": "Last year, it made a $5.6 billion operating profit.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So what changed?",
+   "start": 12.027,
+   "end": 13.192,
+   "words": [
+    {
+     "w": "So",
+     "s": 12.027,
+     "e": 12.187
+    },
+    {
+     "w": "what",
+     "s": 12.187,
+     "e": 12.367
+    },
+    {
+     "w": "changed?",
+     "s": 12.367,
+     "e": 12.787
+    }
+   ],
+   "heard": "So what changed?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "First, it dropped the side bets. In 2020, Uber sold its driverless car unit and its scooter business.",
+   "start": 13.592,
+   "end": 19.945,
+   "words": [
+    {
+     "w": "First,",
+     "s": 13.592,
+     "e": 13.812
+    },
+    {
+     "w": "it",
+     "s": 13.992,
+     "e": 14.032
+    },
+    {
+     "w": "dropped",
+     "s": 14.032,
+     "e": 14.272
+    },
+    {
+     "w": "the",
+     "s": 14.272,
+     "e": 14.512
+    },
+    {
+     "w": "side",
+     "s": 14.512,
+     "e": 14.832
+    },
+    {
+     "w": "bets.",
+     "s": 14.832,
+     "e": 15.132
+    },
+    {
+     "w": "In",
+     "s": 15.652,
+     "e": 15.832
+    },
+    {
+     "w": "2020,",
+     "s": 15.832,
+     "e": 16.432
+    },
+    {
+     "w": "Uber",
+     "s": 16.812,
+     "e": 16.952
+    },
+    {
+     "w": "sold",
+     "s": 16.952,
+     "e": 17.332
+    },
+    {
+     "w": "its",
+     "s": 17.332,
+     "e": 17.512
+    },
+    {
+     "w": "driverless",
+     "s": 17.512,
+     "e": 18.052
+    },
+    {
+     "w": "car",
+     "s": 18.052,
+     "e": 18.312
+    },
+    {
+     "w": "unit",
+     "s": 18.312,
+     "e": 18.632
+    },
+    {
+     "w": "and",
+     "s": 18.632,
+     "e": 18.832
+    },
+    {
+     "w": "its",
+     "s": 18.832,
+     "e": 18.972
+    },
+    {
+     "w": "scooter",
+     "s": 18.972,
+     "e": 19.272
+    },
+    {
+     "w": "business.",
+     "s": 19.272,
+     "e": 19.632
+    }
+   ],
+   "heard": "First, it dropped the side bets. In 2020, Uber sold its driverless car unit and its scooter business.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Then the pandemic pushed food delivery onto the same app.",
+   "start": 20.295,
+   "end": 23.214,
+   "words": [
+    {
+     "w": "Then",
+     "s": 20.295,
+     "e": 20.435
+    },
+    {
+     "w": "the",
+     "s": 20.435,
+     "e": 20.555
+    },
+    {
+     "w": "pandemic",
+     "s": 20.555,
+     "e": 21.015
+    },
+    {
+     "w": "pushed",
+     "s": 21.015,
+     "e": 21.335
+    },
+    {
+     "w": "food",
+     "s": 21.335,
+     "e": 21.635
+    },
+    {
+     "w": "delivery",
+     "s": 21.635,
+     "e": 22.095
+    },
+    {
+     "w": "onto",
+     "s": 22.095,
+     "e": 22.475
+    },
+    {
+     "w": "the",
+     "s": 22.475,
+     "e": 22.655
+    },
+    {
+     "w": "same",
+     "s": 22.655,
+     "e": 22.875
+    },
+    {
+     "w": "app.",
+     "s": 22.875,
+     "e": 23.115
+    }
+   ],
+   "heard": "then the pandemic pushed food delivery onto the same app.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Trips rose from 7.6 billion a year to 13.6 billion.",
+   "start": 23.564,
+   "end": 28.314,
+   "words": [
+    {
+     "w": "Trips",
+     "s": 23.564,
+     "e": 23.824
+    },
+    {
+     "w": "rose",
+     "s": 23.824,
+     "e": 24.104
+    },
+    {
+     "w": "from",
+     "s": 24.104,
+     "e": 24.364
+    },
+    {
+     "w": "7.6",
+     "s": 24.364,
+     "e": 25.344
+    },
+    {
+     "w": "billion",
+     "s": 25.344,
+     "e": 25.624
+    },
+    {
+     "w": "a",
+     "s": 26.004,
+     "e": 26.184
+    },
+    {
+     "w": "year",
+     "s": 26.184,
+     "e": 26.444
+    },
+    {
+     "w": "to",
+     "s": 26.444,
+     "e": 26.724
+    },
+    {
+     "w": "13.6",
+     "s": 26.724,
+     "e": 27.724
+    },
+    {
+     "w": "billion.",
+     "s": 27.724,
+     "e": 28.084
+    }
+   ],
+   "heard": "Trips rose from $7.6 billion, a year to $13.6 billion.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "From 2022 to 2025, revenue grew by $20 billion. Costs grew by less than $13 billion.",
+   "start": 28.664,
+   "end": 35.839,
+   "words": [
+    {
+     "w": "From",
+     "s": 28.664,
+     "e": 28.784
+    },
+    {
+     "w": "2022",
+     "s": 28.784,
+     "e": 29.364
+    },
+    {
+     "w": "to",
+     "s": 29.364,
+     "e": 29.644
+    },
+    {
+     "w": "2025,",
+     "s": 29.644,
+     "e": 30.484
+    },
+    {
+     "w": "revenue",
+     "s": 30.804,
+     "e": 31.184
+    },
+    {
+     "w": "grew",
+     "s": 31.184,
+     "e": 31.504
+    },
+    {
+     "w": "by",
+     "s": 31.504,
+     "e": 31.764
+    },
+    {
+     "w": "$20",
+     "s": 31.764,
+     "e": 32.124
+    },
+    {
+     "w": "billion.",
+     "s": 32.124,
+     "e": 32.424
+    },
+    {
+     "w": "Costs",
+     "s": 33.124,
+     "e": 33.704
+    },
+    {
+     "w": "grew",
+     "s": 33.704,
+     "e": 34.064
+    },
+    {
+     "w": "by",
+     "s": 34.064,
+     "e": 34.284
+    },
+    {
+     "w": "less",
+     "s": 34.284,
+     "e": 34.564
+    },
+    {
+     "w": "than",
+     "s": 34.564,
+     "e": 34.804
+    },
+    {
+     "w": "$13",
+     "s": 34.804,
+     "e": 35.204
+    },
+    {
+     "w": "billion.",
+     "s": 35.204,
+     "e": 35.584
+    }
+   ],
+   "heard": "From 2022 to 2025, revenue grew by $20 billion, costs grew by less than $13 billion.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "Same app, fewer bets, far more trips. And this time, the costs didn't keep up.",
+   "start": 36.239,
+   "end": 40.505,
+   "words": [
+    {
+     "w": "Same",
+     "s": 36.239,
+     "e": 36.459
+    },
+    {
+     "w": "app,",
+     "s": 36.459,
+     "e": 36.739
+    },
+    {
+     "w": "fewer",
+     "s": 36.899,
+     "e": 37.039
+    },
+    {
+     "w": "bets,",
+     "s": 37.039,
+     "e": 37.339
+    },
+    {
+     "w": "far",
+     "s": 37.519,
+     "e": 37.699
+    },
+    {
+     "w": "more",
+     "s": 37.699,
+     "e": 37.879
+    },
+    {
+     "w": "trips.",
+     "s": 37.879,
+     "e": 38.179
+    },
+    {
+     "w": "And",
+     "s": 38.599,
+     "e": 38.719
+    },
+    {
+     "w": "this",
+     "s": 38.719,
+     "e": 38.879
+    },
+    {
+     "w": "time,",
+     "s": 38.879,
+     "e": 39.119
+    },
+    {
+     "w": "the",
+     "s": 39.119,
+     "e": 39.299
+    },
+    {
+     "w": "costs",
+     "s": 39.299,
+     "e": 39.619
+    },
+    {
+     "w": "didn't",
+     "s": 39.619,
+     "e": 39.979
+    },
+    {
+     "w": "keep",
+     "s": 39.979,
+     "e": 40.079
+    },
+    {
+     "w": "up.",
+     "s": 40.079,
+     "e": 40.339
+    }
+   ],
+   "heard": "Same app, fewer bets, far more trips, and this time the costs didn't keep up.",
+   "matched": true
+  }
+ ]
+}
