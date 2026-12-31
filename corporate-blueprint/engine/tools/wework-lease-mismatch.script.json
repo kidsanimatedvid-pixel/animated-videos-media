@@ -1,0 +1,65 @@
+{
+ "slug": "wework-lease-mismatch",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$47 billion. That's the rent WeWork had signed up to pay.",
+   "spoken": "Forty-seven billion dollars. That's the rent WeWork had signed up to pay.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "Its members had committed to just $4 billion.",
+   "spoken": "Its members had committed to just four billion.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L3",
+   "text": "So how did that math ever work?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "WeWork rented whole office floors, on leases of about 15 years.",
+   "spoken": "WeWork rented whole office floors, on leases of about fifteen years.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L5",
+   "text": "Then it rented the desks back out, to members who signed up for about 15 months.",
+   "spoken": "Then it rented the desks back out, to members who signed up for about fifteen months.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "When desks filled, members covered the rent. When they left, the rent stayed.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "Investors read those numbers in its 2019 IPO filing. Within seven weeks, the IPO was pulled.",
+   "spoken": "Investors read those numbers in its twenty nineteen IPO filing. Within seven weeks, the IPO was pulled.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L8",
+   "text": "In 2020, offices emptied. Occupancy fell from 72% to 46%.",
+   "spoken": "In twenty twenty, offices emptied. Occupancy fell from seventy-two percent to forty-six.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L9",
+   "text": "In 2023, WeWork filed for bankruptcy, partly to shed what its CEO called legacy leases.",
+   "spoken": "In twenty twenty-three, WeWork filed for bankruptcy, partly to shed what its CEO called legacy leases.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L10",
+   "text": "Fifteen-month members, fifteen-year leases. And the rent bill came to",
+   "pauseAfter": 0.0
+  }
+ ]
+}

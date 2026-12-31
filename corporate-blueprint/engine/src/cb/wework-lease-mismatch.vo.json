@@ -1,0 +1,694 @@
+{
+ "slug": "wework-lease-mismatch",
+ "total": 46.76,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "$47 billion. That's the rent WeWork had signed up to pay.",
+   "start": 0.25,
+   "end": 4.192,
+   "words": [
+    {
+     "w": "$47",
+     "s": 0.25,
+     "e": 0.8
+    },
+    {
+     "w": "billion.",
+     "s": 0.8,
+     "e": 1.18
+    },
+    {
+     "w": "That's",
+     "s": 1.98,
+     "e": 2.34
+    },
+    {
+     "w": "the",
+     "s": 2.34,
+     "e": 2.46
+    },
+    {
+     "w": "rent",
+     "s": 2.46,
+     "e": 2.64
+    },
+    {
+     "w": "WeWork",
+     "s": 2.64,
+     "e": 2.96
+    },
+    {
+     "w": "had",
+     "s": 2.96,
+     "e": 3.16
+    },
+    {
+     "w": "signed",
+     "s": 3.16,
+     "e": 3.44
+    },
+    {
+     "w": "up",
+     "s": 3.44,
+     "e": 3.64
+    },
+    {
+     "w": "to",
+     "s": 3.64,
+     "e": 3.8
+    },
+    {
+     "w": "pay.",
+     "s": 3.8,
+     "e": 4.04
+    }
+   ],
+   "heard": "$47 billion, that's the rent we work had signed up to pay.",
+   "matched": false,
+   "retimed": "full-file whisper"
+  },
+  {
+   "id": "L2",
+   "text": "Its members had committed to just $4 billion.",
+   "start": 4.542,
+   "end": 7.042,
+   "words": [
+    {
+     "w": "Its",
+     "s": 4.542,
+     "e": 4.662
+    },
+    {
+     "w": "members",
+     "s": 4.662,
+     "e": 5.002
+    },
+    {
+     "w": "had",
+     "s": 5.002,
+     "e": 5.202
+    },
+    {
+     "w": "committed",
+     "s": 5.202,
+     "e": 5.602
+    },
+    {
+     "w": "to",
+     "s": 5.602,
+     "e": 5.862
+    },
+    {
+     "w": "just",
+     "s": 5.862,
+     "e": 6.062
+    },
+    {
+     "w": "$4",
+     "s": 6.062,
+     "e": 6.422
+    },
+    {
+     "w": "billion.",
+     "s": 6.422,
+     "e": 6.782
+    }
+   ],
+   "heard": "its members had committed to just four billion.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So how did that math ever work?",
+   "start": 7.392,
+   "end": 9.212,
+   "words": [
+    {
+     "w": "So",
+     "s": 7.392,
+     "e": 7.532
+    },
+    {
+     "w": "how",
+     "s": 7.532,
+     "e": 7.712
+    },
+    {
+     "w": "did",
+     "s": 7.712,
+     "e": 7.872
+    },
+    {
+     "w": "that",
+     "s": 7.872,
+     "e": 8.012
+    },
+    {
+     "w": "math",
+     "s": 8.012,
+     "e": 8.412
+    },
+    {
+     "w": "ever",
+     "s": 8.412,
+     "e": 8.692
+    },
+    {
+     "w": "work?",
+     "s": 8.692,
+     "e": 8.992
+    }
+   ],
+   "heard": "So how did that math ever work?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "WeWork rented whole office floors, on leases of about 15 years.",
+   "start": 9.612,
+   "end": 13.399,
+   "words": [
+    {
+     "w": "WeWork",
+     "s": 9.56,
+     "e": 9.96
+    },
+    {
+     "w": "rented",
+     "s": 9.96,
+     "e": 10.26
+    },
+    {
+     "w": "whole",
+     "s": 10.26,
+     "e": 10.52
+    },
+    {
+     "w": "office",
+     "s": 10.52,
+     "e": 10.88
+    },
+    {
+     "w": "floors,",
+     "s": 10.88,
+     "e": 11.28
+    },
+    {
+     "w": "on",
+     "s": 11.28,
+     "e": 11.82
+    },
+    {
+     "w": "leases",
+     "s": 11.82,
+     "e": 12.08
+    },
+    {
+     "w": "of",
+     "s": 12.08,
+     "e": 12.28
+    },
+    {
+     "w": "about",
+     "s": 12.28,
+     "e": 12.5
+    },
+    {
+     "w": "15",
+     "s": 12.5,
+     "e": 12.86
+    },
+    {
+     "w": "years.",
+     "s": 12.86,
+     "e": 13.24
+    }
+   ],
+   "heard": "We work rented whole office floors on leases of about 15 years.",
+   "matched": false,
+   "retimed": "full-file whisper"
+  },
+  {
+   "id": "L5",
+   "text": "Then it rented the desks back out, to members who signed up for about 15 months.",
+   "start": 13.699,
+   "end": 18.075,
+   "words": [
+    {
+     "w": "Then",
+     "s": 13.699,
+     "e": 13.839
+    },
+    {
+     "w": "it",
+     "s": 13.839,
+     "e": 13.939
+    },
+    {
+     "w": "rented",
+     "s": 13.939,
+     "e": 14.199
+    },
+    {
+     "w": "the",
+     "s": 14.199,
+     "e": 14.379
+    },
+    {
+     "w": "desks",
+     "s": 14.379,
+     "e": 14.739
+    },
+    {
+     "w": "back",
+     "s": 14.739,
+     "e": 14.939
+    },
+    {
+     "w": "out,",
+     "s": 14.939,
+     "e": 15.299
+    },
+    {
+     "w": "to",
+     "s": 15.299,
+     "e": 15.699
+    },
+    {
+     "w": "members",
+     "s": 15.699,
+     "e": 15.959
+    },
+    {
+     "w": "who",
+     "s": 15.959,
+     "e": 16.199
+    },
+    {
+     "w": "signed",
+     "s": 16.199,
+     "e": 16.479
+    },
+    {
+     "w": "up",
+     "s": 16.479,
+     "e": 16.679
+    },
+    {
+     "w": "for",
+     "s": 16.679,
+     "e": 16.859
+    },
+    {
+     "w": "about",
+     "s": 16.859,
+     "e": 17.079
+    },
+    {
+     "w": "15",
+     "s": 17.079,
+     "e": 17.459
+    },
+    {
+     "w": "months.",
+     "s": 17.459,
+     "e": 17.759
+    }
+   ],
+   "heard": "Then it rented the desks back out to members who signed up for about 15 months.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "When desks filled, members covered the rent. When they left, the rent stayed.",
+   "start": 18.425,
+   "end": 22.271,
+   "words": [
+    {
+     "w": "When",
+     "s": 18.425,
+     "e": 18.525
+    },
+    {
+     "w": "desks",
+     "s": 18.525,
+     "e": 18.885
+    },
+    {
+     "w": "filled,",
+     "s": 18.885,
+     "e": 19.205
+    },
+    {
+     "w": "members",
+     "s": 19.345,
+     "e": 19.545
+    },
+    {
+     "w": "covered",
+     "s": 19.545,
+     "e": 19.945
+    },
+    {
+     "w": "the",
+     "s": 19.945,
+     "e": 20.125
+    },
+    {
+     "w": "rent.",
+     "s": 20.125,
+     "e": 20.345
+    },
+    {
+     "w": "When",
+     "s": 20.665,
+     "e": 20.885
+    },
+    {
+     "w": "they",
+     "s": 20.885,
+     "e": 21.025
+    },
+    {
+     "w": "left,",
+     "s": 21.025,
+     "e": 21.285
+    },
+    {
+     "w": "the",
+     "s": 21.465,
+     "e": 21.525
+    },
+    {
+     "w": "rent",
+     "s": 21.525,
+     "e": 21.725
+    },
+    {
+     "w": "stayed.",
+     "s": 21.725,
+     "e": 22.005
+    }
+   ],
+   "heard": "When desks filled, members covered the rent. When they left, the rent stayed.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "Investors read those numbers in its 2019 IPO filing. Within seven weeks, the IPO was pulled.",
+   "start": 22.671,
+   "end": 29.118,
+   "words": [
+    {
+     "w": "Investors",
+     "s": 22.671,
+     "e": 23.231
+    },
+    {
+     "w": "read",
+     "s": 23.231,
+     "e": 23.431
+    },
+    {
+     "w": "those",
+     "s": 23.431,
+     "e": 23.691
+    },
+    {
+     "w": "numbers",
+     "s": 23.691,
+     "e": 24.091
+    },
+    {
+     "w": "in",
+     "s": 24.091,
+     "e": 24.291
+    },
+    {
+     "w": "its",
+     "s": 24.291,
+     "e": 24.411
+    },
+    {
+     "w": "2019",
+     "s": 24.411,
+     "e": 24.871
+    },
+    {
+     "w": "IPO",
+     "s": 24.871,
+     "e": 25.631
+    },
+    {
+     "w": "filing.",
+     "s": 25.631,
+     "e": 26.131
+    },
+    {
+     "w": "Within",
+     "s": 26.671,
+     "e": 26.871
+    },
+    {
+     "w": "seven",
+     "s": 26.871,
+     "e": 27.251
+    },
+    {
+     "w": "weeks,",
+     "s": 27.251,
+     "e": 27.591
+    },
+    {
+     "w": "the",
+     "s": 27.791,
+     "e": 27.851
+    },
+    {
+     "w": "IPO",
+     "s": 27.851,
+     "e": 28.251
+    },
+    {
+     "w": "was",
+     "s": 28.251,
+     "e": 28.591
+    },
+    {
+     "w": "pulled.",
+     "s": 28.591,
+     "e": 28.891
+    }
+   ],
+   "heard": "Investors read those numbers in its 2019 IPO filing. Within seven weeks, the IPO was pulled.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "In 2020, offices emptied. Occupancy fell from 72% to 46%.",
+   "start": 29.468,
+   "end": 35.084,
+   "words": [
+    {
+     "w": "In",
+     "s": 29.468,
+     "e": 29.568
+    },
+    {
+     "w": "2020,",
+     "s": 29.568,
+     "e": 30.088
+    },
+    {
+     "w": "offices",
+     "s": 30.348,
+     "e": 30.708
+    },
+    {
+     "w": "emptied.",
+     "s": 30.708,
+     "e": 31.428
+    },
+    {
+     "w": "Occupancy",
+     "s": 31.848,
+     "e": 32.408
+    },
+    {
+     "w": "fell",
+     "s": 32.408,
+     "e": 32.708
+    },
+    {
+     "w": "from",
+     "s": 32.708,
+     "e": 32.948
+    },
+    {
+     "w": "72%",
+     "s": 32.948,
+     "e": 33.908
+    },
+    {
+     "w": "to",
+     "s": 33.908,
+     "e": 34.208
+    },
+    {
+     "w": "46%.",
+     "s": 34.208,
+     "e": 34.668
+    }
+   ],
+   "heard": "In 2020, offices emptied. Occupancy fell from 72% to 46.",
+   "matched": true
+  },
+  {
+   "id": "L9",
+   "text": "In 2023, WeWork filed for bankruptcy, partly to shed what its CEO called legacy leases.",
+   "start": 35.434,
+   "end": 41.611,
+   "words": [
+    {
+     "w": "In",
+     "s": 35.36,
+     "e": 35.54
+    },
+    {
+     "w": "2023,",
+     "s": 35.54,
+     "e": 36.14
+    },
+    {
+     "w": "WeWork",
+     "s": 36.6,
+     "e": 36.9
+    },
+    {
+     "w": "filed",
+     "s": 36.9,
+     "e": 37.28
+    },
+    {
+     "w": "for",
+     "s": 37.28,
+     "e": 37.48
+    },
+    {
+     "w": "bankruptcy,",
+     "s": 37.48,
+     "e": 38.02
+    },
+    {
+     "w": "partly",
+     "s": 38.58,
+     "e": 38.88
+    },
+    {
+     "w": "to",
+     "s": 38.88,
+     "e": 39.1
+    },
+    {
+     "w": "shed",
+     "s": 39.1,
+     "e": 39.32
+    },
+    {
+     "w": "what",
+     "s": 39.32,
+     "e": 39.54
+    },
+    {
+     "w": "its",
+     "s": 39.54,
+     "e": 39.7
+    },
+    {
+     "w": "CEO",
+     "s": 39.7,
+     "e": 40.1
+    },
+    {
+     "w": "called",
+     "s": 40.1,
+     "e": 40.58
+    },
+    {
+     "w": "legacy",
+     "s": 40.58,
+     "e": 40.94
+    },
+    {
+     "w": "leases.",
+     "s": 40.94,
+     "e": 41.4
+    }
+   ],
+   "heard": "In 2023, we work filed for bankruptcy, partly to shed what its CEO called legacy leases.",
+   "matched": false,
+   "retimed": "full-file whisper"
+  },
+  {
+   "id": "L10",
+   "text": "Fifteen-month members, fifteen-year leases. And the rent bill came to",
+   "start": 42.011,
+   "end": 45.863,
+   "words": [
+    {
+     "w": "Fifteen-month",
+     "s": 42.011,
+     "e": 42.531
+    },
+    {
+     "w": "members,",
+     "s": 42.531,
+     "e": 42.971
+    },
+    {
+     "w": "fifteen-year",
+     "s": 43.111,
+     "e": 43.671
+    },
+    {
+     "w": "leases.",
+     "s": 43.671,
+     "e": 44.091
+    },
+    {
+     "w": "And",
+     "s": 44.351,
+     "e": 44.611
+    },
+    {
+     "w": "the",
+     "s": 44.611,
+     "e": 44.711
+    },
+    {
+     "w": "rent",
+     "s": 44.711,
+     "e": 44.911
+    },
+    {
+     "w": "bill",
+     "s": 44.911,
+     "e": 45.131
+    },
+    {
+     "w": "came",
+     "s": 45.131,
+     "e": 45.451
+    },
+    {
+     "w": "to",
+     "s": 45.451,
+     "e": 45.691
+    }
+   ],
+   "heard": "15-month members, 15-year leases, and the rent bill came to.",
+   "matched": true
+  }
+ ]
+}
