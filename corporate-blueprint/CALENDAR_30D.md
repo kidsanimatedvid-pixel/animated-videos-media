@@ -8,10 +8,10 @@ Days 31–60 = Shorts made 28 Dec 2026 – 26 Jan 2027, each public the next day
 | 31 | Short | BS | How Arm makes money: $2.6B from chips it doesn't make (I067) (PRODUCED 28 Dec, scheduled 29 Dec 19:00; E7 arm A) | VERIFIED (Arm 20-F FY2026; AGI CPU release 24 Mar 2026): premise updated, Arm now has one chip of its own | $2.6B, blueprint + belt of others' chips paying coins |
 | 32 | Short | RF | How Nokia lost the phone war, and survived (I038) (PRODUCED 29 Dec, scheduled 30 Dec 19:00; E7 arm B) | VERIFIED (Nokia FY2025 and Q3 2026 reports; Q4 2007 6-K; 2013, 2014, 2016 releases) | 2010 share bar flips; not bankrupt |
 | 33 | Short | CS | Why Uber lost money for years, then didn't (I015) (PRODUCED 30 Dec, scheduled 31 Dec 19:00; E7 arm A) | VERIFIED (Uber 10-K XBRL 2017–2025; FY2022 and FY2025 releases; NPR 7 Dec 2020): "14 years" dropped, filed operating losses 2017–2022 = $26.2B | road as the zero line: loss pits, profit pillars |
-| 34 | Short | BS | How Dollar General grows where Walmart won't go (I064) | CANDIDATE | store count vs town size |
+| 34 | Short | RF | WeWork: 15-year leases, 15-month members (I040) (PRODUCED 31 Dec, scheduled 1 Jan 2027 19:00; E7 arm B) — swapped in from day 37 after CB029 (Rise and fall, debt) became the best 24 h video | VERIFIED (S-1 14 Aug 2019; RW 30 Sep 2019; 10-K FY2021; 8-K 6 Nov 2023) | seesaw: $47.2B tower vs $4.0B desk |
 | 35 | Short | HM | ASML: the machine every chipmaker needs (I031) | VERIFIED | one machine, one supplier |
 | 36 | Short | BP | How Duolingo turned a streak into growth (I094) | CANDIDATE | the flame counter; company figures only |
-| 37 | Short | RF | WeWork: long leases, short memberships (I040) | VERIFIED | mismatch clock |
+| 37 | Short | BS | How Dollar General grows where Walmart won't go (I064, moved from day 34) | CANDIDATE | store count vs town size |
 | 38 | Short | CS | How Spotify pays artists, and why it barely profits (I014) | CANDIDATE | one stream, many hands |
 | 39 | Short | BS | How Emirates built an airline empire in the desert (I058) | VERIFIED | record profit; subsidy claims contested |
 | 40 | Short | FE | Weight-loss drugs: Novo vs Lilly (I077) | CANDIDATE | advertiser-safe framing |

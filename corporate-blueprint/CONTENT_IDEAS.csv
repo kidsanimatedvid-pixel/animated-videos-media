@@ -30,7 +30,7 @@ I017,How Apple Earns From Google Search on iPhone,CS,24,19,18,9,7,9,86,VERIFIED,
 I021,Why IKEA Stores Are Mazes,BP,22,17,19,7,6,8,79,NUANCE,60% unplanned claim unpublished; shortcuts exist
 I024,The Decoy Effect: Why Medium Popcorn Exists,BP,22,16,18,9,6,8,79,CANDIDATE,"Ariely Economist subscription study. 23 Dec 2026: no primary source that any chain sizes popcorn as a decoy; Ariely data is disputed; overlaps CB015. Needs a named company with a documented decoy before use"
 I032,TSMC: The Factory Behind Your Phone,HM,21,18,17,7,7,9,79,CANDIDATE,
-I040,The Rise and Fall of WeWork,RF,22,18,16,6,8,9,79,VERIFIED,long leases vs short memberships; still operates
+I040,The Rise and Fall of WeWork,RF,23,19,18,7,9,9,85,PRODUCED,CB034 31 Dec 2026 (15-year leases vs 15-month members; $47.2B vs $4.0B); still operates
 I053,Why Boeing Lost Its Engineering Culture,RF,21,18,16,6,9,9,79,CANDIDATE,sensitive; strictly sourced
 I057,How NVIDIA Bet on AI Before AI Existed,BS,22,20,17,8,7,9,83,VERIFIED,"PRODUCED #005 (2 Dec 2026), angle: CUDA was built for scientists, AI found it (AlexNet 2012); FY2007 $3.07B vs Q3 FY2027 $115.8B"
 I067,How Arm Earns From Almost Every Phone Without Making Chips,BS,22,15,16,11,6,9,79,PRODUCED,"PRODUCED 28 Dec 2026 as CB031 (premise updated: Arm launched its first own chip, the AGI CPU, on 24 Mar 2026; 20-F FY2026 royalties $2,613M, >99% mobile AP share, 350B+ chips)"
