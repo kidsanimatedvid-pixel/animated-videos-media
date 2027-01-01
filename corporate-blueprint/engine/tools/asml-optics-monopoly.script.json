@@ -1,0 +1,51 @@
+{
+ "slug": "asml-optics-monopoly",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "48. That's how many EUV machines ASML sold in 2025.",
+   "spoken": "Forty-eight. That's how many E U V machines A.S.M.L. sold in twenty twenty-five.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L2",
+   "text": "No other company sells one. And the most advanced chips on Earth are printed with them.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L3",
+   "text": "So what keeps everyone else out?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "Start with the light. The shorter its wavelength, the smaller the patterns it can print.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "Then the optics. Every mirror and lens in these machines comes from one supplier: Zeiss, in Germany.",
+   "spoken": "Then the optics. Every mirror and lens in these machines comes from one supplier, Zeiss, in Germany.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "In 2016, ASML paid \u20ac1 billion for almost a quarter of that Zeiss unit.",
+   "spoken": "In twenty sixteen, A.S.M.L. paid one billion euros for almost a quarter of that Zeiss unit.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L7",
+   "text": "Its own annual report says that if the Zeiss supply stopped for long, it could effectively no longer do business.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "The only company that makes the machine depends on the only company that makes its mirrors.",
+   "pauseAfter": 0.0
+  }
+ ]
+}

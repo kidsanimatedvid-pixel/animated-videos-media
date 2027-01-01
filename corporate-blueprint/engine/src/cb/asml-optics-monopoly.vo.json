@@ -1,0 +1,656 @@
+{
+ "slug": "asml-optics-monopoly",
+ "total": 41.74,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "48. That's how many EUV machines ASML sold in 2025.",
+   "start": 0.25,
+   "end": 5.022,
+   "words": [
+    {
+     "w": "48.",
+     "s": 0.25,
+     "e": 0.74
+    },
+    {
+     "w": "That's",
+     "s": 0.96,
+     "e": 1.1
+    },
+    {
+     "w": "how",
+     "s": 1.1,
+     "e": 1.22
+    },
+    {
+     "w": "many",
+     "s": 1.22,
+     "e": 1.4
+    },
+    {
+     "w": "EUV",
+     "s": 1.4,
+     "e": 1.88
+    },
+    {
+     "w": "machines",
+     "s": 1.88,
+     "e": 2.26
+    },
+    {
+     "w": "ASML",
+     "s": 2.26,
+     "e": 3.2
+    },
+    {
+     "w": "sold",
+     "s": 3.2,
+     "e": 3.84
+    },
+    {
+     "w": "in",
+     "s": 3.84,
+     "e": 4.08
+    },
+    {
+     "w": "2025.",
+     "s": 4.08,
+     "e": 4.72
+    }
+   ],
+   "heard": "48, that's how many EUV machines ASMR sold in 2025.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "No other company sells one. And the most advanced chips on Earth are printed with them.",
+   "start": 5.372,
+   "end": 10.088,
+   "words": [
+    {
+     "w": "No",
+     "s": 5.372,
+     "e": 5.532
+    },
+    {
+     "w": "other",
+     "s": 5.532,
+     "e": 5.812
+    },
+    {
+     "w": "company",
+     "s": 5.812,
+     "e": 6.192
+    },
+    {
+     "w": "sells",
+     "s": 6.192,
+     "e": 6.572
+    },
+    {
+     "w": "one.",
+     "s": 6.572,
+     "e": 6.932
+    },
+    {
+     "w": "And",
+     "s": 7.312,
+     "e": 7.472
+    },
+    {
+     "w": "the",
+     "s": 7.472,
+     "e": 7.572
+    },
+    {
+     "w": "most",
+     "s": 7.572,
+     "e": 7.712
+    },
+    {
+     "w": "advanced",
+     "s": 7.712,
+     "e": 8.172
+    },
+    {
+     "w": "chips",
+     "s": 8.172,
+     "e": 8.492
+    },
+    {
+     "w": "on",
+     "s": 8.492,
+     "e": 8.712
+    },
+    {
+     "w": "Earth",
+     "s": 8.712,
+     "e": 8.992
+    },
+    {
+     "w": "are",
+     "s": 8.992,
+     "e": 9.192
+    },
+    {
+     "w": "printed",
+     "s": 9.192,
+     "e": 9.472
+    },
+    {
+     "w": "with",
+     "s": 9.472,
+     "e": 9.772
+    },
+    {
+     "w": "them.",
+     "s": 9.772,
+     "e": 9.952
+    }
+   ],
+   "heard": "No other company sells one, and the most advanced chips on Earth are printed with them.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So what keeps everyone else out?",
+   "start": 10.438,
+   "end": 12.159,
+   "words": [
+    {
+     "w": "So",
+     "s": 10.438,
+     "e": 10.578
+    },
+    {
+     "w": "what",
+     "s": 10.578,
+     "e": 10.758
+    },
+    {
+     "w": "keeps",
+     "s": 10.758,
+     "e": 11.058
+    },
+    {
+     "w": "everyone",
+     "s": 11.058,
+     "e": 11.478
+    },
+    {
+     "w": "else",
+     "s": 11.478,
+     "e": 11.738
+    },
+    {
+     "w": "out?",
+     "s": 11.738,
+     "e": 12.038
+    }
+   ],
+   "heard": "So what keeps everyone else out?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "Start with the light. The shorter its wavelength, the smaller the patterns it can print.",
+   "start": 12.559,
+   "end": 16.796,
+   "words": [
+    {
+     "w": "Start",
+     "s": 12.559,
+     "e": 12.759
+    },
+    {
+     "w": "with",
+     "s": 12.759,
+     "e": 12.979
+    },
+    {
+     "w": "the",
+     "s": 12.979,
+     "e": 13.079
+    },
+    {
+     "w": "light.",
+     "s": 13.079,
+     "e": 13.339
+    },
+    {
+     "w": "The",
+     "s": 13.679,
+     "e": 13.799
+    },
+    {
+     "w": "shorter",
+     "s": 13.799,
+     "e": 14.079
+    },
+    {
+     "w": "its",
+     "s": 14.079,
+     "e": 14.299
+    },
+    {
+     "w": "wavelength,",
+     "s": 14.299,
+     "e": 14.759
+    },
+    {
+     "w": "the",
+     "s": 15.059,
+     "e": 15.139
+    },
+    {
+     "w": "smaller",
+     "s": 15.139,
+     "e": 15.479
+    },
+    {
+     "w": "the",
+     "s": 15.479,
+     "e": 15.659
+    },
+    {
+     "w": "patterns",
+     "s": 15.659,
+     "e": 16.019
+    },
+    {
+     "w": "it",
+     "s": 16.019,
+     "e": 16.219
+    },
+    {
+     "w": "can",
+     "s": 16.219,
+     "e": 16.359
+    },
+    {
+     "w": "print.",
+     "s": 16.359,
+     "e": 16.599
+    }
+   ],
+   "heard": "Start with the light, the shorter its wavelength, the smaller the patterns it can print.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "Then the optics. Every mirror and lens in these machines comes from one supplier: Zeiss, in Germany.",
+   "start": 17.146,
+   "end": 22.838,
+   "words": [
+    {
+     "w": "Then",
+     "s": 17.146,
+     "e": 17.266
+    },
+    {
+     "w": "the",
+     "s": 17.266,
+     "e": 17.346
+    },
+    {
+     "w": "optics.",
+     "s": 17.346,
+     "e": 17.786
+    },
+    {
+     "w": "Every",
+     "s": 18.306,
+     "e": 18.546
+    },
+    {
+     "w": "mirror",
+     "s": 18.546,
+     "e": 18.846
+    },
+    {
+     "w": "and",
+     "s": 18.846,
+     "e": 19.026
+    },
+    {
+     "w": "lens",
+     "s": 19.026,
+     "e": 19.306
+    },
+    {
+     "w": "in",
+     "s": 19.306,
+     "e": 19.466
+    },
+    {
+     "w": "these",
+     "s": 19.466,
+     "e": 19.626
+    },
+    {
+     "w": "machines",
+     "s": 19.626,
+     "e": 20.066
+    },
+    {
+     "w": "comes",
+     "s": 20.066,
+     "e": 20.366
+    },
+    {
+     "w": "from",
+     "s": 20.366,
+     "e": 20.606
+    },
+    {
+     "w": "one",
+     "s": 20.606,
+     "e": 20.806
+    },
+    {
+     "w": "supplier:",
+     "s": 20.806,
+     "e": 21.326
+    },
+    {
+     "w": "Zeiss,",
+     "s": 21.646,
+     "e": 22.066
+    },
+    {
+     "w": "in",
+     "s": 22.066,
+     "e": 22.286
+    },
+    {
+     "w": "Germany.",
+     "s": 22.286,
+     "e": 22.526
+    }
+   ],
+   "heard": "Then the optics, every mirror and lens in these machines comes from one supplier, Zeiss in Germany.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "In 2016, ASML paid \u20ac1 billion for almost a quarter of that Zeiss unit.",
+   "start": 23.188,
+   "end": 28.92,
+   "words": [
+    {
+     "w": "In",
+     "s": 23.19,
+     "e": 23.3
+    },
+    {
+     "w": "2016,",
+     "s": 23.3,
+     "e": 23.8
+    },
+    {
+     "w": "ASML",
+     "s": 24.4,
+     "e": 25.22
+    },
+    {
+     "w": "paid",
+     "s": 25.22,
+     "e": 25.84
+    },
+    {
+     "w": "\u20ac1",
+     "s": 25.84,
+     "e": 26.14
+    },
+    {
+     "w": "billion",
+     "s": 26.14,
+     "e": 26.84
+    },
+    {
+     "w": "for",
+     "s": 26.84,
+     "e": 27.2
+    },
+    {
+     "w": "almost",
+     "s": 27.2,
+     "e": 27.48
+    },
+    {
+     "w": "a",
+     "s": 27.48,
+     "e": 27.68
+    },
+    {
+     "w": "quarter",
+     "s": 27.68,
+     "e": 27.88
+    },
+    {
+     "w": "of",
+     "s": 27.88,
+     "e": 28.1
+    },
+    {
+     "w": "that",
+     "s": 28.1,
+     "e": 28.26
+    },
+    {
+     "w": "Zeiss",
+     "s": 28.26,
+     "e": 28.64
+    },
+    {
+     "w": "unit.",
+     "s": 28.64,
+     "e": 28.84
+    }
+   ],
+   "heard": "In 2016, ASML paid 1 billion euros for almost a quarter of that ZEISS unit.",
+   "matched": false
+  },
+  {
+   "id": "L7",
+   "text": "Its own annual report says that if the Zeiss supply stopped for long, it could effectively no longer do business.",
+   "start": 29.27,
+   "end": 35.461,
+   "words": [
+    {
+     "w": "Its",
+     "s": 29.27,
+     "e": 29.39
+    },
+    {
+     "w": "own",
+     "s": 29.39,
+     "e": 29.59
+    },
+    {
+     "w": "annual",
+     "s": 29.59,
+     "e": 29.95
+    },
+    {
+     "w": "report",
+     "s": 29.95,
+     "e": 30.37
+    },
+    {
+     "w": "says",
+     "s": 30.37,
+     "e": 30.71
+    },
+    {
+     "w": "that",
+     "s": 30.71,
+     "e": 30.97
+    },
+    {
+     "w": "if",
+     "s": 30.97,
+     "e": 31.07
+    },
+    {
+     "w": "the",
+     "s": 31.07,
+     "e": 31.25
+    },
+    {
+     "w": "Zeiss",
+     "s": 31.25,
+     "e": 31.59
+    },
+    {
+     "w": "supply",
+     "s": 31.59,
+     "e": 31.95
+    },
+    {
+     "w": "stopped",
+     "s": 31.95,
+     "e": 32.35
+    },
+    {
+     "w": "for",
+     "s": 32.35,
+     "e": 32.63
+    },
+    {
+     "w": "long,",
+     "s": 32.63,
+     "e": 32.95
+    },
+    {
+     "w": "it",
+     "s": 33.37,
+     "e": 33.45
+    },
+    {
+     "w": "could",
+     "s": 33.45,
+     "e": 33.59
+    },
+    {
+     "w": "effectively",
+     "s": 33.59,
+     "e": 33.99
+    },
+    {
+     "w": "no",
+     "s": 33.99,
+     "e": 34.35
+    },
+    {
+     "w": "longer",
+     "s": 34.35,
+     "e": 34.67
+    },
+    {
+     "w": "do",
+     "s": 34.67,
+     "e": 34.85
+    },
+    {
+     "w": "business.",
+     "s": 34.85,
+     "e": 35.13
+    }
+   ],
+   "heard": "Its own annual report says that if the Zeiss supply stopped for long, it could effectively no longer do business.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "The only company that makes the machine depends on the only company that makes its mirrors.",
+   "start": 35.861,
+   "end": 40.838,
+   "words": [
+    {
+     "w": "The",
+     "s": 35.861,
+     "e": 35.961
+    },
+    {
+     "w": "only",
+     "s": 35.961,
+     "e": 36.241
+    },
+    {
+     "w": "company",
+     "s": 36.241,
+     "e": 36.641
+    },
+    {
+     "w": "that",
+     "s": 36.641,
+     "e": 36.901
+    },
+    {
+     "w": "makes",
+     "s": 36.901,
+     "e": 37.141
+    },
+    {
+     "w": "the",
+     "s": 37.141,
+     "e": 37.301
+    },
+    {
+     "w": "machine",
+     "s": 37.301,
+     "e": 37.681
+    },
+    {
+     "w": "depends",
+     "s": 37.681,
+     "e": 38.221
+    },
+    {
+     "w": "on",
+     "s": 38.221,
+     "e": 38.601
+    },
+    {
+     "w": "the",
+     "s": 38.601,
+     "e": 38.721
+    },
+    {
+     "w": "only",
+     "s": 38.721,
+     "e": 39.041
+    },
+    {
+     "w": "company",
+     "s": 39.041,
+     "e": 39.481
+    },
+    {
+     "w": "that",
+     "s": 39.481,
+     "e": 39.761
+    },
+    {
+     "w": "makes",
+     "s": 39.761,
+     "e": 40.021
+    },
+    {
+     "w": "its",
+     "s": 40.021,
+     "e": 40.161
+    },
+    {
+     "w": "mirrors.",
+     "s": 40.161,
+     "e": 40.501
+    }
+   ],
+   "heard": "The only company that makes the machine depends on the only company that makes its mirrors.",
+   "matched": true
+  }
+ ]
+}
