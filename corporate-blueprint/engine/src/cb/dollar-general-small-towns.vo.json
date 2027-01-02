@@ -1,0 +1,671 @@
+{
+ "slug": "dollar-general-small-towns",
+ "total": 46.44,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "20,893 stores. That's Dollar General, over four times Walmart's U.S. count.",
+   "start": 0.25,
+   "end": 6.396,
+   "words": [
+    {
+     "w": "20,893",
+     "s": 0.25,
+     "e": 1.89
+    },
+    {
+     "w": "stores.",
+     "s": 1.89,
+     "e": 2.25
+    },
+    {
+     "w": "That's",
+     "s": 2.81,
+     "e": 3.11
+    },
+    {
+     "w": "Dollar",
+     "s": 3.11,
+     "e": 3.31
+    },
+    {
+     "w": "General,",
+     "s": 3.31,
+     "e": 3.73
+    },
+    {
+     "w": "over",
+     "s": 3.73,
+     "e": 4.11
+    },
+    {
+     "w": "four",
+     "s": 4.11,
+     "e": 4.39
+    },
+    {
+     "w": "times",
+     "s": 4.39,
+     "e": 4.69
+    },
+    {
+     "w": "Walmart's",
+     "s": 4.69,
+     "e": 5.33
+    },
+    {
+     "w": "U.S.",
+     "s": 5.33,
+     "e": 5.91
+    },
+    {
+     "w": "count.",
+     "s": 6.17,
+     "e": 6.25
+    }
+   ],
+   "heard": "20,893 stores. That's Dollar General over four times Walmart's U.S. count.",
+   "matched": true
+  },
+  {
+   "id": "L2",
+   "text": "About 80% of them are in towns of 20,000 people or fewer.",
+   "start": 6.696,
+   "end": 10.8,
+   "words": [
+    {
+     "w": "About",
+     "s": 6.696,
+     "e": 6.856
+    },
+    {
+     "w": "80%",
+     "s": 6.856,
+     "e": 7.496
+    },
+    {
+     "w": "of",
+     "s": 7.496,
+     "e": 7.696
+    },
+    {
+     "w": "them",
+     "s": 7.696,
+     "e": 7.856
+    },
+    {
+     "w": "are",
+     "s": 7.856,
+     "e": 8.136
+    },
+    {
+     "w": "in",
+     "s": 8.136,
+     "e": 8.276
+    },
+    {
+     "w": "towns",
+     "s": 8.276,
+     "e": 8.636
+    },
+    {
+     "w": "of",
+     "s": 8.636,
+     "e": 8.896
+    },
+    {
+     "w": "20,000",
+     "s": 8.896,
+     "e": 9.576
+    },
+    {
+     "w": "people",
+     "s": 9.576,
+     "e": 9.916
+    },
+    {
+     "w": "or",
+     "s": 9.916,
+     "e": 10.276
+    },
+    {
+     "w": "fewer.",
+     "s": 10.276,
+     "e": 10.536
+    }
+   ],
+   "heard": "About 80% of them are in towns of 20,000 people or fewer.",
+   "matched": true
+  },
+  {
+   "id": "L3",
+   "text": "So how does a store make money where so few people live?",
+   "start": 11.1,
+   "end": 14.103,
+   "words": [
+    {
+     "w": "So",
+     "s": 11.1,
+     "e": 11.22
+    },
+    {
+     "w": "how",
+     "s": 11.22,
+     "e": 11.4
+    },
+    {
+     "w": "does",
+     "s": 11.4,
+     "e": 11.54
+    },
+    {
+     "w": "a",
+     "s": 11.54,
+     "e": 11.64
+    },
+    {
+     "w": "store",
+     "s": 11.64,
+     "e": 11.88
+    },
+    {
+     "w": "make",
+     "s": 11.88,
+     "e": 12.14
+    },
+    {
+     "w": "money",
+     "s": 12.14,
+     "e": 12.48
+    },
+    {
+     "w": "where",
+     "s": 12.48,
+     "e": 12.76
+    },
+    {
+     "w": "so",
+     "s": 12.76,
+     "e": 13.02
+    },
+    {
+     "w": "few",
+     "s": 13.02,
+     "e": 13.26
+    },
+    {
+     "w": "people",
+     "s": 13.26,
+     "e": 13.56
+    },
+    {
+     "w": "live?",
+     "s": 13.56,
+     "e": 13.88
+    }
+   ],
+   "heard": "So how does a store make money where so few people live?",
+   "matched": true
+  },
+  {
+   "id": "L4",
+   "text": "It starts small. A Walmart supercenter averages 178,000 square feet. A Dollar General sells from about 7,500.",
+   "start": 14.503,
+   "end": 23.169,
+   "words": [
+    {
+     "w": "It",
+     "s": 14.503,
+     "e": 14.603
+    },
+    {
+     "w": "starts",
+     "s": 14.603,
+     "e": 14.843
+    },
+    {
+     "w": "small.",
+     "s": 14.843,
+     "e": 15.303
+    },
+    {
+     "w": "A",
+     "s": 15.863,
+     "e": 15.903
+    },
+    {
+     "w": "Walmart",
+     "s": 15.903,
+     "e": 16.283
+    },
+    {
+     "w": "supercenter",
+     "s": 16.283,
+     "e": 16.903
+    },
+    {
+     "w": "averages",
+     "s": 16.903,
+     "e": 17.423
+    },
+    {
+     "w": "178,000",
+     "s": 17.423,
+     "e": 19.163
+    },
+    {
+     "w": "square",
+     "s": 19.163,
+     "e": 19.383
+    },
+    {
+     "w": "feet.",
+     "s": 19.383,
+     "e": 19.803
+    },
+    {
+     "w": "A",
+     "s": 20.283,
+     "e": 20.383
+    },
+    {
+     "w": "Dollar",
+     "s": 20.383,
+     "e": 20.623
+    },
+    {
+     "w": "General",
+     "s": 20.623,
+     "e": 20.943
+    },
+    {
+     "w": "sells",
+     "s": 20.943,
+     "e": 21.363
+    },
+    {
+     "w": "from",
+     "s": 21.363,
+     "e": 21.663
+    },
+    {
+     "w": "about",
+     "s": 21.663,
+     "e": 21.883
+    },
+    {
+     "w": "7,500.",
+     "s": 21.883,
+     "e": 22.703
+    }
+   ],
+   "heard": "It starts small. A Walmart supercenter averages 178,000 square feet, a dollar general sells from about 7,500.",
+   "matched": true
+  },
+  {
+   "id": "L5",
+   "text": "The building is cheap, the crew is small, and it stocks fewer items, each one bought in huge volumes.",
+   "start": 23.519,
+   "end": 29.057,
+   "words": [
+    {
+     "w": "The",
+     "s": 23.519,
+     "e": 23.599
+    },
+    {
+     "w": "building",
+     "s": 23.599,
+     "e": 23.859
+    },
+    {
+     "w": "is",
+     "s": 23.859,
+     "e": 24.059
+    },
+    {
+     "w": "cheap,",
+     "s": 24.059,
+     "e": 24.339
+    },
+    {
+     "w": "the",
+     "s": 24.539,
+     "e": 24.579
+    },
+    {
+     "w": "crew",
+     "s": 24.579,
+     "e": 24.779
+    },
+    {
+     "w": "is",
+     "s": 24.779,
+     "e": 24.899
+    },
+    {
+     "w": "small,",
+     "s": 24.899,
+     "e": 25.279
+    },
+    {
+     "w": "and",
+     "s": 25.519,
+     "e": 25.579
+    },
+    {
+     "w": "it",
+     "s": 25.579,
+     "e": 25.659
+    },
+    {
+     "w": "stocks",
+     "s": 25.659,
+     "e": 25.919
+    },
+    {
+     "w": "fewer",
+     "s": 25.919,
+     "e": 26.279
+    },
+    {
+     "w": "items,",
+     "s": 26.279,
+     "e": 26.779
+    },
+    {
+     "w": "each",
+     "s": 27.099,
+     "e": 27.279
+    },
+    {
+     "w": "one",
+     "s": 27.279,
+     "e": 27.459
+    },
+    {
+     "w": "bought",
+     "s": 27.459,
+     "e": 27.679
+    },
+    {
+     "w": "in",
+     "s": 27.679,
+     "e": 27.919
+    },
+    {
+     "w": "huge",
+     "s": 27.919,
+     "e": 28.199
+    },
+    {
+     "w": "volumes.",
+     "s": 28.199,
+     "e": 28.719
+    }
+   ],
+   "heard": "The building is cheap, the crew is small, and it stocks fewer items, each one bought in huge volumes.",
+   "matched": true
+  },
+  {
+   "id": "L6",
+   "text": "Then it spreads. About 75% of Americans now live within five miles of one.",
+   "start": 29.407,
+   "end": 34.39,
+   "words": [
+    {
+     "w": "Then",
+     "s": 29.407,
+     "e": 29.527
+    },
+    {
+     "w": "it",
+     "s": 29.527,
+     "e": 29.607
+    },
+    {
+     "w": "spreads.",
+     "s": 29.607,
+     "e": 29.967
+    },
+    {
+     "w": "About",
+     "s": 30.287,
+     "e": 30.487
+    },
+    {
+     "w": "75%",
+     "s": 30.487,
+     "e": 31.547
+    },
+    {
+     "w": "of",
+     "s": 31.547,
+     "e": 31.707
+    },
+    {
+     "w": "Americans",
+     "s": 31.707,
+     "e": 32.127
+    },
+    {
+     "w": "now",
+     "s": 32.127,
+     "e": 32.507
+    },
+    {
+     "w": "live",
+     "s": 32.507,
+     "e": 32.787
+    },
+    {
+     "w": "within",
+     "s": 32.787,
+     "e": 33.067
+    },
+    {
+     "w": "five",
+     "s": 33.067,
+     "e": 33.427
+    },
+    {
+     "w": "miles",
+     "s": 33.427,
+     "e": 33.827
+    },
+    {
+     "w": "of",
+     "s": 33.827,
+     "e": 34.027
+    },
+    {
+     "w": "one.",
+     "s": 34.027,
+     "e": 34.227
+    }
+   ],
+   "heard": "Then it spreads, about 75% of Americans now live within five miles of one.",
+   "matched": true
+  },
+  {
+   "id": "L7",
+   "text": "In the year to January 2026, both chains made about five cents of operating profit per dollar of sales.",
+   "start": 34.79,
+   "end": 41.557,
+   "words": [
+    {
+     "w": "In",
+     "s": 34.79,
+     "e": 34.89
+    },
+    {
+     "w": "the",
+     "s": 34.89,
+     "e": 34.97
+    },
+    {
+     "w": "year",
+     "s": 34.97,
+     "e": 35.15
+    },
+    {
+     "w": "to",
+     "s": 35.15,
+     "e": 35.29
+    },
+    {
+     "w": "January",
+     "s": 35.29,
+     "e": 35.67
+    },
+    {
+     "w": "2026,",
+     "s": 35.67,
+     "e": 36.71
+    },
+    {
+     "w": "both",
+     "s": 37.17,
+     "e": 37.41
+    },
+    {
+     "w": "chains",
+     "s": 37.41,
+     "e": 37.79
+    },
+    {
+     "w": "made",
+     "s": 37.79,
+     "e": 38.13
+    },
+    {
+     "w": "about",
+     "s": 38.13,
+     "e": 38.39
+    },
+    {
+     "w": "five",
+     "s": 38.39,
+     "e": 38.75
+    },
+    {
+     "w": "cents",
+     "s": 38.75,
+     "e": 39.05
+    },
+    {
+     "w": "of",
+     "s": 39.05,
+     "e": 39.27
+    },
+    {
+     "w": "operating",
+     "s": 39.27,
+     "e": 39.69
+    },
+    {
+     "w": "profit",
+     "s": 39.69,
+     "e": 40.21
+    },
+    {
+     "w": "per",
+     "s": 40.21,
+     "e": 40.47
+    },
+    {
+     "w": "dollar",
+     "s": 40.47,
+     "e": 40.79
+    },
+    {
+     "w": "of",
+     "s": 40.79,
+     "e": 40.97
+    },
+    {
+     "w": "sales.",
+     "s": 40.97,
+     "e": 41.29
+    }
+   ],
+   "heard": "In the year to January 2026, both chains made about five cents of operating profit per dollar of sales.",
+   "matched": true
+  },
+  {
+   "id": "L8",
+   "text": "One store is worth the drive. The other is already down the road.",
+   "start": 41.957,
+   "end": 45.541,
+   "words": [
+    {
+     "w": "One",
+     "s": 41.957,
+     "e": 42.117
+    },
+    {
+     "w": "store",
+     "s": 42.117,
+     "e": 42.437
+    },
+    {
+     "w": "is",
+     "s": 42.437,
+     "e": 42.677
+    },
+    {
+     "w": "worth",
+     "s": 42.677,
+     "e": 42.877
+    },
+    {
+     "w": "the",
+     "s": 42.877,
+     "e": 43.057
+    },
+    {
+     "w": "drive.",
+     "s": 43.057,
+     "e": 43.417
+    },
+    {
+     "w": "The",
+     "s": 43.777,
+     "e": 43.897
+    },
+    {
+     "w": "other",
+     "s": 43.897,
+     "e": 44.097
+    },
+    {
+     "w": "is",
+     "s": 44.097,
+     "e": 44.337
+    },
+    {
+     "w": "already",
+     "s": 44.337,
+     "e": 44.677
+    },
+    {
+     "w": "down",
+     "s": 44.677,
+     "e": 44.937
+    },
+    {
+     "w": "the",
+     "s": 44.937,
+     "e": 45.097
+    },
+    {
+     "w": "road.",
+     "s": 45.097,
+     "e": 45.337
+    }
+   ],
+   "heard": "One store is worth the drive, the other is already down the road.",
+   "matched": true
+  }
+ ]
+}

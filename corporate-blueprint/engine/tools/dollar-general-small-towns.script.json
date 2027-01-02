@@ -1,0 +1,53 @@
+{
+ "slug": "dollar-general-small-towns",
+ "voice": "mix",
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "L1",
+   "text": "20,893 stores. That's Dollar General, over four times Walmart's U.S. count.",
+   "spoken": "Twenty thousand, eight hundred ninety-three stores. That's Dollar General, over four times Walmart's U.S. count.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L2",
+   "text": "About 80% of them are in towns of 20,000 people or fewer.",
+   "spoken": "About eighty percent of them are in towns of twenty thousand people or fewer.",
+   "pauseAfter": 0.3
+  },
+  {
+   "id": "L3",
+   "text": "So how does a store make money where so few people live?",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L4",
+   "text": "It starts small. A Walmart supercenter averages 178,000 square feet. A Dollar General sells from about 7,500.",
+   "spoken": "It starts small. A Walmart supercenter averages a hundred seventy-eight thousand square feet. A Dollar General sells from about seventy-five hundred.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L5",
+   "text": "The building is cheap, the crew is small, and it stocks fewer items, each one bought in huge volumes.",
+   "pauseAfter": 0.35
+  },
+  {
+   "id": "L6",
+   "text": "Then it spreads. About 75% of Americans now live within five miles of one.",
+   "spoken": "Then it spreads. About seventy-five percent of Americans now live within five miles of one.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L7",
+   "text": "In the year to January 2026, both chains made about five cents of operating profit per dollar of sales.",
+   "spoken": "In the year to January twenty twenty-six, both chains made about five cents of operating profit per dollar of sales.",
+   "pauseAfter": 0.4
+  },
+  {
+   "id": "L8",
+   "text": "One store is worth the drive. The other is already down the road.",
+   "pauseAfter": 0.0
+  }
+ ]
+}
