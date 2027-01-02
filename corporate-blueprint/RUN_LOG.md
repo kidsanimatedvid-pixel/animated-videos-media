@@ -1,5 +1,21 @@
 # Daily run log (newest first)
 
+## 2027-01-02 (Sat) · CB036 · production
+- vidIQ: balance 125 at the start (renews 22 Jan 2027). Saturday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 125.
+- Analytics: channel 3,148 lifetime views (+243 since 1 Jan ~12:30 UTC), 5 subs (no change), 34 videos (CB035 public 19:00 today). No per-video rows (no paid call); the open windows wait for the Monday call.
+- Slot check (social_post_list + VIDEO_HISTORY): CB035 holds Sat 2 Jan 19:00; Sun 3 Jan is free. No video made today before this run.
+- Topic scores /100 (curiosity25 / demand20 / visual20 / originality15 / emotion10 / monetisation10), calendar day 36 = Duolingo; fresh evidence = Dollar General 10-K FY2025 and Walmart 10-K FY2026 read in the shell, DG FY2025 release via the fetch agent, web search for the others (no paid call):
+  1. How Dollar General makes money in small towns (I064, day 37): 22/18/18/11/7/9 = **85**. 20,893 stores at 30 Jan 2026 vs Walmart U.S. 4,611 at 31 Jan 2026; ~80% in towns of 20,000 or fewer; ~7,500 sq ft selling space vs supercenter avg 178,000 sq ft; manager + 1+ assistants + 4+ associates; limited items per category bought in volume; 75% of the U.S. population within five miles; operating margin 5.16% vs Walmart U.S. 5.2%. CANDIDATE → VERIFIED ("won't go" dropped). **Chosen** (swapped with day 36).
+  2. How Emirates built an airline empire (I058, day 39): 21/16/19/9/7/9 = 81 (no new check)
+  3. How Duolingo turned a streak into growth (I094, day 36): 21/17/17/9/7/8 = 79 (FY2025 results release located by search; IR static files block the shell; not read) → day 37
+  4. How Spotify pays artists (I014, day 38): 20/17/16/8/7/8 = 76 (Q4 2025 release located, "record profits"; not read)
+  5. Weight-loss drugs: Novo vs Lilly (I077, day 40): 20/17/15/8/8/8 = 76 (not checked)
+- Research: both 10-Ks downloaded from Quartr copies on fortune.com (sec.gov not needed); data.sec.gov submissions gave the DG 10-K URL; businesswire.com reset the shell's connection, the fetch agent read the release (page truncated at ~40k characters; the facts used were in the verbatim part).
+- Script: two takes. Take 1 put the question at 11.5 s; trimming 'more than' → 'over' and 'And about' → 'About' brought it to 11.1 s. 'bought in bulk' heard 'but in bulk' → 'each one bought in huge volumes'. All 8 lines OK. VO 45.5 s, video 46.55 s.
+- Stills round: small S3, S4 opening empty, '7,500' near the right margin, small S8 drawings; fixed. Render 1 final-mix Whisper heard 'live' as 'lie' and 'sales' as 'sale': the cut whooshes (22 frames before cuts with 0.3–0.4 s pauses) landed on those last words. Whooshes removed, audio-only re-render + mux: matched the dry VO. Strip: static holds in S4 (178,000), S6 and S7; motion added, re-rendered (~5 min). −14.3 LUFS, TP −2.0.
+- Final QC **85** (hook 18, story 18, animation 19, sound 9, originality 7, accuracy 9, technical 5). No experiment variable.
+- Title options: (1) How Dollar General Makes Money in Small Towns ✔ (2) Dollar General Has 4x Walmart's U.S. Stores. Here's Why (3) Dollar General: 20,893 Stores, Mostly in Small Towns (4) How Dollar General Wins Small Towns With Small Stores (5) Why Dollar General Opens Where So Few People Live. (1) leads with the search phrase, keeps the name in the first 30 characters and claims nothing beyond the filings.
+
 ## 2027-01-01 (Fri) · CB035 · production
 - vidIQ: balance 125 at the start (renews 22 Jan 2027). Friday has no paid allowance: free calls only (balance, user_channels, social_post_list, video_upload, draft_create, publish, social_post_status). Nothing spent. Balance 125.
 - Analytics: channel 2,905 lifetime views (+37 since 31 Dec ~12:30 UTC), 5 subs (no change), 33 videos (CB034 public 19:00 today). No per-video rows (no paid call); the open windows wait for the Monday call.
